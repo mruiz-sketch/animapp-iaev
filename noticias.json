@@ -1,6 +1,51 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "items": [
+  {
+   "titulo": "Pixar lanza RenderMan 28 y lleva su renderizador XPU a la producción de efectos visuales",
+   "resumen": "La nueva versión suma denoising interactivo por GPU, render de Gaussian splats, Cryptomatte y soporte para Maya 2027, Houdini 22 y Blender 5.2; ILM ya adopta XPU. La versión no comercial sigue siendo gratuita para estudiantes y ahora soporta XPU por completo.",
+   "fuente": "AWN",
+   "fecha": "2026-12-09",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/pixars-renderman-28-pushes-xpu-toward-production-vfx",
+   "apa": "Sarto, D. (2026, 9 de diciembre). Pixar's RenderMan 28 pushes XPU toward production VFX. AWN. https://www.awn.com/news/pixars-renderman-28-pushes-xpu-toward-production-vfx"
+  },
+  {
+   "titulo": "Se anuncian los ganadores del Festival de Cine de Animación de Los Ángeles",
+   "resumen": "El corto en stop-motion 'A Man Who Takes Pictures of Flowers', de Yoo Lee, ganó Lo Mejor del Festival y Mejor Dirección; compitieron unas 70 películas en 30 categorías, incluidas de estudiantes. Lee contó que su primer envío al festival años atrás no fue seleccionado.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-09",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/los-angeles-animation-film-festival-winners-announced/",
+   "apa": "Milligan, M. (2026, 9 de diciembre). Los Angeles Animation Film Festival winners announced. Animation Magazine. https://www.animationmagazine.net/2026/12/los-angeles-animation-film-festival-winners-announced/"
+  },
+  {
+   "titulo": "'Coyote vs. Acme' lleva el caso de Wile E. a Paramount+",
+   "resumen": "La comedia híbrida de acción real y animación dirigida por Dave Green se estrena en exclusiva en Paramount+ el 18 de diciembre en EE. UU., Canadá, Reino Unido y otros países. Viene de ganar el premio de la crítica de Nueva York y de ser nominada al Globo de Oro.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-09",
+   "categoria": "Cine",
+   "url": "https://www.animationmagazine.net/2026/12/coyote-vs-acme-takes-wile-e-s-case-to-paramount/",
+   "apa": "Milligan, M. (2026, 9 de diciembre). 'Coyote vs. Acme' takes Wile E.'s case to Paramount+. Animation Magazine. https://www.animationmagazine.net/2026/12/coyote-vs-acme-takes-wile-e-s-case-to-paramount/"
+  },
+  {
+   "titulo": "Tráiler de 'Light Pillar': la ópera prima de ciencia ficción dibujada a mano de Xu Zao se estrena en EE. UU. el 8 de enero",
+   "resumen": "El animador chino combina animación 2D para la vida cotidiana en un estudio de cine con acción real para el mundo virtual de un visor. La película se estrenó en la sección Perspectives de la Berlinale 2026.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-09",
+   "categoria": "Animación",
+   "url": "https://cartoonbrew.com/feature-film/light-pillar-trailer-us-release-date-270387.html",
+   "apa": "Lang, J. (2026, 9 de diciembre). 'Light Pillar' trailer: Xu Zao's hand-drawn sci-fi debut opens in the U.S. January 8. Cartoon Brew. https://cartoonbrew.com/feature-film/light-pillar-trailer-us-release-date-270387.html"
+  },
+  {
+   "titulo": "Phuong Mai Nguyen y AJ Dungo cuentan cómo un proyecto escolar sobre surf se convirtió en 'In Waves' (video exclusivo)",
+   "resumen": "La película nació de grabados y fanzines que Dungo hizo en la escuela de arte sobre el surfista Tom Blake; unas 300 personas trabajaron en ella durante seis años. Llega a Netflix el 11 de diciembre.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-08",
+   "categoria": "Animación",
+   "url": "https://www.cartoonbrew.com/feature-film/in-waves-phuong-mai-nguyen-aj-dungo-qa-270310.html",
+   "apa": "Lang, J. (2026, 8 de diciembre). Phuong Mai Nguyen and AJ Dungo on how a student surfing project became 'In Waves' (exclusive video). Cartoon Brew. https://www.cartoonbrew.com/feature-film/in-waves-phuong-mai-nguyen-aj-dungo-qa-270310.html"
+  },
   {
    "titulo": "GKIDS adquiere 'ghost – end of night', ópera prima de Shingo Natsume",
    "resumen": "La distribuidora obtuvo los derechos para Norteamérica del primer largometraje del director de la primera temporada de One Punch Man, producido por Bandai Namco Filmworks y animado por Madhouse. Se estrena en Japón el 11 de febrero de 2027.",
@@ -171,51 +216,6 @@
    "categoria": "Televisión",
    "url": "https://www.animationmagazine.net/2026/12/anime-frontier-hidive-announces-lona-dangers-in-my-heart-s3-for-spring/",
    "apa": "Milligan, M. (2026, 4 de diciembre). Anime Frontier: HIDIVE announces 'Lona', 'Dangers in My Heart' S3 for spring. Animation Magazine. https://www.animationmagazine.net/2026/12/anime-frontier-hidive-announces-lona-dangers-in-my-heart-s3-for-spring/"
-  },
-  {
-   "titulo": "Mira los primeros 7 minutos de 'Ray Gunn' y nuevos featurettes de Netflix",
-   "resumen": "Netflix liberó los siete minutos iniciales del noir animado de Brad Bird junto con videos detrás de cámaras sobre la película y su música. La cinta llega a cines en estreno limitado y a Netflix el 18 de diciembre.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-04",
-   "categoria": "Animación",
-   "url": "https://www.animationmagazine.net/2026/12/watch-ray-gunns-first-7-minutes-new-featurettes-from-netflix/",
-   "apa": "Milligan, M. (2026, 4 de diciembre). Watch 'Ray Gunn's first 7 minutes & new featurettes from Netflix. Animation Magazine. https://www.animationmagazine.net/2026/12/watch-ray-gunns-first-7-minutes-new-featurettes-from-netflix/"
-  },
-  {
-   "titulo": "Cómo las hermanas Lorelay y Neysa Bové ayudaron a definir el look de dos de los largometrajes más grandes de la temporada, 'Hexed' y 'Ray Gunn'",
-   "resumen": "Lorelay fue diseñadora de producción de 'Hexed' (Disney) y Neysa diseñadora de vestuario de 'Ray Gunn', ambas en su primer crédito como jefas de departamento. Hablan de su infancia en España, sus caminos hacia la animación y la retroalimentación honesta que se dan.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-04",
-   "categoria": "Animación",
-   "url": "https://cartoonbrew.com/interviews/lorelay-neysa-bove-hexed-ray-gunn-design-269989.html",
-   "apa": "Lang, J. (2026, 4 de diciembre). How sisters Lorelay and Neysa Bové helped define the look of two of this season's biggest features, 'Hexed' and 'Ray Gunn'. Cartoon Brew. https://cartoonbrew.com/interviews/lorelay-neysa-bove-hexed-ray-gunn-design-269989.html"
-  },
-  {
-   "titulo": "Featurette de 'The Angry Birds Movie 3' presenta a sus estrellas de voz; boletos ya a la venta",
-   "resumen": "Un nuevo video presenta al elenco de voces de la secuela animada, que se estrena en cines el 23 de diciembre. Fandango ofrecerá una función anticipada el 22 de diciembre con un póster coleccionable.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-04",
-   "categoria": "Cine",
-   "url": "https://www.animationmagazine.net/2026/12/new-the-angry-birds-movie-3-featurette-introduces-the-flock-of-voice-stars-tix-on-sale-now/",
-   "apa": "Milligan, M. (2026, 4 de diciembre). 'The Angry Birds Movie 3' featurette introduces the flock of voice stars; tix on sale now. Animation Magazine. https://www.animationmagazine.net/2026/12/new-the-angry-birds-movie-3-featurette-introduces-the-flock-of-voice-stars-tix-on-sale-now/"
-  },
-  {
-   "titulo": "«Wildwood» encabeza las candidaturas de animación de los Critics Choice con cuatro nominaciones; «Coyote vs. Acme» obtiene tres",
-   "resumen": "Wildwood de Laika lidera con cuatro nominaciones a los 32.º Critics Choice Awards, seguida por Coyote vs. Acme con tres; en series animadas dominan los superhéroes y el anime se quedó sin nominaciones. La ceremonia será el 3 de enero de 2027.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-04",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/awards/critics-choice-awards-2027-animation-nominations-270136.html",
-   "apa": "Lang, J. (2026, 4 de diciembre). ‘Wildwood’ leads Critics Choice animation contenders with four nominations, ‘Coyote vs. Acme’ lands three. Cartoon Brew. https://www.cartoonbrew.com/awards/critics-choice-awards-2027-animation-nominations-270136.html"
-  },
-  {
-   "titulo": "Se revela el póster oficial de «Spider-Man: Beyond the Spider-Verse»",
-   "resumen": "Sony presentó el póster de la tercera entrega de la saga animada, con Miles Morales frente a su versión alterna, el Prowler. El nuevo tráiler llegará en línea el 7 de diciembre y la película se estrena el 18 de junio de 2027.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-04",
-   "categoria": "Cine",
-   "url": "https://www.animationmagazine.net/2026/12/spider-man-beyond-the-spider-verse-official-poster-revealed/",
-   "apa": "Milligan, M. (2026, 4 de diciembre). ‘Spider-Man: Beyond the Spider-Verse’ official poster revealed. Animation Magazine. https://www.animationmagazine.net/2026/12/spider-man-beyond-the-spider-verse-official-poster-revealed/"
   }
  ]
 }
