@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "items": [
+  {
+   "titulo": "Dekanalog llevará 'Moonfish', la joya indie oculta de 2026, a los cines de Norteamérica",
+   "resumen": "El debut animado en blanco y negro de Daniel Zvereff, única película animada en la selección oficial de Venecia, se estrenará en el verano de 2027. Zvereff lo animó con solo dos colaboradores en nueve meses, a un ritmo de unos 10 minutos de animación al mes.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-10",
+   "categoria": "Animación",
+   "url": "https://www.cartoonbrew.com/distribution/moonfish-north-american-release-dekanalog-270444.html",
+   "apa": "Lang, J. (2026, 10 de diciembre). Dekanalog will bring 'Moonfish,' 2026's hidden indie gem, to North American theaters. Cartoon Brew. https://www.cartoonbrew.com/distribution/moonfish-north-american-release-dekanalog-270444.html"
+  },
+  {
+   "titulo": "Contendientes al Óscar 2027 en cortometraje: Paul Ó Muiris, director de 'Meteoric'",
+   "resumen": "El corto irlandés en 2D plano y formato 4:3, una sátira sobre un artista que se vuelve sensación tras el impacto de un meteorito, ganó en Animation Dingle 2026. Ó Muiris explica cómo usó cámara casi fija, multitudes como elemento de diseño y un montaje propio para afinar el humor.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-10",
+   "categoria": "Animación",
+   "url": "https://www.cartoonbrew.com/awards/meteoric-director-paul-o-muiris-270425.html",
+   "apa": "Lang, J. (2026, 10 de diciembre). 2027 Oscars short film contenders: 'Meteoric' director Paul Ó Muiris. Cartoon Brew. https://www.cartoonbrew.com/awards/meteoric-director-paul-o-muiris-270425.html"
+  },
+  {
+   "titulo": "Junto al viaje: Sacrebleu Productions, ganadora del Óscar, y DigixArt harán un largometraje animado de 'Road 96' (exclusiva)",
+   "resumen": "El estudio francés detrás de Flow adaptará el videojuego narrativo Road 96, dirigido por su creador Yoan Fanise y coescrito con Jean-Luc Cano (Life is Strange). La entrega está prevista para finales de 2029 y el estreno en cines para 2030.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-10",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/along-for-the-ride-oscar-winning-sacrebleu-productions-digixart-to-deliver-road-96-animated-feature-exclusive/",
+   "apa": "Zahed, R. (2026, 10 de diciembre). Along for the ride: Oscar-winning Sacrebleu Productions & DigixArt to deliver 'Road 96' animated feature (exclusive). Animation Magazine. https://www.animationmagazine.net/2026/12/along-for-the-ride-oscar-winning-sacrebleu-productions-digixart-to-deliver-road-96-animated-feature-exclusive/"
+  },
+  {
+   "titulo": "Animation First presenta su programa de 10.º aniversario con el debut en EE. UU. de 'Lucy Lost' y funciones de 'Jim Queen' y 'Blaise' (exclusiva)",
+   "resumen": "El festival de animación francófona de L'Alliance New York se realizará del 2 al 7 de febrero de 2027 con siete largometrajes, 45 cortos y cinco experiencias de realidad virtual. Abrirá con los 20 años de Persepolis e incluye su séptima competencia de cortos estudiantiles.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-10",
+   "categoria": "Animación",
+   "url": "https://www.cartoonbrew.com/festivals/animation-first-lineup-persepolis-lucy-lost-jim-queen-blaise-270392.html",
+   "apa": "Lang, J. (2026, 10 de diciembre). Animation First unveils 10th anniversary lineup with 'Lucy Lost' U.S. debut, 'Jim Queen' and 'Blaise' screenings (exclusive). Cartoon Brew. https://www.cartoonbrew.com/festivals/animation-first-lineup-persepolis-lucy-lost-jim-queen-blaise-270392.html"
+  },
+  {
+   "titulo": "La primera película de 'The Apothecary Diaries' fija su estreno en EE. UU. para el 26 de marzo y lanza tráiler",
+   "resumen": "Crunchyroll y Sony llevarán a los cines, subtitulada y doblada, la primera cinta de la franquicia, producida por Toho Animation Studio y dirigida por Norihiro Naganuma. Maomao y Jinshi investigan el cuerpo extrañamente conservado de una concubina en una ciudad acuática del sur.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-10",
+   "categoria": "Animación",
+   "url": "https://cartoonbrew.com/feature-film/apothecary-diaries-trailer-release-date-270404.html",
+   "apa": "Lang, J. (2026, 10 de diciembre). 'The Apothecary Diaries' first feature sets March 26 U.S. release, drops trailer. Cartoon Brew. https://cartoonbrew.com/feature-film/apothecary-diaries-trailer-release-date-270404.html"
+  },
+  {
+   "titulo": "El tráiler de 'Sonic The Hedgehog 4' manda a Sonic y Shadow atrás en el tiempo",
+   "resumen": "Jeff Fowler vuelve a dirigir la cuarta entrega, con Marza Animation Planet y Blur Studio entre las compañías involucradas; llega a cines el 19 de marzo de 2027. Se suman Kristen Bell, Nick Offerman, Matt Berry y Ben Kingsley al elenco.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-10",
+   "categoria": "Cine",
+   "url": "https://www.cartoonbrew.com/feature-film/sonic-the-hedgehog-4-trailer-release-date-270391.html",
+   "apa": "Lang, J. (2026, 10 de diciembre). 'Sonic the Hedgehog 4' trailer sends Sonic and Shadow back in time. Cartoon Brew. https://www.cartoonbrew.com/feature-film/sonic-the-hedgehog-4-trailer-release-date-270391.html"
+  },
   {
    "titulo": "Pixar lanza RenderMan 28 y lleva su renderizador XPU a la producción de efectos visuales",
    "resumen": "La nueva versión suma denoising interactivo por GPU, render de Gaussian splats, Cryptomatte y soporte para Maya 2027, Houdini 22 y Blender 5.2; ILM ya adopta XPU. La versión no comercial sigue siendo gratuita para estudiantes y ahora soporta XPU por completo.",
@@ -162,60 +216,6 @@
    "categoria": "Televisión",
    "url": "https://www.animationmagazine.net/2026/12/totally-spies-season-8-launches-on-youtube-for-u-s-fans/",
    "apa": "Milligan, M. (2026, 7 de diciembre). 'Totally Spies!' season 8 launches on YouTube for U.S. fans. Animation Magazine. https://www.animationmagazine.net/2026/12/totally-spies-season-8-launches-on-youtube-for-u-s-fans/"
-  },
-  {
-   "titulo": "Phil Lord y Chris Miller sobre los retos de animar 'Beyond the Spider-Verse' para IMAX, mientras se estrena el primer teaser en línea",
-   "resumen": "En la presentación del teaser en IMAX, los productores explicaron cómo la película —el primer largometraje animado filmado por completo en formato IMAX 1.43:1— resuelve primeros planos, cámara en mano y actuaciones detalladas para la pantalla gigante. Miller aseguró que, en comparación, las dos primeras cintas algún día parecerán «tranquilas».",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-07",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/feature-film/beyond-the-spider-verse-trailer-phil-lord-chris-miller-270179.html",
-   "apa": "Lang, J. (2026, 7 de diciembre). Phil Lord and Chris Miller on the challenges of animating 'Beyond the Spider-Verse' for IMAX as first teaser debuts online. Cartoon Brew. https://www.cartoonbrew.com/feature-film/beyond-the-spider-verse-trailer-phil-lord-chris-miller-270179.html"
-  },
-  {
-   "titulo": "'Iron Boy' elegida mejor película animada de 2026 por la Asociación de Críticos de Cine de Los Ángeles; 'Wildwood' queda en segundo lugar",
-   "resumen": "La película en animación 2D de Louis Clichy ganó el premio de LAFCA, mientras que el stop-motion de LAIKA fue finalista. La ceremonia será el 9 de enero de 2027.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-06",
-   "categoria": "Animación",
-   "url": "https://www.animationmagazine.net/2026/12/iron-boy-picked-as-best-animated-feature-of-2026-by-l-a-film-critics-assoc-wildwood-gets-runner-up-prize/",
-   "apa": "Zahed, R. (2026, 6 de diciembre). 'Iron Boy' picked as best animated feature of 2026 by L.A. Film Critics Assoc., 'Wildwood' gets runner-up prize. Animation Magazine. https://www.animationmagazine.net/2026/12/iron-boy-picked-as-best-animated-feature-of-2026-by-l-a-film-critics-assoc-wildwood-gets-runner-up-prize/"
-  },
-  {
-   "titulo": "Loren Bouchard levanta el telón de su encantador nuevo corto navideño de 'Bob's Burgers'",
-   "resumen": "El creador habla de 'On the Fort Day of Christmas', un corto musical exclusivo de Hulu que se estrena el 7 de diciembre, inspirado en los especiales clásicos de Peanuts. También adelanta la temporada 17 de la serie, que regresa a FOX en 2027.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-06",
-   "categoria": "Televisión",
-   "url": "https://www.animationmagazine.net/2026/12/loren-bouchard-lifts-the-curtain-on-his-charming-new-bobs-burgers-christmas-short/",
-   "apa": "Zahed, R. (2026, 6 de diciembre). Loren Bouchard lifts the curtain on his charming new 'Bob's Burgers' Christmas short. Animation Magazine. https://www.animationmagazine.net/2026/12/loren-bouchard-lifts-the-curtain-on-his-charming-new-bobs-burgers-christmas-short/"
-  },
-  {
-   "titulo": "Contendientes a cortometraje en los Óscar 2027: Mamuka Tkeshelashvili, director de 'When the Sea Was Calm' (animatic exclusivo)",
-   "resumen": "Entrevista con el director georgiano de este corto sin diálogos en stop-motion y recortes, que sigue a dos niños y un perro en Sujumi cuando la guerra interrumpe su infancia. Explica cómo logró un look de documental con cámara en mano usando rigs con articulaciones flexibles hechos a medida.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-06",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/awards/when-the-sea-was-calm-mamuka-tkeshelashvili-270159.html",
-   "apa": "Lang, J. (2026, 6 de diciembre). 2027 Oscars short film contenders: 'When the Sea Was Calm' director Mamuka Tkeshelashvili (exclusive animatic). Cartoon Brew. https://www.cartoonbrew.com/awards/when-the-sea-was-calm-mamuka-tkeshelashvili-270159.html"
-  },
-  {
-   "titulo": "Contendientes al Óscar 2027 en cortometraje: Cami Kwan, directora de 'Paper Daughter' (time-lapse exclusivo)",
-   "resumen": "Perfil del corto en stop-motion de Cami Kwan sobre una joven china que asume la identidad de una niña fallecida para entrar a EE. UU. por Angel Island en 1926, inspirado en la historia de su bisabuela. Kwan explica el contraste visual entre espacios occidentales angulosos y formas curvas inspiradas en el paisaje chino.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-05",
-   "categoria": "Animación",
-   "url": "https://cartoonbrew.com/awards/paper-daughter-director-cami-kwan-270143.html",
-   "apa": "Lang, J. (2026, 5 de diciembre). 2027 Oscars short film contenders: 'Paper Daughter' director Cami Kwan (exclusive time-lapse). Cartoon Brew. https://cartoonbrew.com/awards/paper-daughter-director-cami-kwan-270143.html"
-  },
-  {
-   "titulo": "Anime Frontier: HIDIVE anuncia 'Lona' y la temporada 3 de 'Dangers in My Heart' para primavera",
-   "resumen": "En Anime Frontier 2026, HIDIVE confirmó que la serie original de ciencia ficción 'LONA', de WIT Studio, llegará en su temporada de primavera 2027, y que la tercera temporada de 'The Dangers in My Heart' se estrenará en abril.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-04",
-   "categoria": "Televisión",
-   "url": "https://www.animationmagazine.net/2026/12/anime-frontier-hidive-announces-lona-dangers-in-my-heart-s3-for-spring/",
-   "apa": "Milligan, M. (2026, 4 de diciembre). Anime Frontier: HIDIVE announces 'Lona', 'Dangers in My Heart' S3 for spring. Animation Magazine. https://www.animationmagazine.net/2026/12/anime-frontier-hidive-announces-lona-dangers-in-my-heart-s3-for-spring/"
   }
  ]
 }
