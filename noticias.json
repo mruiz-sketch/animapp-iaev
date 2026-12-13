@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "items": [
+  {
+   "titulo": "Contendientes al Óscar 2027 en cortometraje: Andrew Gordon, director de 'Epic Yarn'",
+   "resumen": "El veterano de Pixar dirigió este corto hecho en Blender, basado en el libro infantil Sis Boom Baa, sobre un cordero que enfrenta a dos niños consentidos y aprende sobre límites y perdón. Su estilo CG de libro ilustrado se desarrolló con Riff Studios, de Tailandia.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-11",
+   "categoria": "Animación",
+   "url": "https://www.cartoonbrew.com/awards/epic-yarn-director-andrew-gordon-270463.html",
+   "apa": "Lang, J. (2026, 11 de diciembre). 2027 Oscars short film contenders: 'Epic Yarn' director Andrew Gordon. Cartoon Brew. https://www.cartoonbrew.com/awards/epic-yarn-director-andrew-gordon-270463.html"
+  },
+  {
+   "titulo": "El manga 'Ichi the Killer' tendrá una adaptación animada hecha con IA",
+   "resumen": "Stars Collective y la japonesa C-C Entertainment desarrollan una versión animada del manga de Hideo Yamamoto usando herramientas de IA en todas las fases de producción. El estilo visual y el enfoque creativo aún están por definirse; un caso útil para debatir el papel de la IA en la industria.",
+   "fuente": "AWN",
+   "fecha": "2026-12-11",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/ichi-killer-manga-headed-ai-animated-adaptation",
+   "apa": "Sarto, D. (2026, 11 de diciembre). 'Ichi the Killer' manga headed for AI-animated adaptation. AWN. https://www.awn.com/news/ichi-killer-manga-headed-ai-animated-adaptation"
+  },
+  {
+   "titulo": "Prime Video presenta un adelanto de la temporada 3 de 'Fallout'",
+   "resumen": "La serie de acción real regresa en el verano de 2027; sus dos primeras temporadas suman más de 100 millones de espectadores. La segunda usó unos 3,200 planos de efectos visuales, más de 150 de ellos de Deathclaws hechos por Industrial Light & Magic.",
+   "fuente": "AWN",
+   "fecha": "2026-12-11",
+   "categoria": "Televisión",
+   "url": "https://www.awn.com/news/prime-video-drops-fallout-season-3-sneak-peek",
+   "apa": "Sarto, D. (2026, 11 de diciembre). Prime Video drops 'Fallout' season 3 sneak peek. AWN. https://www.awn.com/news/prime-video-drops-fallout-season-3-sneak-peek"
+  },
+  {
+   "titulo": "La actualización de invierno 2026 de Maxon renueva Autograph y Red Giant, y también Redshift",
+   "resumen": "Autograph 2027.1 suma un nuevo panel de tracking y extracción de motion vectors más rápida; Red Giant 2027.1 agrega partículas de doble cara en Trapcode Particular. Redshift 2027.1 introduce Render Booleans para hacer cortes de modelos al momento del render.",
+   "fuente": "RedShark News",
+   "fecha": "2026-12-11",
+   "categoria": "Animación",
+   "url": "https://www.redsharknews.com/maxon-winter-2026-autograph-red-giant-redshift-2027-1",
+   "apa": "Stout, A. (2026, 11 de diciembre). Maxon's Winter 2026 release updates Autograph and Red Giant, with Redshift also overhauled. RedShark News. https://www.redsharknews.com/maxon-winter-2026-autograph-red-giant-redshift-2027-1"
+  },
   {
    "titulo": "La influencia de la animación en 'Project Hail Mary' y lo que Phil Lord y Chris Miller llevarán de vuelta a 'Spider-Verse'",
    "resumen": "Los directores explican cómo usaron story reels, animatics, previs con captura de movimiento y un departamento de arte virtual en Unreal Engine; el alienígena Rocky combinó un títere físico con animación de Framestore en partes casi iguales. Ese flujo de trabajo de cámara virtual ya se aplica en el próximo Spider-Verse.",
@@ -54,6 +90,24 @@
    "categoria": "Animación",
    "url": "https://www.animationmagazine.net/2026/12/new-puella-magi-madoka-magica-movie-u-s-tix-now-on-sale/",
    "apa": "Milligan, M. (2026, 11 de diciembre). New 'Puella Magi Madoka Magica' movie U.S. tix now on sale. Animation Magazine. https://www.animationmagazine.net/2026/12/new-puella-magi-madoka-magica-movie-u-s-tix-now-on-sale/"
+  },
+  {
+   "titulo": "Cómo la directora de 'Memoria Colectiva', Cristina Colmenares, abordó un periodo violento de la historia peruana en su corto calificado al Óscar",
+   "resumen": "El documental animado en 2D, codirigido con Manuel-Antonio Monteagudo, retrata Ayacucho en 1983 a partir del testimonio de las madres de ANFASEP. Qamaqi Studio lo produjo en Toon Boom Harmony durante dos años y medio, con unos 60 animadores trabajando a distancia desde varios países.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-10",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/how-memoria-colectiva-director-cristina-colmenares-tackled-a-violent-period-of-peruvian-history-in-her-oscar-qualified-short/",
+   "apa": "Zahed, R. (2026, 10 de diciembre). How 'Memoria Colectiva' director Cristina Colmenares tackled a violent period of Peruvian history in her Oscar-qualified short. Animation Magazine. https://www.animationmagazine.net/2026/12/how-memoria-colectiva-director-cristina-colmenares-tackled-a-violent-period-of-peruvian-history-in-her-oscar-qualified-short/"
+  },
+  {
+   "titulo": "'Steps' marca un debut mágico para Netflix Animation Studio con vistas récord",
+   "resumen": "La primera película hecha por completo dentro del estudio, una versión de Cenicienta contada desde una de sus hermanastras en 3D CG, alcanzó unos 32 millones de vistas en 10 días y el número 1 del Top 10 de Netflix. Ya se prepara el spin-off Steps: Troll Troubles para 2027.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-10",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/steps-marks-a-magical-netflix-animation-studio-debut-with-chart-topping-views/",
+   "apa": "Milligan, M. (2026, 10 de diciembre). 'Steps' marks a magical Netflix Animation Studio debut with chart-topping views. Animation Magazine. https://www.animationmagazine.net/2026/12/steps-marks-a-magical-netflix-animation-studio-debut-with-chart-topping-views/"
   },
   {
    "titulo": "Dekanalog llevará 'Moonfish', la joya indie oculta de 2026, a los cines de Norteamérica",
@@ -162,60 +216,6 @@
    "categoria": "Televisión",
    "url": "https://www.animationmagazine.net/2026/12/dads-house-adult-animated-comedy-sets-netflix-premiere/",
    "apa": "Milligan, M. (2026, 8 de diciembre). 'Dad's House' adult animated comedy sets Netflix premiere. Animation Magazine. https://www.animationmagazine.net/2026/12/dads-house-adult-animated-comedy-sets-netflix-premiere/"
-  },
-  {
-   "titulo": "Phuong Mai Nguyen y AJ Dungo cuentan cómo un proyecto escolar sobre surf se convirtió en 'In Waves' (video exclusivo)",
-   "resumen": "La película nació de grabados y fanzines que Dungo hizo en la escuela de arte sobre el surfista Tom Blake; unas 300 personas trabajaron en ella durante seis años. Llega a Netflix el 11 de diciembre.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-08",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/feature-film/in-waves-phuong-mai-nguyen-aj-dungo-qa-270310.html",
-   "apa": "Lang, J. (2026, 8 de diciembre). Phuong Mai Nguyen and AJ Dungo on how a student surfing project became 'In Waves' (exclusive video). Cartoon Brew. https://www.cartoonbrew.com/feature-film/in-waves-phuong-mai-nguyen-aj-dungo-qa-270310.html"
-  },
-  {
-   "titulo": "GKIDS adquiere 'ghost – end of night', ópera prima de Shingo Natsume",
-   "resumen": "La distribuidora obtuvo los derechos para Norteamérica del primer largometraje del director de la primera temporada de One Punch Man, producido por Bandai Namco Filmworks y animado por Madhouse. Se estrena en Japón el 11 de febrero de 2027.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-08",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/distribution/gkids-acquires-ghost-end-of-night-270318.html",
-   "apa": "Lang, J. (2026, 8 de diciembre). GKIDS acquires Shingo Natsume's feature debut 'ghost – end of night'. Cartoon Brew. https://www.cartoonbrew.com/distribution/gkids-acquires-ghost-end-of-night-270318.html"
-  },
-  {
-   "titulo": "Contendientes al Óscar 2027 en cortometraje: Josh Wassung, director de 'Optimus Prime: Awakening'",
-   "resumen": "El corto de The Third Floor para Hasbro revisita la muerte de Optimus Prime y se terminó en siete meses aprovechando la experiencia del estudio en previs. Wassung cuenta cómo estudió el trazo y los atajos de animación de la película de 1986.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-08",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/awards/optimus-prime-awakening-director-josh-wassung-third-floor-270288.html",
-   "apa": "Lang, J. (2026, 8 de diciembre). 2027 Oscars short film contenders: 'Optimus Prime: Awakening' director Josh Wassung. Cartoon Brew. https://www.cartoonbrew.com/awards/optimus-prime-awakening-director-josh-wassung-third-floor-270288.html"
-  },
-  {
-   "titulo": "'Tales From Outer Suburbia' e 'In Your Dreams' encabezan las nominaciones de animación de los Emmy Infantiles y Familiares",
-   "resumen": "En la quinta edición de estos premios, Tales From Outer Suburbia lidera las series animadas con 12 nominaciones y la película de Netflix In Your Dreams suma siete. Cartoon Brew reúne a los nominados de animación en 22 categorías.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-08",
-   "categoria": "Televisión",
-   "url": "https://www.cartoonbrew.com/awards/2027-childrens-family-emmys-animation-nominees-270301.html",
-   "apa": "Lang, J. (2026, 8 de diciembre). 'Tales From Outer Suburbia' and 'In Your Dreams' lead Children's & Family Emmy animation nominations. Cartoon Brew. https://www.cartoonbrew.com/awards/2027-childrens-family-emmys-animation-nominees-270301.html"
-  },
-  {
-   "titulo": "'Blue Eye Samurai' temporada 2: tráiler oficial, nuevas imágenes y elenco",
-   "resumen": "Netflix mostró el tráiler de la segunda temporada, que se estrena el 19 de enero de 2027, con Maya Erskine de regreso como Mizu y nuevas voces como Simu Liu y George Takei. La historia lleva a Mizu hasta Londres.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-08",
-   "categoria": "Televisión",
-   "url": "https://www.animationmagazine.net/2026/12/blue-eye-samurai-season-2-official-trailer-new-stills-cast-revealed/",
-   "apa": "Milligan, M. (2026, 8 de diciembre). 'Blue Eye Samurai' season 2 official trailer, new stills & cast revealed. Animation Magazine. https://www.animationmagazine.net/2026/12/blue-eye-samurai-season-2-official-trailer-new-stills-cast-revealed/"
-  },
-  {
-   "titulo": "'Wildwood' llega a plataformas digitales y anuncia su edición en disco (nuevo clip detrás de cámaras)",
-   "resumen": "El stop-motion de LAIKA dirigido por Travis Knight ya se puede rentar o comprar en digital; las ediciones físicas salen el 12 de enero y el 16 de febrero con un documental inédito del making-of.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-08",
-   "categoria": "Cine",
-   "url": "https://www.animationmagazine.net/2026/12/wildwood-arrives-on-digital-sets-disc-release-new-bts-clip/",
-   "apa": "Milligan, M. (2026, 8 de diciembre). 'Wildwood' arrives on digital, sets disc release (new BTS clip). Animation Magazine. https://www.animationmagazine.net/2026/12/wildwood-arrives-on-digital-sets-disc-release-new-bts-clip/"
   }
  ]
 }
