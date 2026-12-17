@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "items": [
+  {
+   "titulo": "Makoto Shinkai vuelve a sus raíces de ciencia ficción con su próximo largometraje, 'Window Between Us'",
+   "resumen": "El director de 'Your Name' y 'Suzume' presentó en Tokio su nueva película, producida por CoMix Wave Films, que llegará a cines de Japón en 2027. Crunchyroll y Sony Pictures tienen los derechos internacionales fuera de Asia y Toho la distribuirá en Japón.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-17",
+   "categoria": "Animación",
+   "url": "https://www.cartoonbrew.com/feature-film/makoto-shinkai-window-between-us-2027-270778.html",
+   "apa": "Lang, J. (2026, 17 de diciembre). Makoto Shinkai returns to sci-fi roots next feature 'Window Between Us'. Cartoon Brew. https://www.cartoonbrew.com/feature-film/makoto-shinkai-window-between-us-2027-270778.html"
+  },
+  {
+   "titulo": "Annecy 2027 pondrá el foco en Colombia, las escuelas de animación y la propiedad intelectual multiplataforma en MIFA",
+   "resumen": "El festival se celebrará del 13 al 19 de junio de 2027 con Colombia como país invitado de honor y un programa especial en el que las diez escuelas con más selecciones en Annecy presentarán sus trabajos. El mercado MIFA (15 al 18 de junio) ampliará su oferta tecnológica y repetirá su acelerador Cross IP.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-16",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/annecy-festival-2027-to-spotlight-colombia-animation-schools-cross-platform-ip-at-mifa/",
+   "apa": "Milligan, M. (2026, 16 de diciembre). Annecy Festival 2027 to spotlight Colombia, animation schools & cross-platform IP at MIFA. Animation Magazine. https://www.animationmagazine.net/2026/12/annecy-festival-2027-to-spotlight-colombia-animation-schools-cross-platform-ip-at-mifa/"
+  },
+  {
+   "titulo": "FMX 2027 anuncia sus primeros ponentes y lanza una serie de clases magistrales",
+   "resumen": "La conferencia de animación y efectos visuales será del 27 al 29 de abril en Stuttgart, más un día en la Filmakademie de Ludwigsburg; Nathan Fariss, de Pixar, hablará de cómo reconstruyeron Venecia para 'Gatto'. La nueva serie de masterclasses arranca con Borja Montoro, Melinda Ozel y Michal Makarewicz.",
+   "fuente": "AWN",
+   "fecha": "2026-12-16",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/fmx-2027-names-first-speakers-launches-masterclass-series",
+   "apa": "Sarto, D. (2026, 16 de diciembre). FMX 2027 names first speakers, launches masterclass series. AWN. https://www.awn.com/news/fmx-2027-names-first-speakers-launches-masterclass-series"
+  },
+  {
+   "titulo": "Los creadores de 'The Cat in the Hat' comparten consejos de dibujo en un extra de su lanzamiento en casa",
+   "resumen": "Los directores Erica Rivinoja y Alessandro Carloni enseñan a dibujar al Gato en un material extra del primer largometraje de Warner Bros. Pictures Animation, que llega en digital el 22 de diciembre y en disco el 26 de enero. Los extras también muestran el making of y la grabación de voces.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-16",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/the-cat-in-the-hat-filmmakers-share-drawing-tips-in-home-release-bonus-feature-first-look/",
+   "apa": "Milligan, M. (2026, 16 de diciembre). 'The Cat in the Hat' filmmakers share drawing tips in home release bonus feature first-look. Animation Magazine. https://www.animationmagazine.net/2026/12/the-cat-in-the-hat-filmmakers-share-drawing-tips-in-home-release-bonus-feature-first-look/"
+  },
+  {
+   "titulo": "Cartoon Network International aprueba la serie preescolar en 2D 'Barbara!', de Hanna-Barbera Studios Europe",
+   "resumen": "La comedia adapta el libro ilustrado 'Barbara Throws a Wobbler' de Nadia Shireen y la dirigirá Joris van Hulzen, veterano director de 'Peppa Pig'. Sigue a Barbara y sus amigos mientras sus estados de ánimo cobran vida; aún no tiene fecha de estreno.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-16",
+   "categoria": "Televisión",
+   "url": "https://www.cartoonbrew.com/series/cartoon-network-barbara-hanna-barbera-studios-europe-270764.html",
+   "apa": "Lang, J. (2026, 16 de diciembre). Cartoon Network International greenlights 2D preschool series 'Barbara!' from Hanna-Barbera Studios Europe. Cartoon Brew. https://www.cartoonbrew.com/series/cartoon-network-barbara-hanna-barbera-studios-europe-270764.html"
+  },
+  {
+   "titulo": "Capcom recurre a MAPPA, Wit Studio y otros 7 estudios para 'Resident Evil Fragments'",
+   "resumen": "La antología animada de nueve episodios, cada uno de un estudio y director distinto, contará historias no vistas de los juegos principales, de 'Resident Evil Zero' a 'Village'. Los tres primeros episodios llegan el 19 de marzo de 2027 junto con la Anniversary Edition de 'Resident Evil Requiem'.",
+   "fuente": "AWN",
+   "fecha": "2026-12-15",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/capcom-taps-mappa-wit-studio-and-7-more-resident-evil-fragments",
+   "apa": "Sarto, D. (2026, 15 de diciembre). Capcom taps MAPPA, Wit Studio and 7 more for 'Resident Evil Fragments'. AWN. https://www.awn.com/news/capcom-taps-mappa-wit-studio-and-7-more-resident-evil-fragments"
+  },
+  {
+   "titulo": "Untold Studios muestra los efectos visuales de 'The Invisible Horse' de Disney",
+   "resumen": "El estudio creó un reno CG completo en más de 100 planos que solo se percibe por el pasto mordido, las huellas y millones de copos de nieve modelados. En el rodaje usaron un rig de silla para que el actor 'montara' al animal, borrado en postproducción, y convirtieron un rodaje de verano en Vancouver en un paisaje invernal.",
+   "fuente": "AWN",
+   "fecha": "2026-12-15",
+   "categoria": "Cine",
+   "url": "https://www.awn.com/news/untold-studios-shares-disneys-invisible-horse-vfx",
+   "apa": "Sarto, D. (2026, 15 de diciembre). Untold Studios shares Disney's 'The Invisible Horse' VFX. AWN. https://www.awn.com/news/untold-studios-shares-disneys-invisible-horse-vfx"
+  },
   {
    "titulo": "Se revelan las preselecciones completas al Óscar: 'Wildwood' entra en cuatro listas, incluidas Fotografía y Efectos Visuales",
    "resumen": "La Academia anunció las preselecciones de 12 categorías de los premios 99; el stop-motion de Laika 'Wildwood' quedó en Efectos Visuales, Fotografía, Música y Canción, algo inusual para una película animada. En Cortometraje Animado avanzan 15 títulos, entre ellos dos cortos estudiantiles: 'Gauze' (Gobelins) y 'The Undying Pain of Existence' (Filmakademie Baden-Württemberg).",
@@ -153,69 +216,6 @@
    "categoria": "Animación",
    "url": "https://www.cartoonbrew.com/awards/epic-yarn-director-andrew-gordon-270463.html",
    "apa": "Lang, J. (2026, 11 de diciembre). 2027 Oscars short film contenders: 'Epic Yarn' director Andrew Gordon. Cartoon Brew. https://www.cartoonbrew.com/awards/epic-yarn-director-andrew-gordon-270463.html"
-  },
-  {
-   "titulo": "El manga 'Ichi the Killer' tendrá una adaptación animada hecha con IA",
-   "resumen": "Stars Collective y la japonesa C-C Entertainment desarrollan una versión animada del manga de Hideo Yamamoto usando herramientas de IA en todas las fases de producción. El estilo visual y el enfoque creativo aún están por definirse; un caso útil para debatir el papel de la IA en la industria.",
-   "fuente": "AWN",
-   "fecha": "2026-12-11",
-   "categoria": "Animación",
-   "url": "https://www.awn.com/news/ichi-killer-manga-headed-ai-animated-adaptation",
-   "apa": "Sarto, D. (2026, 11 de diciembre). 'Ichi the Killer' manga headed for AI-animated adaptation. AWN. https://www.awn.com/news/ichi-killer-manga-headed-ai-animated-adaptation"
-  },
-  {
-   "titulo": "Prime Video presenta un adelanto de la temporada 3 de 'Fallout'",
-   "resumen": "La serie de acción real regresa en el verano de 2027; sus dos primeras temporadas suman más de 100 millones de espectadores. La segunda usó unos 3,200 planos de efectos visuales, más de 150 de ellos de Deathclaws hechos por Industrial Light & Magic.",
-   "fuente": "AWN",
-   "fecha": "2026-12-11",
-   "categoria": "Televisión",
-   "url": "https://www.awn.com/news/prime-video-drops-fallout-season-3-sneak-peek",
-   "apa": "Sarto, D. (2026, 11 de diciembre). Prime Video drops 'Fallout' season 3 sneak peek. AWN. https://www.awn.com/news/prime-video-drops-fallout-season-3-sneak-peek"
-  },
-  {
-   "titulo": "La actualización de invierno 2026 de Maxon renueva Autograph y Red Giant, y también Redshift",
-   "resumen": "Autograph 2027.1 suma un nuevo panel de tracking y extracción de motion vectors más rápida; Red Giant 2027.1 agrega partículas de doble cara en Trapcode Particular. Redshift 2027.1 introduce Render Booleans para hacer cortes de modelos al momento del render.",
-   "fuente": "RedShark News",
-   "fecha": "2026-12-11",
-   "categoria": "Animación",
-   "url": "https://www.redsharknews.com/maxon-winter-2026-autograph-red-giant-redshift-2027-1",
-   "apa": "Stout, A. (2026, 11 de diciembre). Maxon's Winter 2026 release updates Autograph and Red Giant, with Redshift also overhauled. RedShark News. https://www.redsharknews.com/maxon-winter-2026-autograph-red-giant-redshift-2027-1"
-  },
-  {
-   "titulo": "La influencia de la animación en 'Project Hail Mary' y lo que Phil Lord y Chris Miller llevarán de vuelta a 'Spider-Verse'",
-   "resumen": "Los directores explican cómo usaron story reels, animatics, previs con captura de movimiento y un departamento de arte virtual en Unreal Engine; el alienígena Rocky combinó un títere físico con animación de Framestore en partes casi iguales. Ese flujo de trabajo de cámara virtual ya se aplica en el próximo Spider-Verse.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-11",
-   "categoria": "Cine",
-   "url": "https://www.cartoonbrew.com/feature-film/project-hail-mary-lord-miller-animation-spider-verse-270414.html",
-   "apa": "Mintz, A. (2026, 11 de diciembre). Animation's influence on 'Project Hail Mary' and what Phil Lord and Chris Miller are taking back to 'Spider-Verse'. Cartoon Brew. https://www.cartoonbrew.com/feature-film/project-hail-mary-lord-miller-animation-spider-verse-270414.html"
-  },
-  {
-   "titulo": "La próxima serie de 'Cyberpunk' de Netflix, una antología de 'Silent Hill', 'Hit & Run' remasterizado y más desde The Game Awards",
-   "resumen": "La ceremonia presentó la antología animada Cyberpunk: Night City Stories (ocho episodios, cada uno con estilo propio), Resident Evil Fragments, la segunda temporada de Secret Level y Operation Nightfall, un corto de Valorant hecho por Fortiche, el estudio de Arcane. También se anunció el remaster de The Simpsons: Hit & Run para 2027.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-11",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/videogames/game-awards-2026-animation-announcements-270454.html",
-   "apa": "Lang, J. (2026, 11 de diciembre). Netflix's next 'Cyberpunk' series, a 'Silent Hill' anthology, 'Hit & Run' gets remastered, and more from The Game Awards. Cartoon Brew. https://www.cartoonbrew.com/videogames/game-awards-2026-animation-announcements-270454.html"
-  },
-  {
-   "titulo": "\"Peleamos y peleamos\": cómo los creadores de 'Garfield' de Paramount+ lo mantuvieron en 2D",
-   "resumen": "Dave H. Johnson y John Trabbic III cuentan que el estudio quería la serie en 3D, pero defendieron el 2D, animado por Snipple Animation en Filipinas, con un diseño inspirado en el Garfield de los años 80. La serie se estrenó el 11 de diciembre en Paramount+.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-11",
-   "categoria": "Televisión",
-   "url": "https://www.cartoonbrew.com/series/garfield-dave-h-johnson-john-trabbic-iii-270450.html",
-   "apa": "Bennett, T. (2026, 11 de diciembre). \"We really fought and fought\": How the creators of Paramount+'s 'Garfield' kept it 2D. Cartoon Brew. https://www.cartoonbrew.com/series/garfield-dave-h-johnson-john-trabbic-iii-270450.html"
-  },
-  {
-   "titulo": "Productores europeos de animación piden cuotas de inversión para las plataformas de streaming y un presupuesto MEDIA protegido",
-   "resumen": "En el foro Animar, en Lille, Animation in Europe pidió que las plataformas reserven parte de su inversión europea para animación y contenido infantil, siguiendo el modelo francés, y que la UE no recorte los fondos para productores independientes. También acordaron crear una marca de animación «Made in Europe».",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-11",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/business/european-animation-animar-quotas-media-budget-270456.html",
-   "apa": "Lang, J. (2026, 11 de diciembre). European animation producers call for streaming investment quotas and a protected MEDIA budget. Cartoon Brew. https://www.cartoonbrew.com/business/european-animation-animar-quotas-media-budget-270456.html"
   }
  ]
 }
