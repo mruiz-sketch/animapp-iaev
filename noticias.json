@@ -1,6 +1,60 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "items": [
+  {
+   "titulo": "In memoriam: recordando a los amigos de la industria de la animación y los efectos visuales que perdimos en 2026",
+   "resumen": "Animation Magazine rinde homenaje a figuras de la animación y los VFX que fallecieron este año, entre ellas Roger Allers (codirector de 'El rey león'), Peter Cullen (la voz de Optimus Prime) y Marjane Satrapi (codirectora de 'Persépolis'). También recuerda la ceremonia anual Afternoon of Remembrance del 30 de enero.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-19",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/in-memoriam-remembering-the-animation-and-vfx-industry-friends-we-lost-in-2026/",
+   "apa": "Animation Magazine. (2026, 19 de diciembre). In memoriam: Remembering the animation and VFX industry friends we lost in 2026. Animation Magazine. https://www.animationmagazine.net/2026/12/in-memoriam-remembering-the-animation-and-vfx-industry-friends-we-lost-in-2026/"
+  },
+  {
+   "titulo": "Skydance y Xbox preparan una película de 'Halo' y una serie de 'Warcraft'",
+   "resumen": "Skydance y Xbox ampliaron su alianza para desarrollar la primera película de 'Halo' y una serie basada en 'Warcraft' de Blizzard, con Jonathan Nolan, Lisa Joy y Athena Wickham (Kilter Films, 'Fallout') como productores ejecutivos. Aún no hay reparto ni fechas; es otra muestra del auge de las adaptaciones de videojuegos.",
+   "fuente": "AWN",
+   "fecha": "2026-12-19",
+   "categoria": "Cine",
+   "url": "https://www.awn.com/news/skydance-and-xbox-set-halo-movie-warcraft-series",
+   "apa": "Sarto, D. (2026, 19 de diciembre). Skydance and Xbox set 'Halo' movie, 'Warcraft' series. AWN. https://www.awn.com/news/skydance-and-xbox-set-halo-movie-warcraft-series"
+  },
+  {
+   "titulo": "Los efectos visuales de 'Project Hail Mary': planetas, títeres alienígenas y espacio infinito",
+   "resumen": "La película tiene 2,018 planos de VFX de Framestore, ILM, Sony Pictures Imageworks, BUG y Wylie Co.; el alienígena Rocky combinó un títere real operado por cinco titiriteros con animación CG para los movimientos grandes y el borrado de varillas. El Astrophage se creó filmando ferrofluido y lana ardiendo, un buen ejemplo de efectos prácticos al servicio del CG.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-18",
+   "categoria": "Cine",
+   "url": "https://www.animationmagazine.net/2026/12/the-vfx-of-project-hail-mary-planets-alien-puppets-and-infinite-space/",
+   "apa": "Hogg, T. (2026, 18 de diciembre). The VFX of 'Project Hail Mary': Planets, alien puppets and infinite space. Animation Magazine. https://www.animationmagazine.net/2026/12/the-vfx-of-project-hail-mary-planets-alien-puppets-and-infinite-space/"
+  },
+  {
+   "titulo": "Elliott Gonzo construye un planeta moribundo en un escenario LED para 'CHAOSGOD'",
+   "resumen": "El director rodó en unos días este cinemático de fantasía oscura de 100 segundos en un escenario LED con unas 30 personas: los paisajes se hicieron en Unreal Engine para la pantalla y se combinaron con rocas y fogata físicas. Cuenta también un problema real de producción virtual: un softbox grande interfirió con el tracking de cámara y la imagen del muro LED se retrasaba.",
+   "fuente": "AWN",
+   "fecha": "2026-12-18",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/vfxworld/elliott-gonzo-builds-dying-planet-led-stage-chaosgod",
+   "apa": "Sarto, D. (2026, 18 de diciembre). Elliott Gonzo builds a dying planet on an LED stage for 'CHAOSGOD'. AWN. https://www.awn.com/vfxworld/elliott-gonzo-builds-dying-planet-led-stage-chaosgod"
+  },
+  {
+   "titulo": "Resumen de empleos de estudios de AWN, 18 de diciembre: 50 vacantes de animación y VFX en el mundo",
+   "resumen": "AWN reúne 50 vacantes nuevas tomadas de los sitios de empleo de los estudios; Netflix y Riot Games buscan cinco puestos cada uno y Framestore cuatro. Entre ellas hay un principal animation artist en Riot Shanghai y un senior FX TD en Framestore Londres; útil para que los estudiantes conozcan los perfiles que pide la industria.",
+   "fuente": "AWN",
+   "fecha": "2026-12-18",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/awn-studio-jobs-roundup-december-18-50-animation-and-vfx-openings-worldwide",
+   "apa": "Sarto, D. (2026, 18 de diciembre). AWN studio jobs roundup, December 18: 50 animation and VFX openings worldwide. AWN. https://www.awn.com/news/awn-studio-jobs-roundup-december-18-50-animation-and-vfx-openings-worldwide"
+  },
+  {
+   "titulo": "J.A. Bayona se suma a la versión de acción real de 'Attack on Titan' de Warner Bros.",
+   "resumen": "El director de 'La sociedad de la nieve' dirigirá y producirá la adaptación del manga de Hajime Isayama, con Justin Kuritzkes reescribiendo un guion que lleva más de una década en desarrollo. Japón ya había hecho dos películas de acción real de la franquicia.",
+   "fuente": "AWN",
+   "fecha": "2026-12-18",
+   "categoria": "Cine",
+   "url": "https://www.awn.com/news/ja-bayona-boards-warner-bros-live-action-attack-titan",
+   "apa": "Sarto, D. (2026, 18 de diciembre). J.A. Bayona boards Warner Bros.' live-action 'Attack on Titan'. AWN. https://www.awn.com/news/ja-bayona-boards-warner-bros-live-action-attack-titan"
+  },
   {
    "titulo": "'Lilo & Scratch': devolverle la anarquía a Stitch y la experimentación a Disney Animation",
    "resumen": "Malcon Pierce, codirector del corto que se proyecta antes de 'Hexed', explica el nuevo pipeline híbrido que permitió a los artistas de animación 2D y CG trabajar lado a lado, eligiendo la técnica plano por plano. Stitch se hizo en CG, la gatita Scratch a mano y los efectos 2D y CG se montaron sobre fondos de acuarela, una cuarta parte de ellos tomados de la película de 2002.",
@@ -63,6 +117,15 @@
    "categoria": "Televisión",
    "url": "https://www.animationmagazine.net/2026/12/mickeys-home-alone-sets-abc-premiere-for-christmas-eve/",
    "apa": "Milligan, M. (2026, 18 de diciembre). 'Mickey's Home Alone' sets ABC premiere for Christmas Eve. Animation Magazine. https://www.animationmagazine.net/2026/12/mickeys-home-alone-sets-abc-premiere-for-christmas-eve/"
+  },
+  {
+   "titulo": "El estudio asistido por IA de Mark Stern animará 'Expeditionary Force'",
+   "resumen": "Intelligent Animation, estudio que usa IA dirigido por el exjefe de programación de Syfy Mark Stern, produce un piloto animado de 30 minutos basado en la saga de ciencia ficción de Craig Alanson, quien escribe el guion. El narrador de los audiolibros, R.C. Bray, dará voz a los protagonistas y el piloto se lanzará directo al público.",
+   "fuente": "AWN",
+   "fecha": "2026-12-17",
+   "categoria": "Televisión",
+   "url": "https://awn.com/news/mark-sterns-ai-assisted-studio-animate-expeditionary-force",
+   "apa": "Sarto, D. (2026, 17 de diciembre). Mark Stern's AI-assisted studio to animate 'Expeditionary Force'. AWN. https://awn.com/news/mark-sterns-ai-assisted-studio-animate-expeditionary-force"
   },
   {
    "titulo": "14 000 cuadros, cero cortes: mira completo 'Saba', el corto de Liron Topaz preseleccionado al Óscar (exclusiva)",
@@ -153,69 +216,6 @@
    "categoria": "Animación",
    "url": "https://www.animationmagazine.net/2026/12/the-cat-in-the-hat-filmmakers-share-drawing-tips-in-home-release-bonus-feature-first-look/",
    "apa": "Milligan, M. (2026, 16 de diciembre). 'The Cat in the Hat' filmmakers share drawing tips in home release bonus feature first-look. Animation Magazine. https://www.animationmagazine.net/2026/12/the-cat-in-the-hat-filmmakers-share-drawing-tips-in-home-release-bonus-feature-first-look/"
-  },
-  {
-   "titulo": "Cartoon Network International aprueba la serie preescolar en 2D 'Barbara!', de Hanna-Barbera Studios Europe",
-   "resumen": "La comedia adapta el libro ilustrado 'Barbara Throws a Wobbler' de Nadia Shireen y la dirigirá Joris van Hulzen, veterano director de 'Peppa Pig'. Sigue a Barbara y sus amigos mientras sus estados de ánimo cobran vida; aún no tiene fecha de estreno.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-16",
-   "categoria": "Televisión",
-   "url": "https://www.cartoonbrew.com/series/cartoon-network-barbara-hanna-barbera-studios-europe-270764.html",
-   "apa": "Lang, J. (2026, 16 de diciembre). Cartoon Network International greenlights 2D preschool series 'Barbara!' from Hanna-Barbera Studios Europe. Cartoon Brew. https://www.cartoonbrew.com/series/cartoon-network-barbara-hanna-barbera-studios-europe-270764.html"
-  },
-  {
-   "titulo": "Los showrunners de 'TED: The Animated Series' hablan de reimaginar a los amigos en 2D",
-   "resumen": "Paul Corrigan y Brad Walsh cuentan cómo llevaron al oso de Seth MacFarlane a la animación 2D tradicional, con diseños basados en bocetos del propio MacFarlane y animación de Rough Draft Studios. La serie se estrenó en Peacock el 17 de diciembre con ocho episodios y tendrá más en 2027.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-15",
-   "categoria": "Televisión",
-   "url": "https://www.animationmagazine.net/2026/12/ted-the-animated-series-showrunners-on-reimagining-the-thunder-buddies-in-2d/",
-   "apa": "Zahed, R. (2026, 15 de diciembre). 'TED: The Animated Series' showrunners on reimagining the thunder buddies in 2D. Animation Magazine. https://www.animationmagazine.net/2026/12/ted-the-animated-series-showrunners-on-reimagining-the-thunder-buddies-in-2d/"
-  },
-  {
-   "titulo": "Capcom recurre a MAPPA, Wit Studio y otros 7 estudios para 'Resident Evil Fragments'",
-   "resumen": "La antología animada de nueve episodios, cada uno de un estudio y director distinto, contará historias no vistas de los juegos principales, de 'Resident Evil Zero' a 'Village'. Los tres primeros episodios llegan el 19 de marzo de 2027 junto con la Anniversary Edition de 'Resident Evil Requiem'.",
-   "fuente": "AWN",
-   "fecha": "2026-12-15",
-   "categoria": "Animación",
-   "url": "https://www.awn.com/news/capcom-taps-mappa-wit-studio-and-7-more-resident-evil-fragments",
-   "apa": "Sarto, D. (2026, 15 de diciembre). Capcom taps MAPPA, Wit Studio and 7 more for 'Resident Evil Fragments'. AWN. https://www.awn.com/news/capcom-taps-mappa-wit-studio-and-7-more-resident-evil-fragments"
-  },
-  {
-   "titulo": "Untold Studios muestra los efectos visuales de 'The Invisible Horse' de Disney",
-   "resumen": "El estudio creó un reno CG completo en más de 100 planos que solo se percibe por el pasto mordido, las huellas y millones de copos de nieve modelados. En el rodaje usaron un rig de silla para que el actor 'montara' al animal, borrado en postproducción, y convirtieron un rodaje de verano en Vancouver en un paisaje invernal.",
-   "fuente": "AWN",
-   "fecha": "2026-12-15",
-   "categoria": "Cine",
-   "url": "https://www.awn.com/news/untold-studios-shares-disneys-invisible-horse-vfx",
-   "apa": "Sarto, D. (2026, 15 de diciembre). Untold Studios shares Disney's 'The Invisible Horse' VFX. AWN. https://www.awn.com/news/untold-studios-shares-disneys-invisible-horse-vfx"
-  },
-  {
-   "titulo": "Se revelan las preselecciones completas al Óscar: 'Wildwood' entra en cuatro listas, incluidas Fotografía y Efectos Visuales",
-   "resumen": "La Academia anunció las preselecciones de 12 categorías de los premios 99; el stop-motion de Laika 'Wildwood' quedó en Efectos Visuales, Fotografía, Música y Canción, algo inusual para una película animada. En Cortometraje Animado avanzan 15 títulos, entre ellos dos cortos estudiantiles: 'Gauze' (Gobelins) y 'The Undying Pain of Existence' (Filmakademie Baden-Württemberg).",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-15",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/awards/2027-oscars-shortlists-wildwood-animation-vfx-270638.html",
-   "apa": "Lang, J. (2026, 15 de diciembre). Full Oscars shortlists unveiled: 'Wildwood' makes four shortlists, including cinematography and VFX. Cartoon Brew. https://www.cartoonbrew.com/awards/2027-oscars-shortlists-wildwood-animation-vfx-270638.html"
-  },
-  {
-   "titulo": "GKIDS fija para abril el estreno en EE. UU. de 'Chiikawa the Movie', la película más taquillera de Japón en 2026",
-   "resumen": "La película, dirigida por Kei Oikawa y animada por el estudio Cypic, llegará a cines de EE. UU. y Canadá el 9 de abril de 2027 en japonés y doblada al inglés. En Japón ya recaudó unos 121 millones de dólares y es la 12.ª más taquillera de su historia.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-15",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/distribution/chiikawa-the-movie-gkids-us-release-date-270604.html",
-   "apa": "Lang, J. (2026, 15 de diciembre). GKIDS sets April U.S. release for 'Chiikawa the Movie,' Japan's highest-grossing film of 2026. Cartoon Brew. https://www.cartoonbrew.com/distribution/chiikawa-the-movie-gkids-us-release-date-270604.html"
-  },
-  {
-   "titulo": "Sundance 2027 elige 10 cortos animados, entre ellos lo nuevo de Anna Mantzaris, Carl Jones y Joseph Pelling",
-   "resumen": "Es la primera selección de cortos del festival en su nueva sede de Boulder, Colorado (21 al 31 de enero). Destacan 'States', del dúo polaco Kijek y Adamski, único estreno mundial animado, y 'Please' de Anna Mantzaris; cuatro cortos podrán verse también en línea.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-15",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/festivals/sundance-2027-animated-shorts-lineup-270600.html",
-   "apa": "Lang, J. (2026, 15 de diciembre). Sundance 2027 picks 10 animated shorts, including latest from Anna Mantzaris, Carl Jones, and Joseph Pelling. Cartoon Brew. https://www.cartoonbrew.com/festivals/sundance-2027-animated-shorts-lineup-270600.html"
   }
  ]
 }
