@@ -46,7 +46,7 @@ button{font:inherit;cursor:pointer}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
 .field{display:flex;flex-direction:column;gap:5px;min-width:0}
 .field>label,.lbl{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-input[type=text],select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:0;width:100%}
+input[type=text],input[type=email],select{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:0;width:100%}
 .group{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg)}
 .group span{padding:8px 4px 8px 10px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
 .group input{border:0;border-radius:0;background:transparent;width:3.2em;font-weight:600;padding-left:2px;font-variant-numeric:tabular-nums}
@@ -159,6 +159,57 @@ input[type=text],select{font:inherit;color:var(--fg);background:var(--bg);border
 .pmsg{font-size:13.5px;padding:10px 12px;border-radius:8px;background:var(--chip)}
 .pmsg.err{color:var(--warn)}.pmsg.ok{color:var(--ok)}
 .storenote{font-size:12.5px;color:var(--muted);margin:0}
+/* tipos de horario */
+.modes{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;align-self:flex-start;flex-wrap:wrap;max-width:100%}
+.mode{border:0;background:none;color:var(--muted);font-weight:600;padding:9px 18px;border-radius:9px;font-size:14px}
+.mode:hover{color:var(--fg)}
+.mode[aria-selected=true]{background:var(--accent);color:var(--accent-ink)}
+.sub .nm small{display:block;font-weight:500;color:var(--muted);font-size:11.5px;margin-top:2px;letter-spacing:.01em}
+.sub .cr{display:flex;align-items:center;gap:6px}
+.sub .x{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:6px;padding:0 7px;line-height:20px;font-size:14px}
+.sub .x:hover{color:var(--warn);border-color:var(--warn)}
+.sub .x.confirm{background:var(--warn);color:var(--surface);border-color:var(--warn);font-size:11.5px}
+.sub .group.sm{grid-column:1/-1;font-size:12px;background:var(--surface)}
+.group.sm span{padding:5px 2px 5px 8px;font-size:12px}.group.sm input{padding:5px 4px;font-size:12px}
+.sub.add{cursor:default;border-style:dashed;grid-template-columns:1fr}
+.addf{display:grid;gap:6px}.addf select,.addf input[type=text]{font-size:12.5px;padding:6px 8px;background:var(--surface)}
+.addf .row2 .btn{flex:0 0 auto;padding:6px 14px}
+.ttl .q b{font-weight:700}
+.batch .blist{display:flex;flex-direction:column;gap:6px}
+.brow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.brow.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.brow .meta,.irow .meta{display:block;font-size:12px;color:var(--muted)}
+.brow .act{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.brow .btn,#bBulk .btn{padding:5px 10px;font-size:12.5px}
+.linkish{border-style:dashed}
+.tag-ok{color:var(--ok);font-weight:600}.warnt{color:var(--warn);font-weight:600}
+.saved .kind{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--chip);border-radius:6px;padding:1px 7px;margin-right:8px;vertical-align:1px}
+.impbox,.mailbox{max-width:780px}
+.ilist{display:flex;flex-direction:column;gap:8px}
+.irow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.irow>input{margin-top:4px;width:16px;height:16px;accent-color:var(--accent)}
+.irow.off{opacity:.6}
+.irow .ifs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.irow .ifs>*{flex:1 1 170px;min-width:0}
+.irow details{margin-top:6px}.irow summary{cursor:pointer;font-size:12.5px;color:var(--warn)}
+.irow ul{margin:4px 0 0;padding-left:18px;font-size:12.5px;color:var(--muted)}
+.mbox .iper{grid-template-columns:minmax(0,320px)}
+.mllist{display:flex;flex-direction:column;gap:10px}
+.mail{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+details.mail>summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+details.mail>summary span{color:var(--muted);font-size:13px}
+details.mail[open]>summary{margin-bottom:4px}
+details.mail>:not(summary){margin-top:8px}
+.mrow{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:8px;font-size:13.5px}
+.mrow>span,.mrow>label{color:var(--muted);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.mbody{background:#fff;color:#222;border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.mbox .mbody p{color:#222}
+.matt{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);align-self:flex-start;overflow-wrap:anywhere;max-width:100%}
+.pdfb{background:var(--r);color:#fff;font-weight:700;font-size:10.5px;padding:2px 5px;border-radius:4px}
+.mbox img.mthumb{max-width:360px;width:100%}
+.mbox .mstat{margin:0;font-size:12.5px;color:var(--muted)}.mbox .mstat:empty{display:none}
+.mbox .mstat.ok{color:var(--ok);font-weight:600}.mbox .mstat.err{color:var(--warn)}
+.mlact{justify-content:space-between;align-items:center}
 @media (max-width:520px){.saved{grid-template-columns:1fr}.saved .act{justify-content:flex-start}}
 @media (prefers-reduced-motion:no-preference){.sub,.btn{transition:border-color .15s,box-shadow .15s}}
 </style>
@@ -167,21 +218,29 @@ input[type=text],select{font:inherit;color:var(--fg);background:var(--bg);border
   <header class="apphead">
     <div>
       <h1 class="apptitle">Horarios IAEV</h1>
-      <p>Arma el horario de un grupo con las materias del mapa curricular de Ingeniería en Animación y Efectos Visuales. <a href="./admin.html" id="backAnimapp">← Volver a ANIMAPP</a></p>
+      <p><span id="appSub"></span> <a href="./admin.html" id="backAnimapp">← Volver a ANIMAPP</a></p>
     </div>
-    <div class="actions">
+    <div class="actions" id="edActions">
+      <button class="btn" id="impBtn" type="button">Importar Excel</button>
       <button class="btn danger" id="clearBtn" type="button">Limpiar horario</button>
       <details class="exp" id="expMenu"><summary class="btn" role="button">Exportar ▾</summary>
         <div class="menu">
           <button type="button" data-fmt="pdf">PDF <small>para imprimir</small></button>
           <button type="button" data-fmt="png">PNG <small>imagen nítida</small></button>
-          <button type="button" data-fmt="jpg">JPEG <small>imagen ligera</small></button>
-          <button type="button" data-fmt="json">JSON <small>datos del horario</small></button>
+          <button type="button" data-fmt="jpg" data-m="grp">JPEG <small>imagen ligera</small></button>
+          <button type="button" data-fmt="json" data-m="grp">JSON <small>datos del horario</small></button>
         </div></details>
-      <button class="btn" id="pubBtn" type="button">Publicar en ANIMAPP</button>
+      <button class="btn" id="pubBtn" type="button" data-m="grp">Publicar en ANIMAPP</button>
+      <button class="btn" id="mailBtn" type="button" data-m="doc">Enviar por correo</button>
       <button class="btn primary" id="saveBtn" type="button">Guardar</button>
     </div>
   </header>
+
+  <div class="modes" role="tablist" aria-label="Tipo de horario">
+    <button class="mode" role="tab" type="button" data-mode="grp">Grupos</button>
+    <button class="mode" role="tab" type="button" data-mode="doc">Docentes</button>
+    <button class="mode" role="tab" type="button" data-mode="lab">Laboratorios</button>
+  </div>
 
   <div class="tabs" role="tablist" aria-label="Vistas">
     <button class="tab" role="tab" id="tabEd" aria-selected="true" aria-controls="viewEditor" type="button">Editor</button>
@@ -190,17 +249,34 @@ input[type=text],select{font:inherit;color:var(--fg);background:var(--bg);border
 
   <div class="view" id="viewEditor" role="tabpanel" aria-labelledby="tabEd">
 
-  <section class="panel" aria-label="Datos del grupo">
+  <section class="panel batch" id="batchPanel" aria-labelledby="bTitle" hidden>
+    <div class="palhead"><div><h2 id="bTitle">Importados</h2><p id="bSub"></p></div><div class="actions" id="bBulk"></div></div>
+    <div class="blist" id="bList"></div>
+  </section>
+
+  <section class="panel" aria-label="Datos del horario">
     <div class="fields">
-      <div class="field">
+      <div class="field" data-m="doc">
+        <label for="docName">Docente</label>
+        <input id="docName" type="text" list="docList" autocomplete="off" placeholder="Nombre del docente"><datalist id="docList"></datalist>
+      </div>
+      <div class="field" data-m="doc">
+        <label for="docEmail">Correo del docente</label>
+        <input id="docEmail" type="email" autocomplete="off" placeholder="correo@upsrj.edu.mx">
+      </div>
+      <div class="field" data-m="lab">
+        <label for="labSel">Laboratorio</label>
+        <select id="labSel"></select>
+      </div>
+      <div class="field" data-m="grp">
         <label for="grpNum">Grupo</label>
         <div class="group"><span>IAEV-PA-</span><input id="grpNum" type="text" inputmode="numeric" maxlength="2" autocomplete="off" aria-label="Número de grupo (2 dígitos)"></div>
       </div>
-      <div class="field">
+      <div class="field" data-m="grp">
         <label for="bis">Generación</label>
         <select id="bis"><option value="">Sin generación</option><option value="BIS 26">BIS 26</option><option value="BIS 27">BIS 27</option><option value="BIS 28">BIS 28</option><option value="BIS 29">BIS 29</option><option value="BIS 30">BIS 30</option><option value="BIS 31">BIS 31</option><option value="BIS 32">BIS 32</option><option value="BIS 33">BIS 33</option><option value="BIS 34">BIS 34</option><option value="BIS 35">BIS 35</option><option value="BIS 36">BIS 36</option><option value="BIS 37">BIS 37</option><option value="BIS 38">BIS 38</option><option value="BIS 39">BIS 39</option><option value="BIS 40">BIS 40</option><option value="BIS 41">BIS 41</option><option value="BIS 42">BIS 42</option><option value="BIS 43">BIS 43</option><option value="BIS 44">BIS 44</option><option value="BIS 45">BIS 45</option><option value="BIS 46">BIS 46</option><option value="BIS 47">BIS 47</option><option value="BIS 48">BIS 48</option><option value="BIS 49">BIS 49</option><option value="BIS 50">BIS 50</option></select>
       </div>
-      <div class="field">
+      <div class="field" data-m="grp">
         <label for="quarter">Cuatrimestre</label>
         <select id="quarter"></select>
       </div>
@@ -209,6 +285,7 @@ input[type=text],select{font:inherit;color:var(--fg);background:var(--bg);border
         <div class="seg" role="group" aria-labelledby="turnoLbl">
           <button type="button" id="tM" aria-pressed="true">Matutino<small>7:00 – 16:00</small></button>
           <button type="button" id="tV" aria-pressed="false">Vespertino<small>11:00 – 20:00</small></button>
+          <button type="button" id="tC" aria-pressed="false">Completo<small>7:00 – 20:00</small></button>
         </div>
       </div>
       <div class="field">
@@ -219,26 +296,26 @@ input[type=text],select{font:inherit;color:var(--fg);background:var(--bg);border
           <option value="SEPTEMBER - DECEMBER">Septiembre – Diciembre</option>
         </select><select id="year" aria-label="Año"></select></div>
       </div>
-      <div class="field">
+      <div class="field" data-m="grp">
         <label for="tutHD">Tutor(a) de desarrollo humano</label>
         <input id="tutHD" type="text" autocomplete="off">
       </div>
-      <div class="field">
+      <div class="field" data-m="grp">
         <label for="tutAc">Tutor(a) académico</label>
         <input id="tutAc" type="text" autocomplete="off">
       </div>
     </div>
   </section>
 
-  <section class="panel" aria-label="Materias del cuatrimestre">
+  <section class="panel" aria-label="Materias y clases">
     <div class="palhead">
       <div>
         <h2 id="palTitle">Materias</h2>
-        <p>Marca los días de cada materia y elige de qué hora a qué hora. También puedes elegir la materia y pintar con clic o arrastrando sobre la tabla; clic sobre un bloque igual lo quita.</p>
+        <p id="palIntro"></p>
       </div>
     </div>
     <div class="palette" id="palette"></div>
-    <p class="hint">Horas/semana sugeridas = horas del plan ÷ 15 semanas; el contador se pone naranja si te pasas. El docente y el aula de cada materia aparecen en la hoja. Los salones vienen de los planos de edificios de ANIMAPP.</p>
+    <p class="hint" id="palHint"></p>
   </section>
 
   <div class="sheetwrap">
@@ -280,6 +357,25 @@ input[type=text],select{font:inherit;color:var(--fg);background:var(--bg);border
     <p class="pmsg" id="pMsg" hidden></p>
   </div>
 </div>
+<div class="modal" id="mailModal" hidden>
+  <div class="mbox mailbox" role="dialog" aria-modal="true" aria-labelledby="mlTitle">
+    <div class="mhead"><h3 id="mlTitle">Enviar horario por correo</h3><button class="btn" id="mlClose" type="button">Cerrar</button></div>
+    <p id="mlNote"></p>
+    <div class="mllist" id="mlList"></div>
+    <div class="actions mlact"><span class="pwho" id="mlFrom"></span><button class="btn primary" id="mlGo" type="button">Enviar correo</button></div>
+    <p class="pmsg" id="mlMsg" hidden></p>
+  </div>
+</div>
+<div class="modal" id="impModal" hidden>
+  <div class="mbox impbox" role="dialog" aria-modal="true" aria-labelledby="iTitle">
+    <div class="mhead"><h3 id="iTitle">Importar desde Excel</h3><button class="btn" id="iClose" type="button">Cerrar</button></div>
+    <p id="iNote"></p>
+    <div class="fields iper"><div class="field"><label for="iPeriod">Periodo (cuatrimestre)</label><div class="row2"><select id="iPeriod"></select><select id="iYear" aria-label="Año"></select></div><span class="pwho" id="iPerNote"></span></div></div>
+    <div class="ilist" id="iList"></div><datalist id="docList2"></datalist>
+    <div class="actions"><button class="btn primary" id="iGo" type="button">Pasar al generador</button></div>
+  </div>
+</div>
+<input type="file" id="xlsIn" accept=".xlsx,.xls,.xlsm,.ods,.csv" hidden>
 <div class="modal" id="modal" hidden>
   <div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mTitle">
     <div class="mhead"><h3 id="mTitle">Imagen del horario</h3>
@@ -322,13 +418,18 @@ const BUILD=[
    ['Electrical Metrology Laboratory','METRA ELECTRICAL METROLOGY LAB'],['Computer Aided Design Laboratory','METRA CAD LAB'],['Prototype Laboratory','METRA PROTOTYPE LAB'],
    ['Physical Metrology Laboratory','METRA PHYSICAL METROLOGY LAB'],['Thermometry Laboratory','METRA THERMOMETRY LAB'],
    ['Mixed Reality and Motion Capture Laboratory','METRA MIXED REALITY & MOCAP LAB'],['Propulsion Systems Laboratory','METRA PROPULSION SYSTEMS LAB'],['Innovation Room','METRA INNOVATION ROOM']]},
+ {id:'OT',n:'Otro lugar',rooms:[]},
 ];
 const bOf=id=>BUILD.find(b=>b.id===id);
 function roomLabel(a){if(!a||!a.b)return '';const b=bOf(a.b);if(!b)return '';
-  if(a.r==='otro')return (a.o||'').trim()?(b.id==='LC'?'LC ':b.id==='MC'?'METRA ':b.id+' ')+a.o.trim():'';
+  if(a.r==='otro'){const o=(a.o||'').trim();return o?(b.id==='OT'?o.toUpperCase():(b.id==='LC'?'LC ':b.id==='MC'?'METRA ':b.id+' ')+o):''}
   const r=b.rooms[+a.r];return r?r[1]:''}
 // Docentes de IAEV (sección de equipo de ANIMAPP) y materias de la carrera donde se pueden elegir
 const PROFES=['Aziz David Carrizales Álvarez','Carmina Nayelli Hernández Hurtado','Elia Zermeño Ortiz','Germán Antonio Hernández Huerta','Isaí Raymundo Aragón Pacheco','Juan Carlos Salgado Robles','Juan Francisco Zamora Flores','Melanie Ruiz Juárez','Víctor David Ibarra Priego'];
+// Correos institucionales de la Academia (los mismos de las reglas de ANIMAPP)
+const EMAILS={'Aziz David Carrizales Álvarez':'acarrizalez@upsrj.edu.mx','Carmina Nayelli Hernández Hurtado':'chernandez@upsrj.edu.mx','Elia Zermeño Ortiz':'ezermeno@upsrj.edu.mx',
+ 'Germán Antonio Hernández Huerta':'ghernandez@upsrj.edu.mx','Isaí Raymundo Aragón Pacheco':'iraragon@upsrj.edu.mx','Juan Carlos Salgado Robles':'jsalgado@upsrj.edu.mx',
+ 'Juan Francisco Zamora Flores':'jzamora@upsrj.edu.mx','Melanie Ruiz Juárez':'mruiz@upsrj.edu.mx','Víctor David Ibarra Priego':'vibarra@upsrj.edu.mx'};
 const IAEV_SUBS=new Set(['Dibujo y técnicas de representación','Historia del arte','Narrativa y guionismo','Comunicación y habilidades digitales',
  'Dibujo digital y teoría del color','Anatomía humana y animal','Storyboard',
  'Semiótica y creación de personajes','Fundamentos de la animación','Taller de escultura y maquetas','Proyecto integrador I',
@@ -337,39 +438,56 @@ const IAEV_SUBS=new Set(['Dibujo y técnicas de representación','Historia del a
  'Habilidades gerenciales','Fundamentos y producción de efectos visuales','Introducción a la animación 3D','Rigging','Texturizado e iluminación 3D','Cinematografía',
  'Dinámicos y fluidos','Rendering','Animación de personajes en 3D','Rigging facial','Composición de efectos','Motion graphics',
  'Dinámicos de tela y cabello','Postproducción digital','Animación 3D avanzada','Motores gráficos','Propiedad intelectual','Proyecto integrador III']);
-const normT=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/^(mtr[oa]|dra?|lic|ing)\.?\s+/,'').trim();
+const LABS={R1:{n:'Render Lab 1',h:'RENDER LAB 01',f:'Render-Lab-1'},R2:{n:'Render Lab 2',h:'RENDER LAB 02',f:'Render-Lab-2'},
+ CA:{n:'Laboratorio de Cine y Audio',h:'LABORATORIO DE CINE Y AUDIO',f:'Lab-Cine-y-Audio'},ART:{n:'Lab Art',h:'LAB ART',f:'Lab-Art'},MOD:{n:'Modeling Lab',h:'MODELING LAB',f:'Modeling-Lab'}};
+const normT=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/^(mtr[oa]|dra?|lic|ing)\.?\s+/,'').trim();
+const cmp=s=>normT(s).replace(/english/g,'ingles').replace(/[^a-z0-9]/g,'');
+const slug=s=>normT(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'docente';
+const fileSafe=s=>String(s||'Docente').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'')||'Docente';
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const clone=o=>JSON.parse(JSON.stringify(o));
+const EMAIL_RX=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PINK='#f49fbf', CYCLE=['#b3d9ec','#f5985f','#79a6e8','#8cc3ae','#c8a9db','#e8cd5e','#a8d5a2','#f2b880'];
 const DAYS=['MONDAY','TUESDAY','WEDNESDAY','THURSDAY','FRIDAY'];
-const TURNOS={M:7,V:11}, NROWS=9;
+const TURNOS={M:[7,9],V:[11,9],C:[7,13]}, TLAB={M:'Matutino',V:'Vespertino',C:'Completo'};
+const QUARTERS=['1','2','3','4','5','7','8','9']; // sin propedéutico, 6.º ni 10.º (estadías)
+const PER={'JANUARY - APRIL':['ENE-ABR','Enero – Abril',1],'MAY - AUGUST':['MAY-AGO','Mayo – Agosto',2],'SEPTEMBER - DECEMBER':['SEP-DIC','Septiembre – Diciembre',3]};
 const $=s=>document.getElementById(s);
-const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const up=s=>(s||'').toUpperCase();
 const qOf=k=>PLAN.find(p=>p.k===k);
 const defColor=(k,i)=>{const n=qOf(k).subs[i][0];return /^Inglés|lengua inglesa/.test(n)?PINK:CYCLE[(i-1+CYCLE.length)%CYCLE.length]};
+const isPlanId=id=>/^(P|\d{1,2})-\d+$/.test(id);
+const fmtDate=iso=>{try{return new Date(iso).toLocaleDateString('es-MX',{day:'numeric',month:'short'})}catch(e){return ''}};
+function profMatch(t){const x=normT(t);if(!x)return '';for(const p of PROFES){const w=normT(p).split(/\s+/).filter(s=>s.length>2);if(w.filter(s=>x.includes(s)).length>=2)return p}return ''}
 
 /* ---- estado ---- */
 const KEY='horarios-iaev-v1';
 const SAMPLE_ROOMS=()=>({'2-1':{b:'LC',r:'3'},'2-2':{b:'LC',r:'4'},'2-3':{b:'LC',r:'3'},'2-4':{b:'LC',r:'7'},'2-5':{b:'LC',r:'4'},'2-6':{b:'LC',r:'4'}});
 function sampleSched(){ // horario real del grupo IAEV-PA-08, 2.º cuatrimestre
   const c={}, put=(d,h0,h1,i)=>{for(let h=h0;h<h1;h++)c[d+'-'+h]={s:'2-'+i}};
-  put(0,7,9,5,'LAB ART');put(0,9,11,0,'');put(0,13,15,2,'LC 04');
-  put(1,7,9,4,'RENDER LAB 02');put(1,9,11,0,'');put(1,11,14,6,'LAB ART');
-  put(2,7,9,5,'LAB ART');put(2,9,11,0,'');put(2,11,13,2,'LAB ART');put(2,13,15,1,'LC 04');
-  put(3,7,9,4,'RENDER LAB 02');put(3,9,11,0,'');put(3,11,13,6,'LAB ART');put(3,13,15,3,'LC 04');
-  put(4,7,8,4,'RENDER LAB 02');put(4,8,9,5,'LAB ART');put(4,9,11,0,'');put(4,11,13,3,'RENDER LAB 02');put(4,13,15,1,'LC 04');
+  put(0,7,9,5);put(0,9,11,0);put(0,13,15,2);
+  put(1,7,9,4);put(1,9,11,0);put(1,11,14,6);
+  put(2,7,9,5);put(2,9,11,0);put(2,11,13,2);put(2,13,15,1);
+  put(3,7,9,4);put(3,9,11,0);put(3,11,13,6);put(3,13,15,3);
+  put(4,7,8,4);put(4,8,9,5);put(4,9,11,0);put(4,11,13,3);put(4,13,15,1);
   return {turno:'M',bis:'BIS 30',tutHD:'Ximena Hernández',tutAc:'Germán Antonio Hernández Huerta',cells:c,colors:{},rooms:SAMPLE_ROOMS(),
     teachers:{'2-1':'Ximena Hernández','2-4':'Melanie Ruiz Juárez','2-5':'Aziz David Carrizales Álvarez','2-6':'Elia Zermeño Ortiz','2-2':'Mtro. Omar Mauricio Gomez Vazquez','2-3':'Mtro. Porfirio Esau Martinez'}};
 }
 let st=null;
 try{st=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
 if(!st||!st.scheds) st={num:'08',q:'2',period:'SEPTEMBER - DECEMBER',year:2026,scheds:{'08|2':sampleSched()}};
+st.mode=st.mode||'grp';st.docs=st.docs||{};st.labs=st.labs||{};st.labKey=LABS[st.labKey]?st.labKey:'R1';st.docKey=st.docKey||slug(PROFES[0]);
+if(!QUARTERS.includes(st.q))st.q='1';
 // versiones anteriores guardaban el aula en cada hora; ahora va por materia
 Object.entries(st.scheds).forEach(([k,s])=>{if(!s.rooms){s.rooms=k==='08|2'?SAMPLE_ROOMS():{};Object.values(s.cells).forEach(c=>delete c.r)}});
-Object.values(st.scheds).forEach(s=>Object.keys(s.teachers||{}).forEach(id=>{const v=normT(s.teachers[id]);if(!v||PROFES.includes(s.teachers[id]))return;
-  const m=PROFES.find(p=>normT(p).startsWith(v));if(m&&IAEV_SUBS.has(nameOf(id)))s.teachers[id]=m}));
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-const skey=()=>st.num+'|'+st.q;
+const newDoc=name=>({name,email:EMAILS[name]||'',turno:'C',items:[],cells:{},colors:{}});
+const newLab=()=>({turno:'C',items:[],cells:{},colors:{}});
 function cur(){
-  const k=skey();
+  if(st.mode==='doc'){if(!st.docs[st.docKey])st.docs[st.docKey]=newDoc(PROFES.find(p=>slug(p)===st.docKey)||st.docKey);return st.docs[st.docKey]}
+  if(st.mode==='lab'){if(!st.labs[st.labKey])st.labs[st.labKey]=newLab();return st.labs[st.labKey]}
+  const k=st.num+'|'+st.q;
   if(!st.scheds[k]){ // hereda turno, generación y tutores del último horario de ese grupo
     const prev=Object.entries(st.scheds).find(([kk])=>kk.startsWith(st.num+'|'));
     const p=prev?prev[1]:{};
@@ -377,22 +495,58 @@ function cur(){
   }
   return st.scheds[k];
 }
-let brush=null; // id de materia o 'erase'
+/* referencias a horarios (grupo, docente o laboratorio) */
+function curRef(){return st.mode==='grp'?{kind:'grp',num:st.num,q:st.q}:st.mode==='doc'?{kind:'doc',key:st.docKey}:{kind:'lab',key:st.labKey}}
+function refSched(r){return r.kind==='grp'?st.scheds[r.num+'|'+r.q]:r.kind==='doc'?st.docs[r.key]:st.labs[r.key]}
+function refName(r){const s=refSched(r)||{};return r.kind==='grp'?`IAEV-PA-${r.num} · ${qOf(r.q).es}`:r.kind==='doc'?(s.name||r.key):LABS[r.key].n}
+const sameRef=(a,b)=>a.kind===b.kind&&(a.kind==='grp'?a.num===b.num&&a.q===b.q:a.key===b.key);
+function applyRef(r){st.mode=r.kind;if(r.kind==='grp'){st.num=r.num;st.q=r.q}else if(r.kind==='doc')st.docKey=r.key;else st.labKey=r.key}
+async function withRef(r,fn){const prev=curRef();applyRef(r);renderSheet();await new Promise(ok=>requestAnimationFrame(()=>setTimeout(ok,30)));
+  try{return await fn()}finally{applyRef(prev);renderSheet()}}
+function openRef(r){applyRef(r);brush=null;all()}
+
+let brush=null; // id de materia/clase o 'erase'
+
+/* ---- materias y clases ---- */
+function itemOf(id,s){return ((s||cur()).items||[]).find(x=>x.id===id)}
+function itemName(it){const p=it&&it.i>=0&&qOf(it.q);return p&&p.subs[it.i]?p.subs[it.i][0]:(it&&it.txt)||'?'}
+function nameOf(id){if(isPlanId(id)){const [k,i]=id.split('-');const q=qOf(k);return q&&q.subs[+i]?q.subs[+i][0]:'?'}return itemName(itemOf(id))}
+function colorOf(id){const s=cur();if(s.colors&&s.colors[id])return s.colors[id];if(isPlanId(id)){const [k,i]=id.split('-');return defColor(k,+i)}
+  const its=s.items||[],ix=its.findIndex(x=>x.id===id);if(ix>=0&&/^Inglés/.test(itemName(its[ix])))return PINK;return CYCLE[Math.max(0,ix)%CYCLE.length]}
+function hoursShown(){const [h0,n]=TURNOS[cur().turno]||TURNOS.M;return Array.from({length:n},(_,i)=>h0+i)}
+function blkSub(id){const s=cur();if(st.mode==='grp')return roomLabel(s.rooms[id]);const it=itemOf(id);if(!it)return '';
+  return [it.g?'IAEV-PA-'+it.g:'',st.mode==='doc'?roomLabel(it):(it.t||'')].filter(Boolean).join(' · ')}
 
 /* ---- controles ---- */
 const qSel=$('quarter');
-// Sin propedéutico, 6.º ni 10.º (estadías): solo los cuatrimestres con clases
-const QUARTERS=['1','2','3','4','5','7','8','9'];
-if(!QUARTERS.includes(st.q))st.q='1';
-PLAN.filter(p=>QUARTERS.includes(p.k)).forEach(p=>{const o=document.createElement('option');o.value=p.k;o.textContent=p.es;qSel.append(o)});
-const ySel=$('year');for(let y=2025;y<=2031;y++){const o=document.createElement('option');o.value=y;o.textContent=y;ySel.append(o)}
+PLAN.filter(p=>QUARTERS.includes(p.k)).forEach(p=>qSel.add(new Option(p.es,p.k)));
+const ySel=$('year');for(let y=2025;y<=2031;y++)ySel.add(new Option(y,y));
+Object.entries(LABS).forEach(([k,l])=>$('labSel').add(new Option(l.n,k)));
+const MODE_TXT={grp:'Arma el horario de un grupo con las materias del mapa curricular de Ingeniería en Animación y Efectos Visuales.',
+  doc:'Arma el horario de cada docente con sus clases y grupos, descárgalo o envíaselo por correo.',
+  lab:'Arma el horario de uso de cada laboratorio: Render Lab 1 y 2, Cine y Audio, Lab Art y Modeling Lab.'};
+const PAL_TXT={grp:'Marca los días de cada materia y elige de qué hora a qué hora. También puedes elegir la materia y pintar con clic o arrastrando sobre la tabla; clic sobre un bloque igual lo quita.',
+  doc:'Agrega cada clase del docente (materia y grupo), elige su aula y marca días y horas. También puedes pintar sobre la tabla.',
+  lab:'Agrega cada clase que usa el laboratorio (materia, grupo y docente) y marca días y horas. También puedes pintar sobre la tabla.'};
+const HINT_TXT={grp:'Horas/semana sugeridas = horas del plan ÷ 15 semanas; el contador se pone naranja si te pasas. El docente y el aula de cada materia aparecen en la hoja. Los salones vienen de los planos de edificios de ANIMAPP.',
+  doc:'Las horas sugeridas salen del plan de estudios (horas ÷ 15 semanas). El grupo y el aula aparecen en cada bloque de la hoja.',
+  lab:'El grupo y el docente aparecen en cada bloque de la hoja; en la columna de la derecha queda la lista de clases con su docente.'};
 
 function syncInputs(){
+  document.querySelectorAll('[data-m]').forEach(el=>el.hidden=!el.dataset.m.split(' ').includes(st.mode));
+  document.querySelectorAll('.mode').forEach(b=>b.setAttribute('aria-selected',b.dataset.mode===st.mode));
+  $('appSub').textContent=MODE_TXT[st.mode];$('palIntro').textContent=PAL_TXT[st.mode];$('palHint').textContent=HINT_TXT[st.mode];
   const s=cur();
   $('grpNum').value=st.num;qSel.value=st.q;$('period').value=st.period;ySel.value=st.year;
-  {const bs=$('bis');if(s.bis&&![...bs.options].some(o=>o.value===s.bis))bs.add(new Option(s.bis,s.bis));bs.value=s.bis||'';}$('tutHD').value=s.tutHD||'';$('tutAc').value=s.tutAc||'';
-  $('tM').setAttribute('aria-pressed',s.turno==='M');$('tV').setAttribute('aria-pressed',s.turno==='V');
+  {const bs=$('bis');if(s.bis&&![...bs.options].some(o=>o.value===s.bis))bs.add(new Option(s.bis,s.bis));bs.value=s.bis||'';}
+  $('tutHD').value=s.tutHD||'';$('tutAc').value=s.tutAc||'';
+  if(st.mode==='doc'){$('docName').value=s.name||'';$('docEmail').value=s.email||'';
+    const names=[...new Set([...PROFES,...Object.values(st.docs).map(d=>d.name).filter(Boolean)])];
+    $('docList').innerHTML=names.map(n=>`<option value="${esc(n)}">`).join('')}
+  $('labSel').value=st.labKey;
+  ['M','V','C'].forEach(t=>$('t'+t).setAttribute('aria-pressed',(s.turno||'M')===t));
 }
+document.querySelectorAll('.mode').forEach(b=>b.onclick=()=>{if(st.mode===b.dataset.mode)return;st.mode=b.dataset.mode;brush=null;all()});
 $('grpNum').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,2)});
 $('grpNum').addEventListener('change',e=>{let v=e.target.value.replace(/\D/g,'');if(!v){e.target.value=st.num;return}
   st.num=v.padStart(2,'0');brush=null;all()});
@@ -400,12 +554,11 @@ qSel.addEventListener('change',()=>{st.q=qSel.value;brush=null;all()});
 $('period').addEventListener('change',e=>{st.period=e.target.value;all()});
 ySel.addEventListener('change',e=>{st.year=+e.target.value;all()});
 [['bis','bis'],['tutHD','tutHD'],['tutAc','tutAc']].forEach(([id,f])=>$(id).addEventListener('input',e=>{cur()[f]=e.target.value;renderSheet();save()}));
-$('tM').onclick=()=>{cur().turno='M';all()};$('tV').onclick=()=>{cur().turno='V';all()};
-
-/* ---- paleta ---- */
-function hoursShown(){const h0=TURNOS[cur().turno];return Array.from({length:NROWS},(_,i)=>h0+i)}
-function colorOf(id){const s=cur();if(s.colors[id])return s.colors[id];const [k,i]=id.split('-');return defColor(k,+i)}
-function nameOf(id){const [k,i]=id.split('-');const q=qOf(k);return q&&q.subs[+i]?q.subs[+i][0]:'?'}
+['M','V','C'].forEach(t=>$('t'+t).onclick=()=>{cur().turno=t;all()});
+$('docName').addEventListener('change',e=>{let v=e.target.value.trim();if(!v){e.target.value=cur().name||'';return}
+  v=PROFES.find(p=>normT(p)===normT(v))||v;const k=slug(v);if(!st.docs[k])st.docs[k]=newDoc(v);st.docKey=k;brush=null;all()});
+$('docEmail').addEventListener('input',e=>{cur().email=e.target.value.trim();save()});
+$('labSel').addEventListener('change',e=>{st.labKey=e.target.value;brush=null;all()});
 
 /* ---- días y horas por materia ---- */
 const DLAB=['Lun','Mar','Mié','Jue','Vie'];
@@ -420,13 +573,13 @@ function dayRows(id,nm){
     const to=hs.map(h=>h+1).map(h=>`<option value="${h}"${on&&r[1]===h?' selected':''}>${fmt(h)}</option>`).join('');
     const k=id+'-'+d;
     return `<div class="day" data-d="${d}"><label><input type="checkbox" id="dc-${k}"${on?' checked':''}>${dl}</label>
-      <select id="df-${k}" aria-label="${nm}, ${DAYS[d]}: desde"${on?'':' disabled'}>${from}</select><span class="to">a</span>
-      <select id="dt-${k}" aria-label="${nm}, ${DAYS[d]}: hasta"${on?'':' disabled'} data-len="${on?r[1]-r[0]:1}">${to}</select></div>`}).join('')}
+      <select id="df-${k}" aria-label="${esc(nm)}, ${DAYS[d]}: desde"${on?'':' disabled'}>${from}</select><span class="to">a</span>
+      <select id="dt-${k}" aria-label="${esc(nm)}, ${DAYS[d]}: hasta"${on?'':' disabled'} data-len="${on?r[1]-r[0]:1}">${to}</select></div>`}).join('')}
 function defaultRange(id,d,tgt){
   // copia el horario de otro día marcado; si no hay, toma el primer hueco libre
   for(let o=0;o<5;o++){const r=dayRange(id,o);if(r)return r}
-  const s=cur(),hs=hoursShown(),len=Math.max(1,Math.min(2,tgt));
-  for(const h of hs){if(h+len>hs[0]+NROWS)break;let free=true;for(let x=h;x<h+len;x++)if(s.cells[d+'-'+x])free=false;if(free)return[h,h+len]}
+  const s=cur(),hs=hoursShown(),len=Math.max(1,Math.min(2,tgt||2));
+  for(const h of hs){if(h+len>hs[0]+hs.length)break;let free=true;for(let x=h;x<h+len;x++)if(s.cells[d+'-'+x])free=false;if(free)return[h,h+len]}
   return [hs[0],hs[0]+len]}
 function setDay(id,d,a,z){
   const s=cur(),hs=hoursShown();
@@ -438,92 +591,142 @@ function setDay(id,d,a,z){
 }
 function refresh(focusId){renderPalette();renderSheet();save();const el=focusId&&document.getElementById(focusId);el&&el.focus()}
 
+/* ---- paleta ---- */
+let addQ='1';
 function renderPalette(){
-  const q=qOf(st.q),s=cur(),pal=$('palette');
-  $('palTitle').textContent='Materias · '+q.es;
-  // solo cuenta horas visibles en el turno
-  const hs=new Set(hoursShown()),n={};
+  const s=cur(),m=st.mode,pal=$('palette'),hs=new Set(hoursShown()),n={};
   Object.entries(s.cells).forEach(([k,c])=>{if(hs.has(+k.split('-')[1]))n[c.s]=(n[c.s]||0)+1});
+  let list;
+  if(m==='grp'){const q=qOf(st.q);$('palTitle').textContent='Materias · '+q.es;
+    list=q.subs.map(([nm,hrs],i)=>({id:q.k+'-'+i,nm,tgt:Math.round(hrs/15),hrs}))}
+  else{$('palTitle').textContent=m==='doc'?'Clases de '+(s.name||'este docente'):'Clases en '+LABS[st.labKey].n;
+    list=s.items.map(it=>{const p=it.i>=0&&qOf(it.q)&&qOf(it.q).subs[it.i];return {id:it.id,nm:itemName(it),tgt:p?Math.round(p[1]/15):null,hrs:p?p[1]:null,it}})}
   pal.innerHTML='';
-  q.subs.forEach(([nm,hrs],i)=>{
-    const id=q.k+'-'+i,tgt=Math.round(hrs/15),have=n[id]||0;
-    const b=document.createElement('div');b.className='sub';b.tabIndex=0;b.setAttribute('role','button');
-    b.setAttribute('aria-pressed',brush===id);
-    b.innerHTML=`<span class="sw" style="background:${colorOf(id)}"><input type="color" id="col-${id}" value="${colorOf(id)}" aria-label="Color de ${nm}"></span>
-      <span class="nm">${nm}</span><span class="cnt ${have>tgt?'over':have===tgt?'done':''}" title="${hrs} h en el plan">${have} / ${tgt} h</span>
-      ${IAEV_SUBS.has(nm)?`<select class="tsel" id="tsel-${id}" aria-label="Docente de ${nm}"><option value="">Docente…</option>${PROFES.map(p=>`<option>${esc(p)}</option>`).join('')}<option value="__otro">Otro…</option></select>`:''}
-      <input class="tch" type="text" id="tch-${id}" placeholder="${IAEV_SUBS.has(nm)?'Escribe el nombre del docente':'Docente'}" value="${esc(s.teachers[id]||'')}" autocomplete="off" aria-label="Docente de ${nm}">
-      <div class="aula"><select id="bld-${id}" aria-label="Edificio de ${nm}"></select><select id="rm-${id}" aria-label="Salón de ${nm}"></select></div>
-      <input class="room" type="text" id="oth-${id}" placeholder="Escribe el salón" autocomplete="off" aria-label="Otro salón para ${nm}" hidden>
-      <div class="days">${dayRows(id,nm)}</div>`;
-    const pick=()=>{brush=brush===id?null:id;renderPalette()};
-    b.addEventListener('click',e=>{if(e.target.closest('input,select,label'))return;pick()});
-    b.addEventListener('keydown',e=>{if(e.target!==b)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}});
-    const ti=b.querySelector('.tch'),tsel=b.querySelector('.tsel');
-    ti.addEventListener('input',e=>{s.teachers[id]=e.target.value;renderSheet();save()});
-    if(tsel){s.tOtro=s.tOtro||{};const v=s.teachers[id]||'';
-      const showT=()=>{ti.hidden=tsel.value!=='__otro'};
-      tsel.value=PROFES.includes(v)?v:(v||s.tOtro[id])?'__otro':'';showT();
-      tsel.addEventListener('change',()=>{if(tsel.value==='__otro'){s.tOtro[id]=true;s.teachers[id]='';ti.value='';showT();ti.focus()}
-        else{delete s.tOtro[id];s.teachers[id]=tsel.value;showT()}renderSheet();save()});}
-    const a=s.rooms[id]||(s.rooms[id]={}),bs=b.querySelector('#bld-'+CSS.escape(id)),rs=b.querySelector('#rm-'+CSS.escape(id)),os=b.querySelector('#oth-'+CSS.escape(id));
-    bs.innerHTML='<option value="">Edificio…</option>'+BUILD.map(x=>`<option value="${x.id}">${x.n}</option>`).join('');
-    const fillRooms=()=>{const bd=bOf(a.b);rs.disabled=!bd;
-      rs.innerHTML=bd?'<option value="">Salón…</option>'+bd.rooms.map((r,j)=>`<option value="${j}">${esc(r[0])}</option>`).join('')+'<option value="otro">Otro…</option>':'<option value="">Salón…</option>';
-      rs.value=a.r||'';os.hidden=a.r!=='otro';os.value=a.o||''};
-    bs.value=a.b||'';fillRooms();
-    bs.addEventListener('change',()=>{a.b=bs.value;a.r='';a.o='';fillRooms();renderSheet();save()});
-    rs.addEventListener('change',()=>{a.r=rs.value;fillRooms();if(a.r==='otro')os.focus();renderSheet();save()});
-    os.addEventListener('input',()=>{a.o=os.value;renderSheet();save()});
-    b.querySelectorAll('.day').forEach(row=>{
-      const d=+row.dataset.d,cb=row.querySelector('input'),[f,t]=row.querySelectorAll('select');
-      cb.addEventListener('change',()=>{if(cb.checked){const r=defaultRange(id,d,tgt);setDay(id,d,r[0],r[1])}else setDay(id,d,null);refresh(cb.id)});
-      f.addEventListener('change',()=>{let a=+f.value,z=+t.value;if(z<=a)z=Math.min(a+(+t.dataset.len||1),hoursShown()[0]+NROWS);setDay(id,d,a,z);refresh(f.id)});
-      t.addEventListener('change',()=>{let a=+f.value,z=+t.value;if(z<=a)a=z-1;setDay(id,d,a,z);refresh(t.id)});
-    });
-    const ci=b.querySelector('input[type=color]');
-    ci.addEventListener('input',e=>{s.colors[id]=e.target.value;b.querySelector('.sw').style.background=e.target.value;renderSheet();save()});
-    pal.append(b);
-  });
+  list.forEach(o=>pal.append(subCard(o,s,n[o.id]||0)));
+  if(m!=='grp')pal.append(addCard(s));
   const er=document.createElement('button');er.type='button';er.className='sub erase';er.setAttribute('aria-pressed',brush==='erase');
   er.innerHTML='<span class="nm">Borrador</span><span class="cnt">quita horas</span>';
   er.onclick=()=>{brush=brush==='erase'?null:'erase';renderPalette()};
   pal.append(er);
 }
+function subCard(o,s,have){
+  const m=st.mode,{id,nm,tgt,it}=o;
+  const b=document.createElement('div');b.className='sub';b.tabIndex=0;b.setAttribute('role','button');b.setAttribute('aria-pressed',brush===id);
+  const sub=it?[it.g?'IAEV-PA-'+it.g:'',it.i>=0?qOf(it.q).es:'Otra actividad'].filter(Boolean).join(' · '):'';
+  const cnt=tgt!=null?`<span class="cnt ${have>tgt?'over':have===tgt?'done':''}"${o.hrs?` title="${o.hrs} h en el plan"`:''}>${have} / ${tgt} h</span>`:`<span class="cnt">${have} h</span>`;
+  const withT=m==='lab'||(m==='grp'&&IAEV_SUBS.has(nm)), showT=m!=='doc', showR=m!=='lab';
+  b.innerHTML=`<span class="sw" style="background:${colorOf(id)}"><input type="color" id="col-${id}" value="${colorOf(id)}" aria-label="Color de ${esc(nm)}"></span>
+    <span class="nm">${esc(nm)}${sub?`<small>${esc(sub)}</small>`:''}</span><span class="cr">${cnt}${it?`<button type="button" class="x" data-del title="Quitar esta clase" aria-label="Quitar ${esc(nm)}">×</button>`:''}</span>
+    ${it?`<div class="group sm"><span>IAEV-PA-</span><input id="g-${id}" type="text" inputmode="numeric" maxlength="2" value="${esc(it.g||'')}" aria-label="Grupo de ${esc(nm)}" placeholder="00"></div>`:''}
+    ${showT&&withT?`<select class="tsel" id="tsel-${id}" aria-label="Docente de ${esc(nm)}"><option value="">Docente…</option>${PROFES.map(p=>`<option>${esc(p)}</option>`).join('')}<option value="__otro">Otro…</option></select>`:''}
+    ${showT?`<input class="tch" type="text" id="tch-${id}" placeholder="${withT?'Escribe el nombre del docente':'Docente'}" autocomplete="off" aria-label="Docente de ${esc(nm)}">`:''}
+    ${showR?`<div class="aula"><select id="bld-${id}" aria-label="Edificio de ${esc(nm)}"></select><select id="rm-${id}" aria-label="Salón de ${esc(nm)}"></select></div>
+    <input class="room" type="text" id="oth-${id}" placeholder="Escribe el salón" autocomplete="off" aria-label="Otro salón para ${esc(nm)}" hidden>`:''}
+    <div class="days">${dayRows(id,nm)}</div>`;
+  const pick=()=>{brush=brush===id?null:id;renderPalette()};
+  b.addEventListener('click',e=>{if(e.target.closest('input,select,label,button'))return;pick()});
+  b.addEventListener('keydown',e=>{if(e.target!==b)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}});
+  if(it){
+    const gi=b.querySelector('#g-'+CSS.escape(id));
+    gi.addEventListener('input',()=>{gi.value=gi.value.replace(/\D/g,'').slice(0,2)});
+    gi.addEventListener('change',()=>{it.g=gi.value?gi.value.padStart(2,'0'):'';renderPalette();renderSheet();save()});
+    const x=b.querySelector('[data-del]');
+    x.addEventListener('click',()=>{if(!x.classList.contains('confirm')){x.classList.add('confirm');x.textContent='¿Quitar?';setTimeout(()=>{if(x.isConnected){x.classList.remove('confirm');x.textContent='×'}},3000);return}
+      s.items=s.items.filter(q=>q.id!==id);Object.keys(s.cells).forEach(k=>{if(s.cells[k].s===id)delete s.cells[k]});if(brush===id)brush=null;refresh();toast('Clase quitada')});
+  }
+  if(showT){ // docente: en grupos por materia, en laboratorios por clase
+    const ti=b.querySelector('.tch'),tsel=b.querySelector('.tsel');
+    const get=()=>m==='grp'?(s.teachers[id]||''):(it.t||''),set=v=>{if(m==='grp')s.teachers[id]=v;else it.t=v};
+    const flags=m==='grp'?(s.tOtro=s.tOtro||{}):(it.tOtro=it.tOtro||{});
+    ti.value=get();
+    ti.addEventListener('input',e=>{set(e.target.value);renderSheet();save()});
+    if(tsel){const v=get();const showI=()=>{ti.hidden=tsel.value!=='__otro'};
+      tsel.value=PROFES.includes(v)?v:(v||flags[id])?'__otro':'';showI();
+      tsel.addEventListener('change',()=>{if(tsel.value==='__otro'){flags[id]=true;set('');ti.value='';showI();ti.focus()}
+        else{delete flags[id];set(tsel.value);showI()}renderSheet();save()});}
+  }
+  if(showR){ // aula: en grupos por materia, en docentes por clase
+    const a=m==='grp'?(s.rooms[id]||(s.rooms[id]={})):it,bs=b.querySelector('#bld-'+CSS.escape(id)),rs=b.querySelector('#rm-'+CSS.escape(id)),os=b.querySelector('#oth-'+CSS.escape(id));
+    bs.innerHTML='<option value="">Edificio…</option>'+BUILD.map(x=>`<option value="${x.id}">${x.n}</option>`).join('');
+    const fillRooms=()=>{const bd=bOf(a.b);rs.disabled=!bd;
+      rs.innerHTML=bd?'<option value="">Salón…</option>'+bd.rooms.map((r,j)=>`<option value="${j}">${esc(r[0])}</option>`).join('')+'<option value="otro">Otro…</option>':'<option value="">Salón…</option>';
+      rs.value=a.r||'';os.hidden=a.r!=='otro';os.value=a.o||''};
+    bs.value=a.b||'';fillRooms();
+    bs.addEventListener('change',()=>{a.b=bs.value;a.r=bs.value==='OT'?'otro':'';a.o='';fillRooms();if(a.r==='otro')os.focus();renderSheet();save()});
+    rs.addEventListener('change',()=>{a.r=rs.value;fillRooms();if(a.r==='otro')os.focus();renderSheet();save()});
+    os.addEventListener('input',()=>{a.o=os.value;renderSheet();save()});
+  }
+  b.querySelectorAll('.day').forEach(row=>{
+    const d=+row.dataset.d,cb=row.querySelector('input'),[f,t]=row.querySelectorAll('select');
+    cb.addEventListener('change',()=>{if(cb.checked){const r=defaultRange(id,d,tgt);setDay(id,d,r[0],r[1])}else setDay(id,d,null);refresh(cb.id)});
+    f.addEventListener('change',()=>{const hs=hoursShown();let a=+f.value,z=+t.value;if(z<=a)z=Math.min(a+(+t.dataset.len||1),hs[0]+hs.length);setDay(id,d,a,z);refresh(f.id)});
+    t.addEventListener('change',()=>{let a=+f.value,z=+t.value;if(z<=a)a=z-1;setDay(id,d,a,z);refresh(t.id)});
+  });
+  const ci=b.querySelector('input[type=color]');
+  ci.addEventListener('input',e=>{(s.colors=s.colors||{})[id]=e.target.value;b.querySelector('.sw').style.background=e.target.value;renderSheet();save()});
+  return b;
+}
+function addCard(s){
+  const b=document.createElement('div');b.className='sub add';
+  b.innerHTML=`<span class="nm">Agregar clase</span>
+    <div class="addf">
+      <select id="addQ" aria-label="Cuatrimestre de la clase">${QUARTERS.map(k=>`<option value="${k}"${k===addQ?' selected':''}>${qOf(k).es}</option>`).join('')}<option value="x"${addQ==='x'?' selected':''}>Otra actividad</option></select>
+      <select id="addS" aria-label="Materia"${addQ==='x'?' hidden':''}>${addQ==='x'?'':qOf(addQ).subs.map((x,i)=>`<option value="${i}">${esc(x[0])}</option>`).join('')}</select>
+      <input id="addT" type="text" placeholder="Nombre de la actividad (p. ej. Asesorías)" autocomplete="off"${addQ==='x'?'':' hidden'}>
+      <div class="row2"><div class="group sm"><span>IAEV-PA-</span><input id="addG" type="text" inputmode="numeric" maxlength="2" placeholder="00" aria-label="Grupo"></div>
+      <button class="btn primary" id="addGo" type="button">Agregar</button></div>
+    </div>`;
+  b.querySelector('#addQ').addEventListener('change',e=>{addQ=e.target.value;renderPalette();const n=$('addQ');n&&n.focus()});
+  const gi=b.querySelector('#addG');gi.addEventListener('input',()=>{gi.value=gi.value.replace(/\D/g,'').slice(0,2)});
+  b.querySelector('#addGo').addEventListener('click',()=>{
+    const g=gi.value?gi.value.padStart(2,'0'):'';let it;
+    if(addQ==='x'){const t=b.querySelector('#addT').value.trim();if(!t){toast('Escribe el nombre de la actividad');return}it={id:uid(),q:'',i:-1,txt:t,g}}
+    else{const i=+b.querySelector('#addS').value;if(s.items.some(x=>x.q===addQ&&x.i===i&&x.g===g)){toast('Esa clase ya está en la lista');return}it={id:uid(),q:addQ,i,txt:'',g}}
+    s.items.push(it);brush=it.id;refresh();toast('Clase agregada: '+itemName(it)+(g?' · IAEV-PA-'+g:''))});
+  return b;
+}
 
 /* ---- hoja ---- */
-const up=s=>(s||'').toUpperCase();
 function renderSheet(){
-  const s=cur(),q=qOf(st.q);
+  const s=cur(),m=st.mode,hrs=hoursShown(),N=hrs.length;
   $('shTitle').textContent=`SCHEDULE ${st.period.replace(' - ',' -')} ${st.year}`;
-  $('shQ').innerHTML=`${esc(q.en)}<br>IAEV-PA-${esc(st.num)}${s.bis?` (${esc(up(s.bis))})`:''}`;
+  if(m==='grp')$('shQ').innerHTML=`${esc(qOf(st.q).en)}<br>IAEV-PA-${esc(st.num)}${s.bis?` (${esc(up(s.bis))})`:''}`;
+  else if(m==='doc')$('shQ').innerHTML=`TEACHER SCHEDULE<br><b>${esc(up(s.name))}</b>`;
+  else $('shQ').innerHTML=`LABORATORY SCHEDULE<br><b>${esc(LABS[st.labKey].h)}</b>`;
   const t=$('shTut');
-  t.innerHTML=(s.tutHD?`<div><b>Human development tutor:</b> ${esc(s.tutHD)}</div>`:'')+(s.tutAc?`<div><b>Academic tutor:</b> ${esc(s.tutAc)}</div>`:'');
-  t.hidden=!s.tutHD&&!s.tutAc;
+  t.innerHTML=m==='grp'?(s.tutHD?`<div><b>Human development tutor:</b> ${esc(s.tutHD)}</div>`:'')+(s.tutAc?`<div><b>Academic tutor:</b> ${esc(s.tutAc)}</div>`:''):'';
+  t.hidden=m!=='grp'||(!s.tutHD&&!s.tutAc);
 
-  const g=$('grid'),hrs=hoursShown();
+  const g=$('grid');
   g.style.gridTemplateColumns='104px repeat(5,minmax(0,1fr)) 142px 180px';
-  g.style.gridTemplateRows=`58px repeat(${NROWS},minmax(62px,auto))`;
+  g.style.gridTemplateRows=`58px repeat(${N},minmax(${N>9?54:62}px,auto))`;
   let h='<div class="gh" style="grid-area:1/1">HOUR</div>';
   DAYS.forEach((d,i)=>h+=`<div class="gh" style="grid-area:1/${i+2}">${d}</div>`);
-  h+='<div class="gh" style="grid-area:1/7/2/9;border-right:0">TEACHERS</div>';
+  h+=`<div class="gh" style="grid-area:1/7/2/9;border-right:0">${m==='doc'?'GROUPS':'TEACHERS'}</div>`;
   hrs.forEach((hr,r)=>{
     h+=`<div class="hr${r%2?' alt':''}" style="grid-area:${r+2}/1">${hr}:00 - ${hr+1}:00</div>`;
     DAYS.forEach((_,d)=>h+=`<button type="button" class="cell" data-d="${d}" data-h="${hr}" style="grid-area:${r+2}/${d+2}" aria-label="${DAYS[d]} ${hr}:00"></button>`);
   });
   // bloques: unir horas seguidas iguales y luego días contiguos idénticos
-  let blocks=[];
-  DAYS.forEach((_,d)=>{let r=0;while(r<NROWS){const c=s.cells[d+'-'+hrs[r]];if(!c){r++;continue}
-    let len=1;while(r+len<NROWS){const n=s.cells[d+'-'+hrs[r+len]];if(n&&n.s===c.s)len++;else break}
-    blocks.push({d,r,len,w:1,s:c.s,room:roomLabel(s.rooms[c.s])});r+=len}});
+  const blocks=[];
+  DAYS.forEach((_,d)=>{let r=0;while(r<N){const c=s.cells[d+'-'+hrs[r]];if(!c){r++;continue}
+    let len=1;while(r+len<N){const n=s.cells[d+'-'+hrs[r+len]];if(n&&n.s===c.s)len++;else break}
+    blocks.push({d,r,len,w:1,s:c.s,room:blkSub(c.s)});r+=len}});
   const merged=[];
   blocks.sort((a,b)=>a.r-b.r||a.d-b.d).forEach(b=>{const p=merged.find(m=>m.r===b.r&&m.len===b.len&&m.s===b.s&&m.room===b.room&&m.d+m.w===b.d);if(p)p.w++;else merged.push(b)});
   merged.forEach(b=>{
     h+=`<div class="blk${b.len===1?' short':''}${b.w===1&&/\S{15,}/.test(nameOf(b.s))?' long':''}" style="grid-area:${b.r+2}/${b.d+2}/span ${b.len}/span ${b.w};background:${colorOf(b.s)}"><span>${esc(up(nameOf(b.s)))}</span>${b.room?`<b>${esc(up(b.room))}</b>`:''}</div>`;
   });
-  // docentes: materias colocadas, en orden del plan
-  const used=q.subs.map((_,i)=>q.k+'-'+i).filter(id=>Object.entries(s.cells).some(([k,c])=>c.s===id&&hrs.includes(+k.split('-')[1])));
-  h+=`<div class="tlist" style="grid-area:2/7/${NROWS+2}/9">`+(used.length?used.map(id=>`<div class="trow"><div class="ts" style="background:${colorOf(id)}">${esc(up(nameOf(id)))}</div><div class="tn">${esc(up(s.teachers[id]||''))}</div></div>`).join(''):'<p class="empty">Aquí aparecen las materias colocadas con su docente.</p>')+'</div>';
+  // columna derecha: materias o clases colocadas, en orden
+  const hset=new Set(hrs),cnt={};Object.entries(s.cells).forEach(([k,c])=>{if(hset.has(+k.split('-')[1]))cnt[c.s]=(cnt[c.s]||0)+1});
+  const ids=m==='grp'?qOf(st.q).subs.map((_,i)=>st.q+'-'+i):s.items.map(x=>x.id);
+  const used=ids.filter(id=>cnt[id]);
+  const row=id=>{const it=m==='grp'?null:itemOf(id);
+    const ts=m==='lab'&&it&&it.g?`${nameOf(id)} · PA-${it.g}`:nameOf(id);
+    const tn=m==='grp'?(s.teachers[id]||''):m==='doc'?[it.g?'IAEV-PA-'+it.g:'',cnt[id]+' H/WEEK'].filter(Boolean).join(' · '):(it.t||'');
+    return `<div class="trow"><div class="ts" style="background:${colorOf(id)}">${esc(up(ts))}</div><div class="tn">${esc(up(tn))}</div></div>`};
+  const empty=m==='grp'?'Aquí aparecen las materias colocadas con su docente.':m==='doc'?'Aquí aparecen las clases colocadas con su grupo.':'Aquí aparecen las clases colocadas con su docente.';
+  h+=`<div class="tlist" style="grid-area:2/7/${N+2}/9">`+(used.length?used.map(row).join(''):`<p class="empty">${empty}</p>`)+'</div>';
   g.innerHTML=h;
 }
 
@@ -536,7 +739,7 @@ function apply(cell){
 const grid=$('grid');
 grid.addEventListener('pointerdown',e=>{
   const cell=e.target.closest('.cell');if(!cell)return;
-  if(!brush){toast('Primero elige una materia o el borrador');return}
+  if(!brush){toast(st.mode==='grp'?'Primero elige una materia o el borrador':'Primero elige una clase o el borrador');return}
   e.preventDefault();
   const c=cur().cells[cell.dataset.d+'-'+cell.dataset.h];
   drag={mode:brush==='erase'||(c&&c.s===brush)?'erase':'paint',last:null};
@@ -559,15 +762,24 @@ $('clearBtn').onclick=e=>{const b=e.currentTarget;
   if(b.classList.contains('confirm')){cur().cells={};b.classList.remove('confirm');b.textContent='Limpiar horario';clearTimeout(clearTimer);all();toast('Horario limpio');return}
   b.classList.add('confirm');b.textContent='¿Seguro? Clic otra vez';clearTimer=setTimeout(()=>{b.classList.remove('confirm');b.textContent='Limpiar horario'},4000)};
 
-/* ---- exportar (PDF, PNG, JPEG) ---- */
-const PER={'JANUARY - APRIL':['ENE-ABR','Enero – Abril',1],'MAY - AUGUST':['MAY-AGO','Mayo – Agosto',2],'SEPTEMBER - DECEMBER':['SEP-DIC','Septiembre – Diciembre',3]};
-const fileBase=()=>`Horario_IAEV-PA-${st.num}_${st.q==='P'?'Prope':st.q+'C'}_${PER[st.period][0]}-${st.year}`;
+/* ---- exportar (PDF, PNG, JPEG, JSON) ---- */
+function fileBaseFor(r){const p=PER[st.period][0]+'-'+st.year;
+  if(r.kind==='doc')return `Horario_${fileSafe((refSched(r)||{}).name)}_${p}`;
+  if(r.kind==='lab')return `Horario_${LABS[r.key].f}_${p}`;
+  return `Horario_IAEV-PA-${r.num}_${r.q==='P'?'Prope':r.q+'C'}_${p}`}
+const fileBase=()=>fileBaseFor(curRef());
 let hcP=null;const hasClaude=()=>hcP||(hcP=new Promise(r=>{if(window.top===window)return r(false);let n=0;(function t(){if(window.claude&&window.claude.use)return r(true);if(++n>20)return r(false);setTimeout(t,100)})()}));
 let dlP=null;const getDl=()=>dlP||(dlP=hasClaude().then(ok=>ok?window.claude.use('downloads'):null).catch(()=>null));
-async function snap(){await document.fonts.ready;return html2canvas($('sheet'),{scale:2,backgroundColor:'#ffffff',useCORS:true,windowWidth:1300})}
+async function snap(scale){await document.fonts.ready;return html2canvas($('sheet'),{scale:scale||2,backgroundColor:'#ffffff',useCORS:true,windowWidth:1300})}
 const toBlob=(c,type,q)=>new Promise(r=>c.toBlob(r,type,q));
+function pdfFromCanvas(canvas){
+  const {jsPDF}=window.jspdf,w=canvas.width,h=canvas.height,land=w>h;
+  const pdf=new jsPDF({orientation:land?'landscape':'portrait',unit:'pt',format:'letter'});
+  const pw=pdf.internal.pageSize.getWidth(),ph=pdf.internal.pageSize.getHeight(),m=24,k=Math.min((pw-2*m)/w,(ph-2*m)/h);
+  pdf.addImage(canvas.toDataURL('image/jpeg',.95),'JPEG',(pw-w*k)/2,(ph-h*k)/2,w*k,h*k);
+  return pdf.output('blob')}
 let lastBlob=null;
-// JSON legible del horario abierto (resumen por materia) + datos crudos para poder recuperarlo
+// JSON legible del horario de grupo abierto (resumen por materia) + datos crudos para poder recuperarlo
 function scheduleJSON(){
   const s=cur(),q=qOf(st.q),hs=hoursShown(),DN=['Lunes','Martes','Miércoles','Jueves','Viernes'];
   const materias=q.subs.map(([nm,hrs],i)=>{const id=q.k+'-'+i,dias=[];
@@ -579,29 +791,19 @@ function scheduleJSON(){
       docente:s.teachers[id]||'',edificio:bd?bd.n:'',salon:bd?(a.r==='otro'?(a.o||''):(bd.rooms[+a.r]||[''])[0]):'',aulaEnHoja:roomLabel(a),dias}});
   return {app:'Horarios IAEV',version:1,exportado:new Date().toISOString(),
     grupo:'IAEV-PA-'+st.num,generacion:s.bis||'',cuatrimestre:q.es,periodo:PER[st.period][1]+' '+st.year,
-    turno:s.turno==='V'?'Vespertino':'Matutino',tutorDesarrolloHumano:s.tutHD||'',tutorAcademico:s.tutAc||'',
+    turno:TLAB[s.turno]||'Matutino',tutorDesarrolloHumano:s.tutHD||'',tutorAcademico:s.tutAc||'',
     materias:materias.filter(m=>m.dias.length||m.docente||m.aulaEnHoja),
     datos:{num:st.num,q:st.q,period:st.period,year:st.year,sched:clone(s)}};
 }
-async function doExport(fmt){
-  $('expMenu').open=false;if(fmt!=='json')toast('Generando '+fmt.toUpperCase()+'…');
-  let canvas,blob;
-  try{
-    if(fmt==='json')blob=new Blob([JSON.stringify(scheduleJSON(),null,2)],{type:'application/json'});
-    else canvas=await snap();
-    if(fmt==='json');
-    else if(fmt==='png')blob=await toBlob(canvas,'image/png');
-    else if(fmt==='jpg')blob=await toBlob(canvas,'image/jpeg',.92);
-    else{
-      const {jsPDF}=window.jspdf,w=canvas.width,h=canvas.height,land=w>h;
-      const pdf=new jsPDF({orientation:land?'landscape':'portrait',unit:'pt',format:'letter'});
-      const pw=pdf.internal.pageSize.getWidth(),ph=pdf.internal.pageSize.getHeight(),m=24,k=Math.min((pw-2*m)/w,(ph-2*m)/h);
-      pdf.addImage(canvas.toDataURL('image/jpeg',.95),'JPEG',(pw-w*k)/2,(ph-h*k)/2,w*k,h*k);
-      blob=pdf.output('blob');
-    }
-  }catch(err){toast('No se pudo generar el archivo. Intenta de nuevo.');return}
-  const fname=fileBase()+'.'+fmt;
-  if(!await hasClaude()){ // fuera de Claude (Netlify u otro sitio): descarga directa
+async function makeBlob(fmt){
+  if(fmt==='json')return {blob:new Blob([JSON.stringify(scheduleJSON(),null,2)],{type:'application/json'})};
+  const canvas=await snap();
+  if(fmt==='png')return {blob:await toBlob(canvas,'image/png'),canvas};
+  if(fmt==='jpg')return {blob:await toBlob(canvas,'image/jpeg',.92),canvas};
+  return {blob:pdfFromCanvas(canvas),canvas};
+}
+async function saveBlob(blob,fname,canvas){
+  if(!await hasClaude()){ // fuera de Claude (ANIMAPP u otro sitio): descarga directa
     const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=fname;document.body.append(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Descargado: '+fname);return}
   const dl=await getDl();
@@ -609,32 +811,49 @@ async function doExport(fmt){
     try{await dl.save({filename:fname,data:blob});toast('Archivo listo');return}
     catch(e){if(e&&e.code==='declined')return;if(e&&e.code==='rate_limited'){toast('Ya hay una descarga pendiente');return}}
   }
-  if(fmt==='json'){ // sin descargas: copiar el texto
-    try{await navigator.clipboard.writeText(await blob.text());toast('No se pudo descargar; el JSON quedó copiado')}
-    catch(e){toast('No se pudo descargar el JSON aquí')}
+  if(!canvas){ // sin descargas: el JSON se copia; otros archivos no se pueden entregar aquí
+    if(/\.json$/.test(fname)){try{await navigator.clipboard.writeText(await blob.text());toast('No se pudo descargar; el JSON quedó copiado')}catch(e){toast('No se pudo descargar el JSON aquí')}}
+    else toast('Aquí no se pueden descargar archivos; usa el generador en ANIMAPP.');
     return}
   // sin descargas disponibles: mostrar la imagen para guardarla a mano
   const m=$('modal'),img=$('mImg');m.hidden=false;img.src=canvas.toDataURL('image/png');img.hidden=false;
   lastBlob=await toBlob(canvas,'image/png');
   $('mMsg').textContent='Aquí no se pudo descargar el archivo. Para guardarla: clic derecho sobre la imagen → "Guardar imagen como…" (en celular, mantén presionada la imagen).';
 }
+async function doExport(fmt){
+  $('expMenu').open=false;if(fmt!=='json')toast('Generando '+fmt.toUpperCase()+'…');
+  let out;try{out=await makeBlob(fmt)}catch(err){toast('No se pudo generar el archivo. Intenta de nuevo.');return}
+  await saveBlob(out.blob,fileBase()+'.'+fmt,out.canvas);
+}
 document.querySelectorAll('#expMenu .menu button').forEach(b=>b.onclick=()=>doExport(b.dataset.fmt));
 document.addEventListener('click',e=>{const d=$('expMenu');if(d.open&&!d.contains(e.target))d.open=false});
 $('mClose').onclick=()=>{$('modal').hidden=true};
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal')$('modal').hidden=true});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('modal').hidden=true;$('pubModal').hidden=true;$('expMenu').open=false}});
 $('copyImg').onclick=async()=>{
   try{if(!lastBlob)throw 0;await navigator.clipboard.write([new ClipboardItem({'image/png':lastBlob})]);toast('Imagen copiada')}
   catch(e){toast('Tu navegador no permitió copiar; usa "Guardar imagen como…"')}};
+const loaded={};
+function loadJS(u){return loaded[u]||(loaded[u]=new Promise((ok,ko)=>{const e=document.createElement('script');e.src=u;e.onload=ok;e.onerror=()=>{delete loaded[u];ko(new Error('No se pudo cargar '+u))};document.head.appendChild(e)}))}
+const LIB={xlsx:'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js',zip:'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js'};
+let busy=false;
+async function zipAll(refs,fmt){
+  if(busy)return;busy=true;
+  try{await loadJS(LIB.zip);const z=new JSZip();
+    for(const [i,r] of refs.entries()){toast(`Generando ${fmt.toUpperCase()} ${i+1} de ${refs.length}…`);
+      const {blob}=await withRef(r,()=>makeBlob(fmt));z.file(fileBaseFor(r)+'.'+fmt,blob)}
+    const kind={grp:'Grupos',doc:'Docentes',lab:'Laboratorios'}[refs[0].kind];
+    const out=await z.generateAsync({type:'blob'});await saveBlob(out,`Horarios_${kind}_${PER[st.period][0]}-${st.year}_${fmt.toUpperCase()}.zip`);
+  }catch(e){toast('No se pudo armar el ZIP: '+(e.message||e))}
+  finally{busy=false}
+}
 
 /* ---- horarios guardados por ciclo escolar ---- */
-// En claude.ai se guardan en la base del artefacto (los ve quien tenga acceso); si no está disponible, en este navegador.
+// En claude.ai se guardan en la base del artefacto; en ANIMAPP, en Firestore (solo docentes); si no, en este navegador.
 const LKEY='horarios-iaev-guardados';
 let saved=[],store=null,api=false,fsCol=null;
 const API='/api/horarios',CKEY='horarios-iaev-clave';
 const clave=()=>{try{return localStorage.getItem(CKEY)||''}catch(e){return''}};
-const docId=r=>`${r.year}-${PER[r.period][2]}__IAEV-PA-${r.num}__${r.q}`;
-const clone=o=>JSON.parse(JSON.stringify(o));
+const docId=r=>{const b=`${r.year}-${PER[r.period][2]}`;return r.kind==='doc'?`${b}__DOC__${r.key}`:r.kind==='lab'?`${b}__LAB__${r.key}`:`${b}__IAEV-PA-${r.num}__${r.q}`};
 function localList(){try{return JSON.parse(localStorage.getItem(LKEY)||'[]')}catch(e){return[]}}
 function localPut(list){try{localStorage.setItem(LKEY,JSON.stringify(list));return true}catch(e){return false}}
 function setSaved(list,note){saved=list;$('svCount').textContent=list.length;$('storeNote').textContent=note;renderSaved()}
@@ -681,7 +900,7 @@ async function fsReady(){ // pide sesión si falta y espera a que la colección 
 }
 async function initStore(){
   const fallback=()=>{store=null;setSaved(localList(),'Se guardan en este navegador. Otro equipo o navegador no los verá.')};
-  if(!await hasClaude()){ // en Netlify: función /api/horarios con Netlify Blobs
+  if(!await hasClaude()){
     if(await apiLoad(true)){api=true;setInterval(()=>{if(!document.hidden)apiLoad()},30000);
       document.addEventListener('visibilitychange',()=>{if(!document.hidden)apiLoad()});return}
     if(await fsInit())return; // en ANIMAPP (.dev): Firestore, para los docentes de la Academia
@@ -695,25 +914,28 @@ async function initStore(){
     setSaved(q.docs.map(d=>({id:d.id,...d.data()})),'Se guardan en este artefacto: cualquier persona con quien lo compartas podrá verlos.');
   },e=>{clearTimeout(timer);fallback()});
 }
-async function saveCurrent(){
-  const r={period:st.period,year:st.year,num:st.num,q:st.q,sched:clone(cur()),savedAt:new Date().toISOString()};
-  const id=docId(r),exists=saved.some(x=>x.id===id);
+async function saveRef(r,quiet){
+  const s=refSched(r);if(!s)return false;
+  const rec={kind:r.kind,period:st.period,year:st.year,sched:clone(s),savedAt:new Date().toISOString()};
+  if(r.kind==='grp'){rec.num=r.num;rec.q=r.q}else rec.key=r.key;
+  const id=docId(rec),exists=saved.some(x=>x.id===id);
   if(api==='fs'){
-    if(!await fsReady())return;
-    try{await fsCol.doc(id).set(r)}catch(e){toast(e.code==='permission-denied'?'Tu cuenta no puede guardar en ANIMAPP':'No se pudo guardar. Intenta de nuevo.');return}
+    if(!await fsReady())return false;
+    try{await fsCol.doc(id).set(rec)}catch(e){toast(e.code==='permission-denied'?'Tu cuenta no puede guardar en ANIMAPP':'No se pudo guardar. Intenta de nuevo.');return false}
   }else if(api){
-    let ok=false;try{ok=await apiSend('PUT',id,r)}catch(e){}
-    if(!ok){toast('No se pudo guardar. Revisa tu conexión o la clave.');return}
+    let ok=false;try{ok=await apiSend('PUT',id,rec)}catch(e){}
+    if(!ok){toast('No se pudo guardar. Revisa tu conexión o la clave.');return false}
     await apiLoad();
   }else if(store){
-    try{await store.collection('horarios').doc(id).set(r)}
-    catch(e){toast(e&&e.code==='quota_exceeded'?'Ya no hay espacio; elimina horarios viejos':'No se pudo guardar. Intenta de nuevo.');return}
+    try{await store.collection('horarios').doc(id).set(rec)}
+    catch(e){toast(e&&e.code==='quota_exceeded'?'Ya no hay espacio; elimina horarios viejos':'No se pudo guardar. Intenta de nuevo.');return false}
   }else{
-    const l=localList().filter(x=>x.id!==id);l.push({id,...r});
-    if(!localPut(l)){toast('Este navegador no permite guardar');return}
+    const l=localList().filter(x=>x.id!==id);l.push({id,...rec});
+    if(!localPut(l)){toast('Este navegador no permite guardar');return false}
     setSaved(l,$('storeNote').textContent);
   }
-  toast((exists?'Actualizado: ':'Guardado: ')+`IAEV-PA-${r.num}, ${qOf(r.q).es}, ${PER[r.period][1]} ${r.year}`);
+  if(!quiet)toast((exists?'Actualizado: ':'Guardado: ')+refName(r)+', '+PER[st.period][1]+' '+st.year);
+  return true;
 }
 async function removeSaved(id){
   if(api==='fs'){if(!await fsReady())return;try{await fsCol.doc(id).delete()}catch(e){toast('No se pudo eliminar');return}}
@@ -723,21 +945,28 @@ async function removeSaved(id){
   toast('Horario eliminado');
 }
 function openSaved(id){
-  const r=saved.find(x=>x.id===id);if(!r)return;
-  st.period=r.period;st.year=r.year;st.num=r.num;st.q=r.q;st.scheds[r.num+'|'+r.q]=clone(r.sched);
-  brush=null;all();showTab('ed');toast('Abierto: IAEV-PA-'+r.num+', '+qOf(r.q).es);
+  const r=saved.find(x=>x.id===id);if(!r)return;const kind=r.kind||'grp';
+  st.period=r.period;st.year=r.year;
+  if(kind==='grp'){st.scheds[r.num+'|'+r.q]=clone(r.sched);applyRef({kind,num:r.num,q:r.q})}
+  else if(kind==='doc'){st.docs[r.key]=clone(r.sched);applyRef({kind,key:r.key})}
+  else{st.labs[r.key]=clone(r.sched);applyRef({kind,key:r.key})}
+  brush=null;all();showTab('ed');toast('Abierto: '+refName(curRef()));
 }
+function savedLabel(r){const kind=r.kind||'grp',sc=r.sched||{};
+  if(kind==='doc')return ['Docente',sc.name||r.key];if(kind==='lab')return ['Laboratorio',(LABS[r.key]||{n:r.key}).n];
+  return ['Grupo',`IAEV-PA-${r.num}${sc.bis?' · '+sc.bis:''}`]}
 function renderSaved(){
   const box=$('savedList');
   if(!saved.length){box.innerHTML='<div class="savedempty"><b>Aún no hay horarios guardados.</b><br>Arma un horario en el Editor y presiona Guardar; aparecerá aquí, agrupado por ciclo escolar.</div>';return}
-  const groups={};saved.forEach(r=>{const k=r.year+'-'+PER[r.period][2];(groups[k]=groups[k]||{r,items:[]}).items.push(r)});
-  const qOrder=k=>k==='P'?0:+k;
+  const groups={};saved.forEach(r=>{if(!PER[r.period])return;const k=r.year+'-'+PER[r.period][2];(groups[k]=groups[k]||{r,items:[]}).items.push(r)});
+  const kOrder={grp:0,doc:1,lab:2},qOrder=k=>k==='P'?0:+k;
   box.innerHTML=Object.keys(groups).sort().reverse().map(k=>{const g=groups[k];
-    const items=g.items.sort((a,b)=>qOrder(a.q)-qOrder(b.q)||a.num.localeCompare(b.num));
+    const items=g.items.sort((a,b)=>kOrder[a.kind||'grp']-kOrder[b.kind||'grp']||qOrder(a.q)-qOrder(b.q)||String(a.num||a.key).localeCompare(String(b.num||b.key)));
     return `<div class="cycle"><h3>${PER[g.r.period][1]} ${g.r.year}<small>${items.length} horario${items.length>1?'s':''}</small></h3>`+
-      items.map(r=>{const sc=r.sched||{},hrs=Object.keys(sc.cells||{}).length;
-        return `<div class="saved"><div><div class="g">IAEV-PA-${esc(r.num)}${sc.bis?' · '+esc(sc.bis):''}</div>
-          <div class="meta">${esc(qOf(r.q).es)} · ${sc.turno==='V'?'Vespertino':'Matutino'} · ${hrs} h/semana · guardado ${new Date(r.savedAt).toLocaleString('es-MX',{dateStyle:'medium',timeStyle:'short'})}</div></div>
+      items.map(r=>{const sc=r.sched||{},hrs=Object.keys(sc.cells||{}).length,[kl,nm]=savedLabel(r);
+        const meta=[(r.kind||'grp')==='grp'?qOf(r.q).es:'',TLAB[sc.turno]||'Matutino',hrs+' h/semana','guardado '+new Date(r.savedAt).toLocaleString('es-MX',{dateStyle:'medium',timeStyle:'short'})].filter(Boolean).join(' · ');
+        return `<div class="saved"><div><div class="g"><span class="kind">${kl}</span>${esc(nm)}</div>
+          <div class="meta">${esc(meta)}</div></div>
           <div class="act"><button class="btn" type="button" data-open="${esc(r.id)}">Abrir</button><button class="btn danger" type="button" data-del="${esc(r.id)}">Eliminar</button></div></div>`}).join('')+'</div>'}).join('');
 }
 $('savedList').addEventListener('click',e=>{
@@ -746,34 +975,38 @@ $('savedList').addEventListener('click',e=>{
   if(d.classList.contains('confirm')){removeSaved(d.dataset.del);return}
   d.classList.add('confirm');d.textContent='¿Eliminar?';setTimeout(()=>{if(d.isConnected){d.classList.remove('confirm');d.textContent='Eliminar'}},4000);
 });
-$('saveBtn').onclick=saveCurrent;
+$('saveBtn').onclick=()=>saveRef(curRef());
 $('svSignIn').onclick=()=>fsSignIn();
 function showTab(t){const ed=t==='ed';$('viewEditor').hidden=!ed;$('viewSaved').hidden=ed;
-  $('tabEd').setAttribute('aria-selected',ed);$('tabSv').setAttribute('aria-selected',!ed);
-  $('saveBtn').hidden=!ed;$('pubBtn').hidden=!ed;$('clearBtn').hidden=!ed;$('expMenu').hidden=!ed}
+  $('tabEd').setAttribute('aria-selected',ed);$('tabSv').setAttribute('aria-selected',!ed);$('edActions').hidden=!ed}
 $('tabEd').onclick=()=>showTab('ed');$('tabSv').onclick=()=>{showTab('sv');if(api===true)apiLoad()};
 initStore();
 
-/* ---- publicar en ANIMAPP (Firebase: horarios/{cuatri} → archivos + partes) ---- */
+/* ---- Firebase de ANIMAPP (sesión, publicar, guardar) ---- */
 // Datos públicos de la app web de Firebase de ANIMAPP; la protección está en las reglas de Firestore (solo docentes escriben).
 const ANIMAPP_FB={apiKey:"AIzaSyAo6ZfqsRJN4dDHsFj1eJgHc-6b6VDz5LQ",authDomain:"animapp-iaev.firebaseapp.com",projectId:"animapp-iaev",
   storageBucket:"animapp-iaev.firebasestorage.app",messagingSenderId:"377989230534",appId:"1:377989230534:web:6d530d5ccac4119b61ccc7"};
 const ANIMAPP_TABS={'1':'1er','2':'2do','3':'3er','4':'4to','5':'5to','7':'7mo','8':'8vo','9':'9no'}; // pestañas que existen en ANIMAPP
 const FB_CHUNK=700000;
-let fbP=null;
+let fbP=null,fbNow=null;
 function loadFB(){ if(fbP) return fbP;
-  const B="https://cdn.jsdelivr.net/npm/firebase@10.12.2/",load=u=>new Promise((ok,ko)=>{const e=document.createElement('script');e.src=u;e.onload=ok;e.onerror=ko;document.head.appendChild(e)});
-  fbP=(async()=>{await load(B+'firebase-app-compat.js');await Promise.all([load(B+'firebase-auth-compat.js'),load(B+'firebase-firestore-compat.js')]);
+  const B="https://cdn.jsdelivr.net/npm/firebase@10.12.2/";
+  fbP=(async()=>{await loadJS(B+'firebase-app-compat.js');await Promise.all([loadJS(B+'firebase-auth-compat.js'),loadJS(B+'firebase-firestore-compat.js')]);
     const app=firebase.apps.find(a=>a.name==='animapp')||firebase.initializeApp(ANIMAPP_FB,'animapp');
-    return {auth:app.auth(),db:app.firestore()}})().catch(e=>{fbP=null;throw e});
+    fbNow={auth:app.auth(),db:app.firestore()};return fbNow})().catch(e=>{fbP=null;throw e});
   return fbP}
-const pubTitle=()=>{const s=cur();return `IAEV-PA-${st.num}${s.bis?' ('+s.bis+')':''} · ${s.turno==='V'?'Vespertino':'Matutino'}`};
+
+/* ---- publicar en ANIMAPP (horarios/{cuatri} → archivos + partes), uno o varios grupos ---- */
+const pubTitleFor=r=>{const s=refSched(r)||{};return `IAEV-PA-${r.num}${s.bis?' ('+s.bis+')':''} · ${s.turno==='V'?'Vespertino':s.turno==='C'?'Mixto':'Matutino'}`};
 function pMsg(t,k){const m=$('pMsg');m.hidden=!t;m.className='pmsg'+(k?' '+k:'');m.textContent=t||''}
-let pFB=null,pDoc=null;
-async function pubOpen(){
-  if(!ANIMAPP_TABS[st.q]){toast('ANIMAPP no tiene pestaña de horarios para el '+qOf(st.q).es);return}
-  $('pubModal').hidden=false;$('pLogin').hidden=true;$('pChoose').hidden=true;pMsg('');$('pGo').disabled=false;
-  $('pWhat').textContent=`Se publicará la imagen de «${pubTitle()}» en la pestaña ${ANIMAPP_TABS[st.q]} cuatrimestre de Horarios en ANIMAPP.`;
+let pFB=null,pubRefs=[];
+async function pubOpen(refs){
+  refs=refs.filter(r=>ANIMAPP_TABS[r.q]);if(!refs.length){toast('ANIMAPP no tiene pestaña de horarios para ese cuatrimestre');return}
+  pubRefs=refs;$('pubModal').hidden=false;$('pLogin').hidden=true;$('pChoose').hidden=true;pMsg('');$('pGo').disabled=false;
+  $('pTitle').textContent=refs.length>1?`Publicar ${refs.length} horarios en ANIMAPP`:'Publicar en ANIMAPP';
+  $('pGo').textContent=refs.length>1?`Publicar ${refs.length} horarios`:'Publicar';
+  $('pWhat').textContent=refs.length>1?'Cada horario se publica como imagen en la pestaña de su cuatrimestre en Horarios de ANIMAPP. Revisa qué hacer con cada uno:'
+    :`Se publicará la imagen de «${pubTitleFor(refs[0])}» en la pestaña ${ANIMAPP_TABS[refs[0].q]} cuatrimestre de Horarios en ANIMAPP.`;
   try{pFB=await loadFB()}catch(e){pMsg('No se pudo conectar con ANIMAPP. Revisa tu conexión.','err');return}
   const u=pFB.auth.currentUser;if(u)pubChoose(u);else $('pLogin').hidden=false;
 }
@@ -783,53 +1016,344 @@ $('pSignIn').onclick=async()=>{
   catch(e){const c=e.code||'';
     if(/popup-closed|cancelled-popup/.test(c))return;
     if(c==='auth/unauthorized-domain')pMsg(`Esta dirección (${location.hostname}) no está autorizada para iniciar sesión en ANIMAPP. En Firebase → Authentication → Settings → Authorized domains, agrega ${location.hostname}.`,'err');
-    else if(/popup-blocked|operation-not-supported|internal-error/.test(c)||!location.hostname)pMsg('Aquí no se puede abrir la ventana de inicio de sesión. Publica desde la versión del generador en tu sitio (Netlify o ANIMAPP).','err');
+    else if(/popup-blocked|operation-not-supported|internal-error/.test(c)||!location.hostname)pMsg('Aquí no se puede abrir la ventana de inicio de sesión. Publica desde el generador en ANIMAPP.','err');
     else pMsg('No se pudo iniciar sesión: '+(e.message||c),'err')}
 };
 $('pSignOut').onclick=async()=>{await pFB.auth.signOut();$('pChoose').hidden=true;$('pLogin').hidden=false;pMsg('')};
 async function pubChoose(u){
-  $('pChoose').hidden=false;$('pWho').textContent=u.email;$('pOpts').innerHTML='<p class="pwho">Revisando qué hay en esa pestaña…</p>';
-  pDoc=pFB.db.collection('horarios').doc(st.q);
-  let arr=[];
-  try{const d=await pDoc.get();arr=(d.exists&&d.data().archivos)||[]}
+  $('pChoose').hidden=false;$('pWho').textContent=u.email;$('pOpts').innerHTML='<p class="pwho">Revisando qué hay en cada pestaña…</p>';
+  const tabs={};
+  try{for(const q of new Set(pubRefs.map(r=>r.q))){const d=await pFB.db.collection('horarios').doc(q).get();tabs[q]=(d.exists&&d.data().archivos)||[]}}
   catch(e){$('pOpts').innerHTML='';pMsg(e.code==='permission-denied'?'Tu cuenta no tiene permiso para leer los horarios de ANIMAPP.':'No se pudo leer ANIMAPP: '+e.message,'err');$('pGo').disabled=true;return}
-  const t=pubTitle(),pre=arr.findIndex(a=>(a.titulo||'').startsWith('IAEV-PA-'+st.num));
-  if(!arr.length){$('pLegend').textContent='Esta pestaña todavía no tiene horarios';
-    $('pOpts').innerHTML=`<label class="popt"><input type="radio" name="pOpt" value="new" checked><span>Publicar como el primer horario<small>${esc(t)}</small></span></label>`;return}
-  $('pLegend').textContent=`Esta pestaña ya tiene ${arr.length} horario${arr.length>1?'s':''}. ¿Qué quieres hacer?`;
-  $('pOpts').innerHTML=arr.map((a,i)=>`<label class="popt"><input type="radio" name="pOpt" value="${esc(a.id)}"${i===pre?' checked':''}><span>Actualizar «${esc(a.titulo||a.nombre)}»<small>Lo reemplaza con este horario, en el mismo lugar</small></span></label>`).join('')+
-    `<label class="popt new"><input type="radio" name="pOpt" value="new"${pre<0?' checked':''}><span>Agregar como otro horario<small>Para otro grupo del mismo cuatrimestre: ${esc(t)}</small></span></label>`;
+  $('pOpts').innerHTML=pubRefs.map((r,ix)=>{const arr=tabs[r.q],t=pubTitleFor(r),pre=arr.findIndex(a=>(a.titulo||'').startsWith('IAEV-PA-'+r.num)),nm='pOpt'+ix;
+    const head=`<legend>${esc(t)} → pestaña ${ANIMAPP_TABS[r.q]} cuatrimestre${arr.length?` (ya tiene ${arr.length})`:' (vacía)'}</legend>`;
+    if(!arr.length)return `<fieldset class="pset">${head}<label class="popt"><input type="radio" name="${nm}" value="new" checked><span>Publicar como el primer horario<small>${esc(t)}</small></span></label></fieldset>`;
+    return `<fieldset class="pset">${head}`+arr.map((a,i)=>`<label class="popt"><input type="radio" name="${nm}" value="${esc(a.id)}"${i===pre?' checked':''}><span>Actualizar «${esc(a.titulo||a.nombre)}»<small>Lo reemplaza con este horario, en el mismo lugar</small></span></label>`).join('')+
+      `<label class="popt new"><input type="radio" name="${nm}" value="new"${pre<0?' checked':''}><span>Agregar como otro horario<small>Para otro grupo del mismo cuatrimestre: ${esc(t)}</small></span></label></fieldset>`}).join('');
+}
+async function publishCurrent(choice){ // publica el horario de grupo que está en la hoja
+  const pDoc=pFB.db.collection('horarios').doc(st.q);
+  const c=await snap();let blob=await toBlob(c,'image/png'),tipo='image/png',ext='png';
+  if(blob.size>5*1024*1024){blob=await toBlob(c,'image/jpeg',.9);tipo='image/jpeg';ext='jpg'}
+  const b64=await new Promise((ok,ko)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=ko;r.readAsDataURL(blob)});
+  const n=Math.ceil(b64.length/FB_CHUNK),id=uid();
+  for(let k=0;k<n;k++)await pDoc.collection('partes').doc(id+'-'+k).set({d:b64.slice(k*FB_CHUNK,(k+1)*FB_CHUNK)});
+  const meta={id,titulo:pubTitleFor(curRef()),nombre:fileBase()+'.'+ext,tipo,bytes:blob.size,partes:n};
+  const hoy=new Date().toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'});
+  let old=null;
+  await pFB.db.runTransaction(async tx=>{const d=await tx.get(pDoc),arr=[...((d.exists&&d.data().archivos)||[])];old=null;
+    const i=choice==='new'?-1:arr.findIndex(a=>a.id===choice);
+    if(i>=0){old=arr[i];arr[i]=meta}else arr.push(meta);
+    tx.set(pDoc,{archivos:arr,actualizado:hoy},{merge:true})});
+  if(old&&old.partes){const b=pFB.db.batch();for(let k=0;k<old.partes;k++)b.delete(pDoc.collection('partes').doc(old.id+'-'+k));await b.commit().catch(()=>{})}
+  cur().pub=new Date().toISOString();save();
+  return {old,meta};
 }
 $('pGo').onclick=async()=>{
-  const sel=document.querySelector('input[name=pOpt]:checked');if(!sel||!pDoc)return;
-  $('pGo').disabled=true;pMsg('Generando la imagen…');
+  const plan=pubRefs.map((r,ix)=>{const sel=document.querySelector(`input[name=pOpt${ix}]:checked`);return sel&&{r,choice:sel.value}}).filter(Boolean);
+  if(!plan.length)return;$('pGo').disabled=true;let ok=0;
   try{
-    const c=await snap();let blob=await toBlob(c,'image/png'),tipo='image/png',ext='png';
-    if(blob.size>5*1024*1024){blob=await toBlob(c,'image/jpeg',.9);tipo='image/jpeg';ext='jpg'}
-    const b64=await new Promise((ok,ko)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=ko;r.readAsDataURL(blob)});
-    const n=Math.ceil(b64.length/FB_CHUNK),id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-    for(let k=0;k<n;k++){pMsg(`Subiendo… ${Math.round(k/n*100)}%`);await pDoc.collection('partes').doc(id+'-'+k).set({d:b64.slice(k*FB_CHUNK,(k+1)*FB_CHUNK)})}
-    const meta={id,titulo:pubTitle(),nombre:fileBase()+'.'+ext,tipo,bytes:blob.size,partes:n};
-    const hoy=new Date().toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'});
-    let old=null;
-    await pFB.db.runTransaction(async tx=>{const d=await tx.get(pDoc),arr=[...((d.exists&&d.data().archivos)||[])];old=null;
-      const i=sel.value==='new'?-1:arr.findIndex(a=>a.id===sel.value);
-      if(i>=0){old=arr[i];arr[i]=meta}else arr.push(meta);
-      tx.set(pDoc,{archivos:arr,actualizado:hoy},{merge:true})});
-    if(old&&old.partes){const b=pFB.db.batch();for(let k=0;k<old.partes;k++)b.delete(pDoc.collection('partes').doc(old.id+'-'+k));await b.commit().catch(()=>{})}
-    pMsg(`Listo: «${meta.titulo}» ya se ve en ANIMAPP, en Horarios · ${ANIMAPP_TABS[st.q]} cuatrimestre.`,'ok');
-    toast(old?'Horario actualizado en ANIMAPP':'Horario agregado en ANIMAPP');
+    for(const [i,{r,choice}] of plan.entries()){pMsg(plan.length>1?`Publicando ${i+1} de ${plan.length}: ${pubTitleFor(r)}…`:'Generando la imagen y subiendo…');
+      await withRef(r,()=>publishCurrent(choice));ok++}
+    pMsg(plan.length>1?`Listo: se publicaron ${ok} horarios en ANIMAPP.`:`Listo: «${pubTitleFor(plan[0].r)}» ya se ve en ANIMAPP, en Horarios · ${ANIMAPP_TABS[plan[0].r.q]} cuatrimestre.`,'ok');
+    toast(ok>1?`${ok} horarios publicados en ANIMAPP`:'Horario publicado en ANIMAPP');renderBatch();
     pubChoose(pFB.auth.currentUser);
-  }catch(e){pMsg(e.code==='permission-denied'?'Tu cuenta no puede publicar: solo los docentes de la Academia son administradores de ANIMAPP.':'No se pudo publicar: '+(e.message||e),'err')}
+  }catch(e){pMsg((ok?`Se publicaron ${ok}; luego hubo un error. `:'')+(e.code==='permission-denied'?'Tu cuenta no puede publicar: solo los docentes de la Academia son administradores de ANIMAPP.':'No se pudo publicar: '+(e.message||e)),'err')}
   finally{$('pGo').disabled=false}
 };
-$('pubBtn').onclick=pubOpen;
+$('pubBtn').onclick=()=>pubOpen([curRef()]);
 $('pClose').onclick=()=>{$('pubModal').hidden=true};
 $('pubModal').addEventListener('click',e=>{if(e.target.id==='pubModal')$('pubModal').hidden=true});
 
-let tt=null;function toast(msg){const t=$('toast');t.textContent=msg;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2600)}
+/* ---- enviar horario al docente por correo (Gmail, desde la cuenta institucional de quien envía) ---- */
+const MAIL_SCOPE='https://www.googleapis.com/auth/gmail.send';
+let gTok=null,mailRefs=[],mailInClaude=false,sending=false;
+function mailParts(s){
+  const per=PER[st.period][1]+' '+st.year,name=(s.name||'').trim();
+  const subject='HORARIO '+per.toUpperCase();
+  const p2=`Te hago llegar por este medio tu horario para el cuatrimestre ${per}. Por favor, revísalo atentamente y ante cualquier pregunta u observación, no dudes en responder por este mismo medio. De igual manera, por favor confirme de recibido.`;
+  const text=`Buen día, ${name}.\n\n${p2}\n\nSaludos cordiales.`;
+  const html=`<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.55;color:#222"><p style="margin:0 0 12px">Buen día, ${esc(name)}.</p><p style="margin:0 0 12px">${esc(p2)}</p><p style="margin:0">Saludos cordiales.</p></div>`;
+  return {subject,text,html}}
+function mlMsg(t,k){const m=$('mlMsg');m.hidden=!t;m.className='pmsg'+(k?' '+k:'');m.textContent=t||''}
+function mailCard(r,i,single){
+  const s=refSched(r)||{},mp=mailParts(s);
+  const sent=s.sent?`Ya se envió a ${esc(s.sent.to)} el ${fmtDate(s.sent.at)}.`:'';
+  const inner=`<div class="mrow"><label for="mt${i}">Para</label><input type="email" id="mt${i}" data-mi="${i}" value="${esc(s.email||'')}" placeholder="correo@upsrj.edu.mx" autocomplete="off"></div>
+    <div class="mrow"><span>Asunto</span><b>${esc(mp.subject)}</b></div>
+    <div class="mbody">${mp.html}</div>
+    <div class="matt"><span class="pdfb">PDF</span>${esc(fileBaseFor(r))}.pdf</div>${single?'<img class="mthumb" id="mThumb" alt="Vista del horario que va adjunto" hidden>':''}
+    <p class="mstat${s.sent?' ok':''}" id="ms${i}">${sent}</p>`;
+  return single?`<article class="mail">${inner}</article>`
+    :`<details class="mail"${i===0?' open':''}><summary><b>${esc(s.name||r.key)}</b><span id="msum${i}">${esc(s.email||'Falta el correo')}${s.sent?' · enviado':''}</span></summary>${inner}</details>`}
+function mailCount(){const n=mailRefs.filter(r=>EMAIL_RX.test(((refSched(r)||{}).email||'').trim())).length;
+  $('mlGo').textContent=mailRefs.length>1?`Enviar ${n} correo${n===1?'':'s'}`:'Enviar correo';$('mlGo').disabled=mailInClaude||!n||sending}
+async function mailOpen(refs){
+  mailRefs=refs;$('mailModal').hidden=false;mlMsg('');
+  loadFB().catch(()=>{});mailInClaude=await hasClaude();
+  $('mlTitle').textContent=refs.length>1?`Enviar ${refs.length} horarios por correo`:'Enviar horario por correo';
+  $('mlNote').textContent=mailInClaude?'Aquí puedes ver cómo queda el correo, pero el envío solo funciona desde el generador en ANIMAPP.'
+    :'Así se verá el correo. Se envía desde tu cuenta @upsrj.edu.mx con el horario en PDF adjunto. La primera vez, Google te pedirá permiso para enviar correos.';
+  $('mlFrom').textContent=gTok?'Desde: '+gTok.email:'';
+  $('mlList').innerHTML=refs.map((r,i)=>mailCard(r,i,refs.length===1)).join('');
+  mailCount();
+  if(refs.length===1){try{const c=await withRef(refs[0],()=>snap(.8));const im=$('mThumb');if(im){im.src=c.toDataURL('image/jpeg',.85);im.hidden=false}}catch(e){}}
+}
+$('mlList').addEventListener('input',e=>{const i=e.target.dataset.mi;if(i==null)return;const s=refSched(mailRefs[+i]);if(!s)return;s.email=e.target.value.trim();save();
+  const sm=$('msum'+i);if(sm)sm.textContent=s.email||'Falta el correo';if(st.mode==='doc'&&sameRef(mailRefs[+i],curRef()))$('docEmail').value=s.email;mailCount()});
+const b64u8=u8=>{let s='';for(let i=0;i<u8.length;i+=0x8000)s+=String.fromCharCode.apply(null,u8.subarray(i,i+0x8000));return btoa(s)};
+const b64str=s=>b64u8(new TextEncoder().encode(s));
+const wrap76=s=>s.replace(/.{1,76}/g,'$&\r\n');
+async function gmailSend(tok,{to,subject,html,text,file,pdf}){
+  const bd='=_iaev_'+uid(),alt='=_alt_'+uid(),att=b64u8(new Uint8Array(await pdf.arrayBuffer()));
+  const msg=['To: '+to,'Subject: =?UTF-8?B?'+b64str(subject)+'?=','MIME-Version: 1.0','Content-Type: multipart/mixed; boundary="'+bd+'"','',
+    '--'+bd,'Content-Type: multipart/alternative; boundary="'+alt+'"','',
+    '--'+alt,'Content-Type: text/plain; charset=UTF-8','Content-Transfer-Encoding: base64','',wrap76(b64str(text)),
+    '--'+alt,'Content-Type: text/html; charset=UTF-8','Content-Transfer-Encoding: base64','',wrap76(b64str(html)),
+    '--'+alt+'--','',
+    '--'+bd,'Content-Type: application/pdf; name="'+file+'"','Content-Disposition: attachment; filename="'+file+'"','Content-Transfer-Encoding: base64','',wrap76(att),
+    '--'+bd+'--',''].join('\r\n');
+  const raw=btoa(msg).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+  const r=await fetch('https://gmail.googleapis.com/gmail/v1/users/me/messages/send',{method:'POST',headers:{Authorization:'Bearer '+tok.t,'Content-Type':'application/json'},body:JSON.stringify({raw})});
+  if(!r.ok){let j={};try{j=await r.json()}catch(e){}const er=new Error((j.error&&j.error.message)||('HTTP '+r.status));er.status=r.status;er.reason=JSON.stringify(j.error||{});throw er}
+}
+function mailErrText(e){const s=((e&&e.reason)||'')+' '+((e&&e.message)||'');
+  if(/accessNotConfigured|SERVICE_DISABLED|has not been used|is disabled/i.test(s))return 'Falta activar la API de Gmail en el proyecto «animapp-iaev» de Google Cloud.';
+  if(e&&e.status===401){gTok=null;return 'La autorización de Google expiró. Presiona Enviar otra vez.'}
+  if(e&&e.status===403){gTok=null;return 'Google no dio permiso para enviar correos desde esta cuenta. Al iniciar sesión, deja marcada la casilla de «Enviar correo electrónico en tu nombre».'}
+  if(/popup-blocked/.test((e&&e.code)||''))return 'El navegador bloqueó la ventana de Google. Permite ventanas emergentes para este sitio y vuelve a intentar.';
+  if(/unauthorized-domain/.test((e&&e.code)||''))return 'Falta autorizar '+location.hostname+' en Firebase → Authentication → Authorized domains.';
+  if(/admin_policy|access_denied|org_internal|disallowed/i.test(s))return 'La cuenta de la universidad no permitió dar acceso a Gmail. Puede requerir que TI autorice la app.';
+  return 'No se pudo enviar: '+((e&&e.message)||e)}
+async function sendAll(){
+  if(sending)return;sending=true;mailCount();let ok=0,fail=0,stop=false;
+  for(const [i,r] of mailRefs.entries()){
+    if(stop)break;const s=refSched(r),stat=$('ms'+i),to=((s&&s.email)||'').trim();if(!s||!stat)continue;
+    if(stat.dataset.done)continue;
+    if(!EMAIL_RX.test(to)){stat.textContent='Falta un correo válido; este no se envió.';stat.className='mstat err';fail++;continue}
+    try{stat.className='mstat';stat.textContent='Preparando el PDF…';
+      const pdf=await withRef(r,async()=>pdfFromCanvas(await snap()));
+      stat.textContent='Enviando…';const mp=mailParts(s);
+      await gmailSend(gTok,{to,subject:mp.subject,html:mp.html,text:mp.text,file:fileBaseFor(r)+'.pdf',pdf});
+      s.sent={to,at:new Date().toISOString()};save();stat.textContent=`Enviado a ${to} ✓`;stat.className='mstat ok';stat.dataset.done='1';ok++;
+      const sm=$('msum'+i);if(sm)sm.textContent=to+' · enviado';
+    }catch(e){const t=mailErrText(e);stat.textContent=t;stat.className='mstat err';fail++;if(!gTok||/API de Gmail/.test(t))stop=true}
+  }
+  sending=false;mailCount();renderBatch();
+  if(ok)toast(ok>1?`${ok} correos enviados`:'Correo enviado');
+  mlMsg(ok?`Se ${ok>1?'enviaron':'envió'} ${ok} correo${ok>1?'s':''}.`+(fail?` ${fail} no se pudo${fail>1?'ieron':''} enviar; revisa el aviso de cada uno.`:''):(fail?'No se envió ningún correo; revisa los avisos.':''),fail?'err':'ok');
+}
+$('mlGo').onclick=()=>{
+  if(mailInClaude||sending)return;
+  if(gTok&&gTok.exp>Date.now()+60000){sendAll();return}
+  if(!fbNow){mlMsg('Conectando con Google… vuelve a presionar Enviar en un momento.');loadFB().catch(()=>mlMsg('No se pudo conectar con Google. Revisa tu conexión.','err'));return}
+  // la ventana de Google se abre directo desde el clic (si no, el navegador la bloquea)
+  const p=new firebase.auth.GoogleAuthProvider();p.addScope(MAIL_SCOPE);
+  const hint=fbNow.auth.currentUser&&fbNow.auth.currentUser.email;p.setCustomParameters(hint?{hd:'upsrj.edu.mx',login_hint:hint}:{hd:'upsrj.edu.mx',prompt:'select_account'});
+  fbNow.auth.signInWithPopup(p).then(res=>{const t=res.credential&&res.credential.accessToken;if(!t)throw new Error('Google no entregó el permiso para enviar correos.');
+    gTok={t,exp:Date.now()+55*60000,email:res.user.email};$('mlFrom').textContent='Desde: '+res.user.email;return sendAll()})
+    .catch(e=>{if(/popup-closed|cancelled-popup/.test(e.code||''))return;mlMsg(mailErrText(e),'err')});
+};
+$('mailBtn').onclick=()=>{const s=cur();if(!Object.keys(s.cells).length){toast('Este horario todavía no tiene clases');return}mailOpen([curRef()])};
+$('mlClose').onclick=()=>{$('mailModal').hidden=true};
+$('mailModal').addEventListener('click',e=>{if(e.target.id==='mailModal')$('mailModal').hidden=true});
 
-function all(){syncInputs();renderPalette();renderSheet();save()}
+/* ---- importar desde Excel: cada hoja es un horario ---- */
+const DAY_RX=[/^(lunes|lun|monday|mon)\b/,/^(martes|mar|tuesday|tue|tues)\b/,/^(miercoles|mie|mier|wednesday|wed)\b/,/^(jueves|jue|thursday|thu|thur|thurs)\b/,/^(viernes|vie|friday|fri)\b/];
+const dayOf=v=>{const t=normT(v).replace(/[^a-z ]/g,' ').trim();for(let i=0;i<5;i++)if(DAY_RX[i].test(t))return i;return -1};
+function parseHour(v){
+  let s=String(v==null?'':v).trim().toLowerCase();if(!s)return null;
+  if(/^0?\.\d+$/.test(s)){const h=Math.round(parseFloat(s)*24);return h>=5&&h<=22?h:null}
+  const m=s.match(/^(\d{1,2})(?:\s*[:.]\s*(\d{2}))?(?:\s*:\s*\d{2})?\s*(a\.?\s*m\.?|p\.?\s*m\.?|hrs?\.?|h\b)?/);
+  if(!m)return null;const rest=s.slice(m[0].length);
+  if(!m[2]&&!m[3]&&!/^\s*(-|–|—|a\b|to\b)/.test(rest))return null;
+  let h=+m[1];if(m[3]&&/p/.test(m[3])&&h<12)h+=12;return h>=5&&h<=22?h:null}
+const SKIP_RX=/^(receso|recess|descanso|break|comida|lunch|libre|free|-+)$/i;
+const ROOM_ALIAS=(()=>{const m=[],add=(a,v)=>{const c=cmp(a);if(c.length>=3)m.push([c,v])};
+  BUILD.forEach(b=>b.rooms.forEach((r,j)=>{const v={b:b.id,r:String(j)};add(r[1],v);if(/ 0\d$/.test(r[1]))add(r[1].replace(/ 0(\d)$/,' $1'),v);
+    if(!/^(sal[oó]n|aula|classroom)\s*\d+$/i.test(r[0])&&r[0].length>=8)add(r[0],v)}));
+  const lc=n=>({b:'LC',r:String(bOf('LC').rooms.findIndex(r=>r[0]===n))});
+  [['labdearte','Laboratorio de Arte'],['modelinglab','Laboratorio de Modelado'],['labdemodelado','Laboratorio de Modelado'],['labrender1','Laboratorio de Render 1'],['labrender2','Laboratorio de Render 2'],
+   ['labdecine','Laboratorio de Cine'],['labdeaudio','Laboratorio de Audio'],['cineyaudio','Laboratorio de Cine']].forEach(([a,n])=>m.push([a,lc(n)]));
+  return m.sort((x,y)=>y[0].length-x[0].length)})();
+function matchRoom(t){const c=cmp(t);for(const [a,v] of ROOM_ALIAS)if(c.includes(a))return {...v};return null}
+function matchGroup(t){const s=normT(t),m=s.match(/iaev\s*[-–]?\s*pa\s*[-–]?\s*(\d{1,2})/)||s.match(/\bpa\s*[-–]?\s*(\d{1,2})\b/)||s.match(/\bgrupo\s*(\d{1,2})\b/);return m?m[1].padStart(2,'0'):''}
+const STOP=new Set(['del','las','los','and','con','por','para']);
+const words=s=>normT(s).replace(/english/g,'ingles').split(/[^a-z0-9]+/).filter(w=>w.length>2&&!STOP.has(w));
+const SUBJ=PLAN.flatMap(p=>p.subs.map((x,i)=>({q:p.k,i,c:cmp(x[0]),w:words(x[0])})));
+function matchSubject(text,qs){let best=null,bs=0;
+  for(const t of [text,...String(text).split(/\n/)]){const c=cmp(t);if(c.length<3)continue;const tw=new Set(words(t));
+    for(const x of SUBJ){if(qs&&!qs.includes(x.q))continue;let sc=0;
+      if(c===x.c)sc=1;else if(x.c.length>=5&&c.includes(x.c))sc=.95;else if(c.length>=6&&x.c.includes(c))sc=.8;
+      else{const inter=x.w.filter(w=>tw.has(w)).length;if(inter)sc=.75*inter/Math.max(x.w.length,1)+.15*inter/Math.max(tw.size,1)}
+      sc+=x.c.length*1e-4;if(sc>bs){bs=sc;best=x}}}
+  return bs>=.6?best:null}
+function cleanText(t){return String(t).split(/\n/).map(l=>l.trim()).filter(l=>l&&!(matchRoom(l)&&cmp(l).length<=18)&&!/^(iaev\s*-?\s*)?pa\s*-?\s*\d{1,2}$|^grupo\s*\d{1,2}$/i.test(normT(l)))
+  .join(' ').replace(/iaev\s*[-–]?\s*pa\s*[-–]?\s*\d{1,2}/ig,'').replace(/\s{2,}/g,' ').trim()}
+function teacherIn(t,subj){const p=profMatch(t);if(p)return p;
+  const rest=String(t).split(/\n/).map(l=>l.trim()).filter(l=>l&&!matchSubject(l,QUARTERS)&&!matchRoom(l)&&!matchGroup(l)&&!SKIP_RX.test(l));
+  return rest.join(' ').trim()}
+function sheetRows(ws){const ref=ws['!ref'];if(!ref)return [];const R=XLSX.utils.decode_range(ref);R.e.r=Math.min(R.e.r,R.s.r+300);R.e.c=Math.min(R.e.c,R.s.c+60);
+  const rows=[];for(let r=R.s.r;r<=R.e.r;r++){const row=[];for(let c=R.s.c;c<=R.e.c;c++){const cell=ws[XLSX.utils.encode_cell({r,c})];
+    row.push(cell?String(cell.w!=null?cell.w:cell.v!=null?cell.v:'').replace(/\r/g,'').trim():'')}rows.push(row)}
+  (ws['!merges']||[]).forEach(m=>{const v=(rows[m.s.r-R.s.r]||[])[m.s.c-R.s.c]||'';if(!v)return;
+    for(let r=m.s.r;r<=m.e.r;r++)for(let c=m.s.c;c<=m.e.c;c++){const rr=rows[r-R.s.r];if(rr&&c-R.s.c<rr.length&&!rr[c-R.s.c])rr[c-R.s.c]=v}});
+  return rows}
+const MONTHS=[[/(enero|january|\bene\b|\bjan\b)/,/(abril|april|\babr\b|\bapr\b)/,'JANUARY - APRIL'],[/(mayo|\bmay\b)/,/(agosto|august|\bago\b|\baug\b)/,'MAY - AUGUST'],
+  [/(septiembre|setiembre|september|\bsept?\b)/,/(diciembre|december|\bdic\b|\bdec\b)/,'SEPTEMBER - DECEMBER']];
+const ORD={primer:1,primero:1,first:1,segundo:2,second:2,tercer:3,tercero:3,third:3,cuarto:4,fourth:4,quinto:5,fifth:5,septimo:7,seventh:7,octavo:8,eighth:8,noveno:9,ninth:9};
+function parseSheet(ws,sheet){
+  const rows=sheetRows(ws);let r0=-1,dayCols={};
+  for(let r=0;r<rows.length&&r0<0;r++){const dc={};rows[r].forEach((v,c)=>{const d=dayOf(v);if(d>=0)dc[c]=d});if(new Set(Object.values(dc)).size>=3){r0=r;dayCols=dc}}
+  if(r0<0)return {sheet,ok:false,msg:'No encontré una fila con los días (Lunes a Viernes).'};
+  const dcs=Object.keys(dayCols).map(Number),minD=Math.min(...dcs),maxD=Math.max(...dcs);
+  let hc=-1,best=0;
+  for(let c=0;c<(rows[r0]||[]).length;c++){if(c in dayCols)continue;let n=0;for(let r=r0+1;r<rows.length;r++)if(parseHour(rows[r][c])!=null)n++;if(n>best||(n===best&&n&&c<minD&&hc>minD)){best=n;hc=c}}
+  if(hc<0||best<1)return {sheet,ok:false,msg:'No encontré la columna de horas.'};
+  const cells=[],gridRows=new Set();let prev=-1;
+  for(let r=r0+1;r<rows.length;r++){let h=parseHour(rows[r][hc]);if(h==null)continue;if(prev>=0&&h<prev&&h<7)h+=12;prev=h;gridRows.add(r);
+    for(let d=0;d<5;d++){const txt=[...new Set(dcs.filter(c=>dayCols[c]===d).map(c=>rows[r][c]).filter(Boolean))].join('\n').trim();
+      if(txt&&!SKIP_RX.test(txt)&&!cells.some(x=>x.d===d&&x.h===h))cells.push({d,h,text:txt})}}
+  const metaRows=[],rightRows=[];
+  rows.forEach((row,r)=>{const inGrid=r>=r0&&(gridRows.has(r)||r===r0);
+    const m=row.filter((v,c)=>v&&(!inGrid||(c>maxD)||(c<minD&&c!==hc)));if(m.length)metaRows.push([...new Set(m)]);
+    if(r>r0){const rr=[...new Set(row.filter((v,c)=>v&&c>maxD))];if(rr.length)rightRows.push(rr)}});
+  const metaTxt=[sheet,...metaRows.map(r=>r.join(' | '))].join('\n'),mt=normT(metaTxt);
+  const labeled=rx=>{for(const row of metaRows)for(let j=0;j<row.length;j++){const m=row[j].match(rx);if(m){const after=row[j].slice(m.index+m[0].length).replace(/^\s*[:\-–]\s*/,'').trim();if(after)return after;if(row[j+1])return row[j+1]}}return ''};
+  const meta={};
+  for(const [a,b,k] of MONTHS)if(new RegExp(a.source+'[^\\n]{0,12}?(-|–|—|\\ba\\b|\\bto\\b)[^\\n]{0,4}?'+b.source).test(mt)){meta.period=k;break}
+  const y=mt.match(/\b(20[2-4]\d)\b/);if(y)meta.year=+y[1];
+  let qm=mt.match(/(\d{1,2})\s*(?:st|nd|rd|th)\s*quarter/)||mt.match(/(\d{1,2})\s*(?:°|º|o\b|\.?er\b|\.?do\b|\.?to\b|\.?mo\b|\.?vo\b|\.?no\b|\.)?\s*cuatri/);
+  if(qm)meta.q=String(+qm[1]);else{const w=mt.match(/\b(primero?|segundo|tercero?|cuarto|quinto|septimo|octavo|noveno|first|second|third|fourth|fifth|seventh|eighth|ninth)\s+(cuatri|quarter)/);if(w)meta.q=String(ORD[w[1]])}
+  meta.num=matchGroup(metaTxt)||((sheet.match(/\b(\d{1,2})\b/)||[])[1]||'').padStart(2,'0').replace(/^00$/,'');
+  const bis=mt.match(/\bbis\s*(\d{2})\b/);if(bis)meta.bis='BIS '+bis[1];
+  meta.tutHD=labeled(/(human\s+development\s+tutor|tutor(?:\(a\)|a)?\s+de\s+desarrollo\s+humano)/i);
+  meta.tutAc=labeled(/(academic\s+tutor|tutor(?:\(a\)|a)?\s+acad[eé]mic[oa])/i);
+  const nm=labeled(/\b(docente|profesor(?:\(a\)|a)?|maestr[oa]|teacher|nombre)\s*:/i);
+  meta.name=profMatch(nm)||nm||profMatch(metaTxt)||(/^(hoja|sheet)\s*\d*$/i.test(sheet)?'':sheet.trim());
+  const em=metaTxt.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/);meta.email=em?em[0]:'';
+  const lt=normT(sheet+' '+metaTxt);
+  meta.lab=/render\s*lab\s*0?2\b|lab(oratorio)?\s*(de\s*)?render\s*0?2\b|\br2\b/.test(lt)?'R2':/render\s*lab\s*0?1\b|lab(oratorio)?\s*(de\s*)?render\s*0?1\b|\br1\b/.test(lt)?'R1':
+    /cine|audio/.test(lt)?'CA':/model/.test(lt)?'MOD':/lab\s*art\b|laboratorio\s*de\s*arte|\bart\b/.test(lt)?'ART':'';
+  return {sheet,ok:cells.length>0,msg:cells.length?'':'La tabla no tiene clases.',cells,rightRows,meta};
+}
+function turnoFor(hs){if(!hs.length)return 'M';const a=Math.min(...hs),z=Math.max(...hs)+1;return a>=11&&z<=20?'V':z>16?'C':'M'}
+function guessQ(raw){let bq='1',bn=-1;QUARTERS.forEach(q=>{const n=raw.cells.filter(c=>matchSubject(c.text,[q])).length;if(n>bn){bn=n;bq=q}});return bq}
+function convert(raw,e,kind){
+  const cells={},warn=[],hs=[];
+  if(kind==='grp'){const q=e.q,rooms={},teachers={};
+    raw.cells.forEach(({d,h,text})=>{const m=matchSubject(text,[q]);if(!m){warn.push(text);return}
+      const id=q+'-'+m.i;cells[d+'-'+h]={s:id};hs.push(h);const rm=matchRoom(text);if(rm&&!rooms[id])rooms[id]=rm});
+    raw.rightRows.forEach(row=>{for(let j=0;j<row.length-1;j++){const m=matchSubject(row[j],[q]);if(m&&!matchSubject(row[j+1],[q])&&!teachers[q+'-'+m.i])teachers[q+'-'+m.i]=profMatch(row[j+1])||row[j+1]}});
+    return {sched:{turno:turnoFor(hs),bis:e.bis||'',tutHD:e.tutHD||'',tutAc:e.tutAc||'',cells,teachers,colors:{},rooms},warn:[...new Set(warn)],n:new Set(Object.values(cells).map(c=>c.s)).size,hours:Object.keys(cells).length}}
+  const items=[],byKey={};
+  raw.cells.forEach(({d,h,text})=>{
+    const m=matchSubject(text,QUARTERS),g=matchGroup(text),rm=kind==='doc'?matchRoom(text):null,t=kind==='lab'?teacherIn(text,m):'';
+    let txt='';if(!m){txt=cleanText(text);if(kind==='lab'&&t)txt=cleanText(text.replace(t,''));if(!txt)return;warn.push(txt)}
+    const k=[m?m.q+'|'+m.i:'x|'+normT(txt),g,rm?rm.b+rm.r:'',t].join('~');
+    let it=byKey[k];if(!it){it=byKey[k]={id:uid()+items.length,q:m?m.q:'',i:m?m.i:-1,txt,g,...(rm||{}),...(kind==='lab'?{t}:{})};items.push(it)}
+    cells[d+'-'+h]={s:it.id};hs.push(h)});
+  const sched=kind==='doc'?{name:e.name,email:e.email,turno:turnoFor(hs),items,cells,colors:{}}:{turno:turnoFor(hs),items,cells,colors:{}};
+  return {sched,warn:[...new Set(warn)],n:items.length,hours:Object.keys(cells).length,custom:true}}
+
+let imp=null;
+$('impBtn').onclick=()=>$('xlsIn').click();
+$('xlsIn').addEventListener('change',async e=>{
+  const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;
+  toast('Leyendo '+f.name+'…');
+  try{await loadJS(LIB.xlsx);const wb=XLSX.read(await f.arrayBuffer(),{type:'array'});
+    const kind=st.mode,rows=wb.SheetNames.map(n=>{const raw=parseSheet(wb.Sheets[n],n);
+      const m=raw.meta||{},e={};
+      if(kind==='grp'){e.num=m.num||'';e.q=QUARTERS.includes(m.q)?m.q:(raw.ok?guessQ(raw):st.q);e.bis=m.bis||'';e.tutHD=m.tutHD||'';e.tutAc=m.tutAc||''}
+      else if(kind==='doc'){e.name=m.name||'';e.email=m.email||EMAILS[m.name]||''}
+      else e.lab=m.lab||'';
+      return {raw,e,on:raw.ok}});
+    const pm=rows.find(r=>r.raw.meta&&r.raw.meta.period),ym=rows.find(r=>r.raw.meta&&r.raw.meta.year);
+    imp={file:f.name,kind,rows,period:pm?pm.raw.meta.period:st.period,year:ym?ym.raw.meta.year:st.year,found:!!pm};
+    renderImport();$('impModal').hidden=false;
+  }catch(err){toast('No se pudo leer el archivo: '+(err.message||err))}
+});
+function renderImport(){
+  const K=imp.kind,kn={grp:'grupo',doc:'docente',lab:'laboratorio'}[K];
+  $('iTitle').textContent='Importar «'+imp.file+'»';
+  const okN=imp.rows.filter(r=>r.raw.ok).length;
+  $('iNote').textContent=`Encontré ${imp.rows.length} hoja${imp.rows.length>1?'s':''}; ${okN} con tabla de horario. Cada hoja se vuelve un horario de ${kn}. Revisa lo que detecté y corrige lo necesario. Si ya hay un horario del mismo ${kn}, se reemplaza.`;
+  $('iPeriod').value=imp.period;$('iYear').value=imp.year;$('iPerNote').textContent=imp.found?'Tomado del archivo.':'No venía en el archivo; elígelo.';
+  $('iList').innerHTML=imp.rows.map((r,i)=>{
+    if(!r.raw.ok)return `<div class="irow off"><input type="checkbox" disabled aria-label="Hoja ${esc(r.raw.sheet)} sin horario"><div><b>Hoja «${esc(r.raw.sheet)}»</b><span class="meta">${esc(r.raw.msg)}</span></div></div>`;
+    const c=convert(r.raw,r.e,K);r.conv=c;
+    let f='';
+    if(K==='grp')f=`<div class="group"><span>IAEV-PA-</span><input data-f="num" data-i="${i}" type="text" inputmode="numeric" maxlength="2" value="${esc(r.e.num)}" aria-label="Grupo de la hoja ${esc(r.raw.sheet)}" placeholder="00"></div>
+      <select data-f="q" data-i="${i}" aria-label="Cuatrimestre">${QUARTERS.map(k=>`<option value="${k}"${k===r.e.q?' selected':''}>${qOf(k).es}</option>`).join('')}</select>`;
+    else if(K==='doc')f=`<input data-f="name" data-i="${i}" type="text" list="docList2" value="${esc(r.e.name)}" placeholder="Nombre del docente" aria-label="Docente de la hoja ${esc(r.raw.sheet)}">
+      <input data-f="email" data-i="${i}" type="email" value="${esc(r.e.email)}" placeholder="correo@upsrj.edu.mx" aria-label="Correo del docente">`;
+    else f=`<select data-f="lab" data-i="${i}" aria-label="Laboratorio de la hoja ${esc(r.raw.sheet)}"><option value="">Elige el laboratorio…</option>${Object.entries(LABS).map(([k,l])=>`<option value="${k}"${k===r.e.lab?' selected':''}>${l.n}</option>`).join('')}</select>`;
+    const miss=K==='grp'?!/^\d{2}$/.test(r.e.num||''):K==='doc'?!r.e.name:!r.e.lab;
+    const wl=c.warn.length?`<details><summary>${c.warn.length} texto${c.warn.length>1?'s':''} ${K==='grp'?'sin materia del cuatrimestre (no se pasan)':'que no son materias del plan (se pasan como actividad)'}</summary><ul>${c.warn.slice(0,12).map(w=>`<li>${esc(w.replace(/\n/g,' · '))}</li>`).join('')}${c.warn.length>12?`<li>…y ${c.warn.length-12} más</li>`:''}</ul></details>`:'';
+    return `<div class="irow${r.on?'':' off'}"><input type="checkbox" data-on="${i}"${r.on?' checked':''} aria-label="Pasar la hoja ${esc(r.raw.sheet)}">
+      <div><b>Hoja «${esc(r.raw.sheet)}»</b><span class="meta">${c.hours} h/semana · ${c.n} ${K==='grp'?'materias':'clases'}${miss?' · <span class="warnt">falta el '+kn+'</span>':''}</span>
+      <div class="ifs">${f}</div>${wl}</div></div>`}).join('');
+  $('docList2').innerHTML=PROFES.map(n=>`<option value="${esc(n)}">`).join('');
+  const n=imp.rows.filter(r=>r.raw.ok&&r.on).length;$('iGo').textContent=`Pasar ${n} horario${n===1?'':'s'} al generador`;$('iGo').disabled=!n;
+}
+$('iList').addEventListener('change',e=>{const t=e.target;
+  if(t.dataset.on!=null){imp.rows[+t.dataset.on].on=t.checked;renderImport();return}
+  if(t.dataset.f==null)return;const r=imp.rows[+t.dataset.i];let v=t.value.trim();
+  if(t.dataset.f==='num')v=v.replace(/\D/g,'').slice(0,2).padStart(2,'0').replace(/^00$/,'');
+  if(t.dataset.f==='name'){v=PROFES.find(p=>normT(p)===normT(v))||v;if(!r.e.email&&EMAILS[v])r.e.email=EMAILS[v]}
+  r.e[t.dataset.f]=v;renderImport()});
+$('iPeriod').addEventListener('change',e=>{imp.period=e.target.value});
+$('iYear').addEventListener('change',e=>{imp.year=+e.target.value});
+$('iGo').onclick=()=>{
+  const K=imp.kind,refs=[],bad=[];
+  imp.rows.forEach(r=>{if(!r.raw.ok||!r.on)return;const c=convert(r.raw,r.e,K);let ref;
+    if(K==='grp'){if(!/^\d{2}$/.test(r.e.num||'')){bad.push(r.raw.sheet);return}ref={kind:K,num:r.e.num,q:r.e.q};st.scheds[r.e.num+'|'+r.e.q]=c.sched}
+    else if(K==='doc'){if(!r.e.name){bad.push(r.raw.sheet);return}const nm=PROFES.find(p=>normT(p)===normT(r.e.name))||r.e.name;c.sched.name=nm;c.sched.email=r.e.email||EMAILS[nm]||'';ref={kind:K,key:slug(nm)};st.docs[ref.key]=c.sched}
+    else{if(!r.e.lab){bad.push(r.raw.sheet);return}ref={kind:K,key:r.e.lab};st.labs[ref.key]=c.sched}
+    ref.sheet=r.raw.sheet;if(!refs.some(x=>sameRef(x,ref)))refs.push(ref)});
+  if(bad.length){toast('Falta completar: hoja «'+bad.join('», «')+'»');return}
+  if(!refs.length)return;
+  st.period=imp.period;st.year=imp.year;st.batch={kind:K,file:imp.file,refs};
+  $('impModal').hidden=true;openRef(refs[0]);toast(`Se pasaron ${refs.length} horario${refs.length>1?'s':''} al generador`);
+};
+$('iClose').onclick=()=>{$('impModal').hidden=true};
+$('impModal').addEventListener('click',e=>{if(e.target.id==='impModal')$('impModal').hidden=true});
+{const ps=$('iPeriod');Object.entries(PER).forEach(([k,v])=>ps.add(new Option(v[1],k)));const ys=$('iYear');for(let y=2025;y<=2031;y++)ys.add(new Option(y,y))}
+
+/* ---- lista de horarios importados y acciones para todos ---- */
+function batchRefs(){const b=st.batch;return b?b.refs.filter(r=>refSched(r)):[]}
+function renderBatch(){
+  const b=st.batch,p=$('batchPanel'),refs=batchRefs();
+  if(!b||b.kind!==st.mode||!refs.length){p.hidden=true;return}
+  p.hidden=false;const K=b.kind,c=curRef();
+  $('bTitle').textContent='Importados de «'+b.file+'»';
+  $('bSub').textContent=`${refs.length} horario${refs.length>1?'s':''}. Abre cada uno para revisarlo o usa las acciones para todos.`;
+  $('bBulk').innerHTML=`<button class="btn" type="button" data-b="save">Guardar todos</button><button class="btn" type="button" data-b="pdf">Todos en PDF (ZIP)</button><button class="btn" type="button" data-b="png">Todos en PNG (ZIP)</button>`+
+    (K==='grp'?'<button class="btn primary" type="button" data-b="pub">Publicar todos en ANIMAPP</button>':K==='doc'?'<button class="btn primary" type="button" data-b="mail">Enviar todos por correo</button>':'')+
+    '<button class="btn linkish" type="button" data-b="drop">Quitar lista</button>';
+  $('bList').innerHTML=refs.map((r,i)=>{const s=refSched(r),h=Object.keys(s.cells||{}).length;
+    const stt=K==='doc'?(s.sent?` · <span class="tag-ok">enviado ${fmtDate(s.sent.at)}</span>`:(s.email?' · '+esc(s.email):' · <span class="warnt">falta el correo</span>')):K==='grp'&&s.pub?` · <span class="tag-ok">publicado ${fmtDate(s.pub)}</span>`:'';
+    return `<div class="brow${sameRef(r,c)?' on':''}"><div><b>${esc(refName(r))}</b><span class="meta">Hoja «${esc(r.sheet||'')}» · ${h} h/semana${stt}</span></div>
+      <div class="act"><button class="btn" type="button" data-bo="${i}">${sameRef(r,c)?'Abierto':'Abrir'}</button><button class="btn" type="button" data-bx="pdf" data-i="${i}">PDF</button><button class="btn" type="button" data-bx="png" data-i="${i}">PNG</button>${K==='grp'?`<button class="btn" type="button" data-bp="${i}">Publicar</button>`:K==='doc'?`<button class="btn" type="button" data-bm="${i}">Correo</button>`:''}</div></div>`}).join('');
+}
+$('bList').addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;const refs=batchRefs();
+  if(t.dataset.bo!=null){openRef(refs[+t.dataset.bo]);return}
+  if(t.dataset.bx!=null){if(busy)return;busy=true;const r=refs[+t.dataset.i],f=t.dataset.bx;toast('Generando '+f.toUpperCase()+'…');
+    try{const o=await withRef(r,()=>makeBlob(f));await saveBlob(o.blob,fileBaseFor(r)+'.'+f,o.canvas)}catch(err){toast('No se pudo generar el archivo')}finally{busy=false}return}
+  if(t.dataset.bp!=null){pubOpen([refs[+t.dataset.bp]]);return}
+  if(t.dataset.bm!=null){mailOpen([refs[+t.dataset.bm]]);return}});
+$('bBulk').addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;const refs=batchRefs(),a=t.dataset.b;
+  if(a==='save'){let ok=0;for(const r of refs)if(await saveRef(r,true))ok++;if(ok)toast(`Se guardaron ${ok} horario${ok>1?'s':''}`);return}
+  if(a==='pdf'||a==='png'){zipAll(refs,a);return}
+  if(a==='pub'){pubOpen(refs);return}
+  if(a==='mail'){mailOpen(refs);return}
+  if(a==='drop'){if(!t.classList.contains('confirm')){t.classList.add('confirm');t.textContent='¿Quitar la lista? Los horarios se quedan';setTimeout(()=>{if(t.isConnected){t.classList.remove('confirm');t.textContent='Quitar lista'}},4000);return}
+    st.batch=null;save();renderBatch()}});
+
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){['modal','pubModal','mailModal','impModal'].forEach(id=>$(id).hidden=true);$('expMenu').open=false}});
+let tt=null;function toast(msg){const t=$('toast');t.textContent=msg;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2800)}
+
+function all(){syncInputs();renderPalette();renderSheet();renderBatch();save()}
 all();
 })();
 </script>
