@@ -210,6 +210,10 @@ details.mail>:not(summary){margin-top:8px}
 .mbox .mstat{margin:0;font-size:12.5px;color:var(--muted)}.mbox .mstat:empty{display:none}
 .mbox .mstat.ok{color:var(--ok);font-weight:600}.mbox .mstat.err{color:var(--warn)}
 .mlact{justify-content:space-between;align-items:center}
+.gchks{display:flex;flex-wrap:wrap;gap:6px}
+.gchk{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:5px 10px;background:var(--bg);font-size:13px;font-weight:600;cursor:pointer}
+.gchk small{font-weight:500;color:var(--muted)}.gchk input{accent-color:var(--accent);margin:0}
+.irow .meta.warnt{margin-top:2px}
 @media (max-width:520px){.saved{grid-template-columns:1fr}.saved .act{justify-content:flex-start}}
 @media (prefers-reduced-motion:no-preference){.sub,.btn{transition:border-color .15s,box-shadow .15s}}
 </style>
@@ -231,6 +235,7 @@ details.mail>:not(summary){margin-top:8px}
           <button type="button" data-fmt="json" data-m="grp">JSON <small>datos del horario</small></button>
         </div></details>
       <button class="btn" id="pubBtn" type="button" data-m="grp">Publicar en ANIMAPP</button>
+      <button class="btn" id="genBtn" type="button" data-m="doc">Desde los grupos</button>
       <button class="btn" id="mailBtn" type="button" data-m="doc">Enviar por correo</button>
       <button class="btn primary" id="saveBtn" type="button">Guardar</button>
     </div>
@@ -376,6 +381,16 @@ details.mail>:not(summary){margin-top:8px}
   </div>
 </div>
 <input type="file" id="xlsIn" accept=".xlsx,.xls,.xlsm,.ods,.csv" hidden>
+<div class="modal" id="genModal" hidden>
+  <div class="mbox impbox" role="dialog" aria-modal="true" aria-labelledby="gTitle">
+    <div class="mhead"><h3 id="gTitle">Horarios de docentes desde los grupos</h3><button class="btn" id="gClose" type="button">Cerrar</button></div>
+    <p>Junto las clases de cada docente según la tabla de materias y docentes de cada grupo. El grupo y el aula de cada clase pasan tal cual.</p>
+    <div class="field"><span class="lbl">Grupos de origen</span><div class="gchks" id="gGroups"></div></div>
+    <div class="ilist" id="gList"></div>
+    <p class="pwho" id="gNote"></p>
+    <div class="actions"><button class="btn primary" id="gGo" type="button">Crear horarios de docentes</button></div>
+  </div>
+</div>
 <div class="modal" id="modal" hidden>
   <div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mTitle">
     <div class="mhead"><h3 id="mTitle">Imagen del horario</h3>
@@ -1322,7 +1337,7 @@ $('iGo').onclick=()=>{
     ref.sheet=r.raw.sheet;if(!refs.some(x=>sameRef(x,ref)))refs.push(ref)});
   if(bad.length){toast('Falta completar: hoja «'+bad.join('», «')+'»');return}
   if(!refs.length)return;
-  st.period=imp.period;st.year=imp.year;st.batch={kind:K,file:imp.file,refs};
+  st.period=imp.period;st.year=imp.year;st.batch={kind:K,file:imp.file,refs};if(K==='grp')st.lastGrp=refs.map(r=>({kind:'grp',num:r.num,q:r.q}));
   $('impModal').hidden=true;openRef(refs[0]);toast(`Se pasaron ${refs.length} horario${refs.length>1?'s':''} al generador`);
 };
 $('iClose').onclick=()=>{$('impModal').hidden=true};
@@ -1335,14 +1350,14 @@ function renderBatch(){
   const b=st.batch,p=$('batchPanel'),refs=batchRefs();
   if(!b||b.kind!==st.mode||!refs.length){p.hidden=true;return}
   p.hidden=false;const K=b.kind,c=curRef();
-  $('bTitle').textContent='Importados de «'+b.file+'»';
+  $('bTitle').textContent=b.file==='@grupos'?'Creados desde los horarios de grupos':'Importados de «'+b.file+'»';
   $('bSub').textContent=`${refs.length} horario${refs.length>1?'s':''}. Abre cada uno para revisarlo o usa las acciones para todos.`;
   $('bBulk').innerHTML=`<button class="btn" type="button" data-b="save">Guardar todos</button><button class="btn" type="button" data-b="pdf">Todos en PDF (ZIP)</button><button class="btn" type="button" data-b="png">Todos en PNG (ZIP)</button>`+
     (K==='grp'?'<button class="btn primary" type="button" data-b="pub">Publicar todos en ANIMAPP</button>':K==='doc'?'<button class="btn primary" type="button" data-b="mail">Enviar todos por correo</button>':'')+
     '<button class="btn linkish" type="button" data-b="drop">Quitar lista</button>';
   $('bList').innerHTML=refs.map((r,i)=>{const s=refSched(r),h=Object.keys(s.cells||{}).length;
     const stt=K==='doc'?(s.sent?` · <span class="tag-ok">enviado ${fmtDate(s.sent.at)}</span>`:(s.email?' · '+esc(s.email):' · <span class="warnt">falta el correo</span>')):K==='grp'&&s.pub?` · <span class="tag-ok">publicado ${fmtDate(s.pub)}</span>`:'';
-    return `<div class="brow${sameRef(r,c)?' on':''}"><div><b>${esc(refName(r))}</b><span class="meta">Hoja «${esc(r.sheet||'')}» · ${h} h/semana${stt}</span></div>
+    return `<div class="brow${sameRef(r,c)?' on':''}"><div><b>${esc(refName(r))}</b><span class="meta">${r.sheet?'Hoja «'+esc(r.sheet)+'» · ':''}${h} h/semana${stt}</span></div>
       <div class="act"><button class="btn" type="button" data-bo="${i}">${sameRef(r,c)?'Abierto':'Abrir'}</button><button class="btn" type="button" data-bx="pdf" data-i="${i}">PDF</button><button class="btn" type="button" data-bx="png" data-i="${i}">PNG</button>${K==='grp'?`<button class="btn" type="button" data-bp="${i}">Publicar</button>`:K==='doc'?`<button class="btn" type="button" data-bm="${i}">Correo</button>`:''}</div></div>`}).join('');
 }
 $('bList').addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;const refs=batchRefs();
@@ -1359,7 +1374,47 @@ $('bBulk').addEventListener('click',async e=>{const t=e.target.closest('button')
   if(a==='drop'){if(!t.classList.contains('confirm')){t.classList.add('confirm');t.textContent='¿Quitar la lista? Los horarios se quedan';setTimeout(()=>{if(t.isConnected){t.classList.remove('confirm');t.textContent='Quitar lista'}},4000);return}
     st.batch=null;save();renderBatch()}});
 
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){['modal','pubModal','mailModal','impModal'].forEach(id=>$(id).hidden=true);$('expMenu').open=false}});
+/* ---- horarios de docentes a partir de los horarios de grupos ---- */
+function niceName(n){n=String(n||'').trim().replace(/\s+/g,' ');
+  if(n&&n===n.toUpperCase())n=n.toLowerCase().replace(/(^|[\s.(-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/ (De|Del|La|Las|Los|Y) /g,w=>w.toLowerCase());return n}
+const canonTeacher=t=>profMatch(t)||niceName(t);
+function grpRefsAll(){return Object.keys(st.scheds).map(k=>{const [num,q]=k.split('|');return {kind:'grp',num,q}})
+  .filter(r=>QUARTERS.includes(r.q)&&Object.keys((refSched(r)||{}).cells||{}).length).sort((a,b)=>+a.q-+b.q||a.num.localeCompare(b.num))}
+function genCompute(refs){const T={},noT=[];
+  refs.forEach(r=>{const s=refSched(r),byId={};Object.entries(s.cells).forEach(([k,c])=>{(byId[c.s]=byId[c.s]||[]).push(k)});
+    Object.entries(byId).forEach(([id,ks])=>{const raw=((s.teachers||{})[id]||'').trim();if(!raw){noT.push(`${nameOf(id)} (IAEV-PA-${r.num})`);return}
+      const name=canonTeacher(raw),key=slug(name),t=T[key]=T[key]||{name,items:[],cells:{},conf:[]};
+      const [q,i]=id.split('-'),rm=(s.rooms||{})[id]||{},it={id:uid()+t.items.length,q,i:+i,txt:'',g:r.num,b:rm.b||'',r:rm.r||'',o:rm.o||''};t.items.push(it);
+      t.cg=t.cg||{};ks.forEach(k=>{const [d,h]=k.split('-');if(t.cells[k])t.conf.push(`${DLAB[+d]} ${h}:00 (PA-${t.cg[k]} y PA-${r.num})`);else{t.cells[k]={s:it.id};t.cg[k]=r.num}})})});
+  return {T,noT}}
+let gen=null;
+$('genBtn').onclick=()=>{const all=grpRefsAll();if(!all.length){toast('Primero arma o importa los horarios de los grupos (pestaña Grupos)');return}
+  const pre=(st.lastGrp||[]).filter(r=>all.some(a=>sameRef(a,r)));gen={groups:new Set((pre.length?pre:all).map(r=>r.num+'|'+r.q)),off:new Set()};
+  renderGen();$('genModal').hidden=false};
+function renderGen(){
+  const all=grpRefsAll(),refs=all.filter(r=>gen.groups.has(r.num+'|'+r.q)),{T,noT}=genCompute(refs);gen.T=T;
+  $('gGroups').innerHTML=all.map(r=>`<label class="gchk"><input type="checkbox" data-g="${r.num}|${r.q}"${gen.groups.has(r.num+'|'+r.q)?' checked':''}>IAEV-PA-${r.num}<small>${qOf(r.q).es}</small></label>`).join('');
+  const ks=Object.keys(T).sort((a,b)=>T[a].name.localeCompare(T[b].name,'es'));
+  $('gList').innerHTML=ks.length?ks.map(k=>{const t=T[k],h=Object.keys(t.cells).length,on=!gen.off.has(k),em=(st.docs[k]&&st.docs[k].email)||EMAILS[t.name]||'';
+    const grs=[...new Set(t.items.map(x=>'PA-'+x.g))].join(', ');
+    return `<div class="irow${on?'':' off'}"><input type="checkbox" data-t="${esc(k)}"${on?' checked':''} aria-label="Crear el horario de ${esc(t.name)}"><div><b>${esc(t.name)}</b>
+      <span class="meta">${t.items.length} clase${t.items.length>1?'s':''} (${esc(grs)}) · ${h} h/semana · ${em?esc(em):'<span class="warnt">sin correo; lo puedes escribir después</span>'}${st.docs[k]&&Object.keys(st.docs[k].cells||{}).length?' · reemplaza su horario actual':''}</span>
+      ${t.conf.length?`<span class="meta warnt">Choque: dos clases a la misma hora: ${esc([...new Set(t.conf)].join('; '))}. En su horario queda la primera.</span>`:''}</div></div>`}).join('')
+    :'<p class="pwho">Los grupos elegidos no tienen docentes en su tabla de materias.</p>';
+  $('gNote').textContent=noT.length?`${noT.length} materia${noT.length>1?'s':''} sin docente en los grupos no se incluye${noT.length>1?'n':''}: ${noT.slice(0,6).join(', ')}${noT.length>6?'…':''}.`:'';
+  const n=ks.filter(k=>!gen.off.has(k)).length;$('gGo').textContent=`Crear ${n} horario${n===1?'':'s'} de docentes`;$('gGo').disabled=!n}
+$('gGroups').addEventListener('change',e=>{const g=e.target.dataset.g;if(!g)return;e.target.checked?gen.groups.add(g):gen.groups.delete(g);renderGen()});
+$('gList').addEventListener('change',e=>{const k=e.target.dataset.t;if(k==null)return;e.target.checked?gen.off.delete(k):gen.off.add(k);renderGen()});
+$('gGo').onclick=()=>{const refs=[];
+  Object.entries(gen.T).forEach(([k,t])=>{if(gen.off.has(k))return;const old=st.docs[k];
+    const hs=Object.keys(t.cells).map(x=>+x.split('-')[1]);
+    st.docs[k]={name:t.name,email:(old&&old.email)||EMAILS[t.name]||'',turno:turnoFor(hs),items:t.items,cells:t.cells,colors:{}};refs.push({kind:'doc',key:k})});
+  if(!refs.length)return;st.batch={kind:'doc',file:'@grupos',refs};$('genModal').hidden=true;openRef(refs[0]);
+  toast(`Se crearon ${refs.length} horario${refs.length>1?'s':''} de docentes`)};
+$('gClose').onclick=()=>{$('genModal').hidden=true};
+$('genModal').addEventListener('click',e=>{if(e.target.id==='genModal')$('genModal').hidden=true});
+
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){['modal','pubModal','mailModal','impModal','genModal'].forEach(id=>$(id).hidden=true);$('expMenu').open=false}});
 let tt=null;function toast(msg){const t=$('toast');t.textContent=msg;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2800)}
 
 function all(){syncInputs();renderPalette();renderSheet();renderBatch();save()}
