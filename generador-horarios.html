@@ -1177,7 +1177,7 @@ const ROOM_ALIAS=(()=>{const m=[],add=(a,v)=>{const c=cmp(a);if(c.length>=3)m.pu
    ['labdecine','Laboratorio de Cine'],['labdeaudio','Laboratorio de Audio'],['cineyaudio','Laboratorio de Cine']].forEach(([a,n])=>m.push([a,lc(n)]));
   return m.sort((x,y)=>y[0].length-x[0].length)})();
 function matchRoom(t){const c=cmp(t);for(const [a,v] of ROOM_ALIAS)if(c.includes(a))return {...v};return null}
-function matchGroup(t){const s=normT(t),m=s.match(/iaev\s*[-–]?\s*pa\s*[-–]?\s*(\d{1,2})/)||s.match(/\bpa\s*[-–]?\s*(\d{1,2})\b/)||s.match(/\bgrupo\s*(\d{1,2})\b/);return m?m[1].padStart(2,'0'):''}
+function matchGroup(t){const s=normT(t),m=s.match(/iaev[ \t]*[-–]?[ \t]*pa[ \t]*[-–]?[ \t]*(\d{1,2})\b/)||s.match(/\bpa[ \t]*[-–]?[ \t]*(\d{1,2})\b/)||s.match(/\bgrupo:?[ \t]*(\d{1,2})\b/);return m?m[1].padStart(2,'0'):''}
 const STOP=new Set(['del','las','los','and','con','por','para']);
 const words=s=>normT(s).replace(/english/g,'ingles').split(/[^a-z0-9]+/).filter(w=>w.length>2&&!STOP.has(w));
 const SUBJ=PLAN.flatMap(p=>p.subs.map((x,i)=>({q:p.k,i,c:cmp(x[0]),w:words(x[0])})));
@@ -1202,6 +1202,10 @@ function sheetRows(ws){const ref=ws['!ref'];if(!ref)return [];const R=XLSX.utils
 const MONTHS=[[/(enero|january|\bene\b|\bjan\b)/,/(abril|april|\babr\b|\bapr\b)/,'JANUARY - APRIL'],[/(mayo|\bmay\b)/,/(agosto|august|\bago\b|\baug\b)/,'MAY - AUGUST'],
   [/(septiembre|setiembre|september|\bsept?\b)/,/(diciembre|december|\bdic\b|\bdec\b)/,'SEPTEMBER - DECEMBER']];
 const ORD={primer:1,primero:1,first:1,segundo:2,second:2,tercer:3,tercero:3,third:3,cuarto:4,fourth:4,quinto:5,fifth:5,septimo:7,seventh:7,octavo:8,eighth:8,noveno:9,ninth:9};
+// periodo: primero el rango completo (enero-abril…); si no, el mes con que empieza (el archivo puede traer «ENERO - DICIEMBRE»)
+function periodOf(t,strict){t=normT(t);if(!t)return '';
+  for(const [a,b,k] of MONTHS)if(new RegExp(a.source+'[^\\n]{0,12}?(-|–|—|_|\\ba\\b|\\bto\\b)[^\\n]{0,4}?'+b.source).test(t))return k;
+  if(strict)return '';let best='',bi=1e9;for(const [a,,k] of MONTHS){const m=t.search(a);if(m>=0&&m<bi){bi=m;best=k}}return best}
 function parseSheet(ws,sheet){
   const rows=sheetRows(ws);let r0=-1,dayCols={};
   for(let r=0;r<rows.length&&r0<0;r++){const dc={};rows[r].forEach((v,c)=>{const d=dayOf(v);if(d>=0)dc[c]=d});if(new Set(Object.values(dc)).size>=3){r0=r;dayCols=dc}}
@@ -1217,18 +1221,19 @@ function parseSheet(ws,sheet){
   const metaRows=[],rightRows=[];
   rows.forEach((row,r)=>{const inGrid=r>=r0&&(gridRows.has(r)||r===r0);
     const m=row.filter((v,c)=>v&&(!inGrid||(c>maxD)||(c<minD&&c!==hc)));if(m.length)metaRows.push([...new Set(m)]);
-    if(r>r0){const rr=[...new Set(row.filter((v,c)=>v&&c>maxD))];if(rr.length)rightRows.push(rr)}});
+    if(r>r0){const rr=[...new Set(row.filter((v,c)=>v&&c!==hc&&(c>maxD||c<minD)))];if(rr.length)rightRows.push(rr)}});
   const metaTxt=[sheet,...metaRows.map(r=>r.join(' | '))].join('\n'),mt=normT(metaTxt);
   const labeled=rx=>{for(const row of metaRows)for(let j=0;j<row.length;j++){const m=row[j].match(rx);if(m){const after=row[j].slice(m.index+m[0].length).replace(/^\s*[:\-–]\s*/,'').trim();if(after)return after;if(row[j+1])return row[j+1]}}return ''};
   const meta={};
-  for(const [a,b,k] of MONTHS)if(new RegExp(a.source+'[^\\n]{0,12}?(-|–|—|\\ba\\b|\\bto\\b)[^\\n]{0,4}?'+b.source).test(mt)){meta.period=k;break}
-  const y=mt.match(/\b(20[2-4]\d)\b/);if(y)meta.year=+y[1];
+  const perV=normT(labeled(/\b(periodo|period)\b/i));
+  meta.periodTxt=perV;meta.period=periodOf(perV)||periodOf(mt,true);
+  const y=(perV.match(/\b(20[2-4]\d)\b/)||mt.match(/\b(20[2-4]\d)\b/));if(y)meta.year=+y[1];
   let qm=mt.match(/(\d{1,2})\s*(?:st|nd|rd|th)\s*quarter/)||mt.match(/(\d{1,2})\s*(?:°|º|o\b|\.?er\b|\.?do\b|\.?to\b|\.?mo\b|\.?vo\b|\.?no\b|\.)?\s*cuatri/);
   if(qm)meta.q=String(+qm[1]);else{const w=mt.match(/\b(primero?|segundo|tercero?|cuarto|quinto|septimo|octavo|noveno|first|second|third|fourth|fifth|seventh|eighth|ninth)\s+(cuatri|quarter)/);if(w)meta.q=String(ORD[w[1]])}
   meta.num=matchGroup(metaTxt)||((sheet.match(/\b(\d{1,2})\b/)||[])[1]||'').padStart(2,'0').replace(/^00$/,'');
   const bis=mt.match(/\bbis\s*(\d{2})\b/);if(bis)meta.bis='BIS '+bis[1];
   meta.tutHD=labeled(/(human\s+development\s+tutor|tutor(?:\(a\)|a)?\s+de\s+desarrollo\s+humano)/i);
-  meta.tutAc=labeled(/(academic\s+tutor|tutor(?:\(a\)|a)?\s+acad[eé]mic[oa])/i);
+  meta.tutAc=labeled(/(academic\s+tutor|tutor(?:\(a\)|a)?\s+acad[eé]mic[oa])/i);meta.tutAc=profMatch(meta.tutAc)||meta.tutAc;meta.tutHD=profMatch(meta.tutHD)||meta.tutHD;
   const nm=labeled(/\b(docente|profesor(?:\(a\)|a)?|maestr[oa]|teacher|nombre)\s*:/i);
   meta.name=profMatch(nm)||nm||profMatch(metaTxt)||(/^(hoja|sheet)\s*\d*$/i.test(sheet)?'':sheet.trim());
   const em=metaTxt.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/);meta.email=em?em[0]:'';
@@ -1244,7 +1249,9 @@ function convert(raw,e,kind){
   if(kind==='grp'){const q=e.q,rooms={},teachers={};
     raw.cells.forEach(({d,h,text})=>{const m=matchSubject(text,[q]);if(!m){warn.push(text);return}
       const id=q+'-'+m.i;cells[d+'-'+h]={s:id};hs.push(h);const rm=matchRoom(text);if(rm&&!rooms[id])rooms[id]=rm});
-    raw.rightRows.forEach(row=>{for(let j=0;j<row.length-1;j++){const m=matchSubject(row[j],[q]);if(m&&!matchSubject(row[j+1],[q])&&!teachers[q+'-'+m.i])teachers[q+'-'+m.i]=profMatch(row[j+1])||row[j+1]}});
+    raw.rightRows.forEach(row=>{for(let j=0;j<row.length-1;j++){const m=matchSubject(row[j],[q]);if(!m||teachers[q+'-'+m.i])continue;
+      const t=row.slice(j+1).find(v=>!/^[\d.,\s]+$/.test(v)&&!matchSubject(v,QUARTERS)&&dayOf(v)<0);if(t)teachers[q+'-'+m.i]=profMatch(t)||t.trim()}});
+    raw.cells.forEach(({text})=>{const m=matchSubject(text,[q]);if(m&&!teachers[q+'-'+m.i]){const p=profMatch(text);if(p)teachers[q+'-'+m.i]=p}});
     return {sched:{turno:turnoFor(hs),bis:e.bis||'',tutHD:e.tutHD||'',tutAc:e.tutAc||'',cells,teachers,colors:{},rooms},warn:[...new Set(warn)],n:new Set(Object.values(cells).map(c=>c.s)).size,hours:Object.keys(cells).length}}
   const items=[],byKey={};
   raw.cells.forEach(({d,h,text})=>{
@@ -1268,8 +1275,10 @@ $('xlsIn').addEventListener('change',async e=>{
       else if(kind==='doc'){e.name=m.name||'';e.email=m.email||EMAILS[m.name]||''}
       else e.lab=m.lab||'';
       return {raw,e,on:raw.ok}});
-    const pm=rows.find(r=>r.raw.meta&&r.raw.meta.period),ym=rows.find(r=>r.raw.meta&&r.raw.meta.year);
-    imp={file:f.name,kind,rows,period:pm?pm.raw.meta.period:st.period,year:ym?ym.raw.meta.year:st.year,found:!!pm};
+    const okR=rows.filter(r=>r.raw.ok&&r.raw.meta),fp=periodOf(f.name.replace(/[_.]/g,' '),true),fy=(f.name.match(/\b(20[2-4]\d)\b/)||f.name.match(/(20[2-4]\d)/)||[])[1];
+    const vote=k=>{const c={};okR.forEach(r=>{const v=r.raw.meta[k];if(v)c[v]=(c[v]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1])[0]};
+    const pv=vote('period'),yv=vote('year');
+    imp={file:f.name,kind,rows,period:fp||(pv&&pv[0])||st.period,year:fy?+fy:(yv?+yv[0]:st.year),found:!!(fp||pv)};
     renderImport();$('impModal').hidden=false;
   }catch(err){toast('No se pudo leer el archivo: '+(err.message||err))}
 });
