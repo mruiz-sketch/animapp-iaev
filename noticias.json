@@ -1,6 +1,78 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "items": [
+  {
+   "titulo": "Entrevistas a los preseleccionados al Óscar: el plano favorito de la directora Niki Lindroth von Bahr en 'The End' (exclusiva)",
+   "resumen": "La cineasta sueca de stop-motion explica la escena en la que dos topos ciegos interrogan a una mosca nerviosa en un aeropuerto inspirado en el purgatorio de Dante. Destaca los gestos sutiles y el timing de la animación de Danail Kraev, y cómo el tictac de un reloj crea la atmósfera; una buena lección de actuación y sonido.",
+   "fuente": "Cartoon Brew",
+   "fecha": "2026-12-23",
+   "categoria": "Animación",
+   "url": "https://www.cartoonbrew.com/awards/niki-lindroth-von-bahr-favorite-shot-the-end-270951.html",
+   "apa": "Lang, J. (2026, 23 de diciembre). Oscar shortlist interviews: Director Niki Lindroth von Bahr's favorite shot from 'The End' (exclusive). Cartoon Brew. https://www.cartoonbrew.com/awards/niki-lindroth-von-bahr-favorite-shot-the-end-270951.html"
+  },
+  {
+   "titulo": "Pictoplasma Berlin 2027 revela a sus primeros artistas y suma un premio de animación",
+   "resumen": "El encuentro de diseño de personajes será del 29 de abril al 2 de mayo de 2027, con Jean Jullien y Britt Raes entre los primeros invitados. Su Animation Fest recibe cortometrajes hasta el 11 de enero de 2027 y, por primera vez, el público elegirá un ganador de 3,000 euros; una convocatoria para tener en la mira.",
+   "fuente": "AWN",
+   "fecha": "2026-12-23",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/pictoplasma-berlin-2027-reveals-first-artists-adds-animation-award",
+   "apa": "Sarto, D. (2026, 23 de diciembre). Pictoplasma Berlin 2027 reveals first artists, adds animation award. AWN. https://www.awn.com/news/pictoplasma-berlin-2027-reveals-first-artists-adds-animation-award"
+  },
+  {
+   "titulo": "Framestore desglosa la producción virtual de 'Project Hail Mary'",
+   "resumen": "Lo que empezó como seis semanas de visualización creció a un año de producción virtual en Shepperton, con Unreal Engine, visores de VR y el sistema propio Farsight para explorar los sets antes de construirlos. Una cámara virtual hecha a la medida del cinefotógrafo Greig Fraser generó 60 horas de material en 1,096 planos.",
+   "fuente": "AWN",
+   "fecha": "2026-12-23",
+   "categoria": "Cine",
+   "url": "https://www.awn.com/news/framestore-breaks-down-virtual-production-project-hail-mary",
+   "apa": "Sarto, D. (2026, 23 de diciembre). Framestore breaks down virtual production on 'Project Hail Mary'. AWN. https://www.awn.com/news/framestore-breaks-down-virtual-production-project-hail-mary"
+  },
+  {
+   "titulo": "DNEG desglosa sus efectos visuales de la temporada 3 de 'The Rings of Power'",
+   "resumen": "El estudio publicó un video de cómo creó grandes entornos CG como Mordor y Barad-dûr, simulaciones de ejércitos y la lava del Monte del Destino con una compleja simulación de fluidos. También animó a la Bestia Alada, criatura nueva que combina actuaciones reales con animación digital.",
+   "fuente": "AWN",
+   "fecha": "2026-12-23",
+   "categoria": "Televisión",
+   "url": "https://www.awn.com/news/dneg-breaks-down-its-rings-power-season-3-vfx",
+   "apa": "Sarto, D. (2026, 23 de diciembre). DNEG breaks down its 'Rings of Power' season 3 VFX. AWN. https://www.awn.com/news/dneg-breaks-down-its-rings-power-season-3-vfx"
+  },
+  {
+   "titulo": "'The Legend of Vox Machina' muestra un primer vistazo de su temporada final",
+   "resumen": "La quinta y última temporada de la serie animada de Critical Role y Titmouse se estrena en Prime Video el 14 de abril de 2027, con tres episodios por semana. El grupo deberá enfrentar a The Whispered One, ya ascendido, con el destino de Exandria en juego.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-23",
+   "categoria": "Televisión",
+   "url": "https://www.animationmagazine.net/2026/12/the-legend-of-vox-machina-reveals-first-look-at-final-5th-season/",
+   "apa": "Milligan, M. (2026, 23 de diciembre). 'The Legend of Vox Machina' reveals first look at final season. Animation Magazine. https://www.animationmagazine.net/2026/12/the-legend-of-vox-machina-reveals-first-look-at-final-5th-season/"
+  },
+  {
+   "titulo": "MAPPA lanza el tercer tráiler de 'Chainsaw Man - Assassins Arc'",
+   "resumen": "La serie, prevista para el verano de 2027, continúa la historia de la película 'Reze Arc': asesinos de todo el mundo llegan a Tokio para matar a Denji. Repite como director Tatsuya Yoshihara, con guiones de Hiroshi Seko y música de Kensuke Ushio.",
+   "fuente": "AWN",
+   "fecha": "2026-12-23",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/mappa-drops-third-chainsaw-man-assassins-arc-trailer",
+   "apa": "AWN Staff Editor. (2026, 23 de diciembre). MAPPA drops third 'Chainsaw Man - Assassins Arc' trailer. AWN. https://www.awn.com/news/mappa-drops-third-chainsaw-man-assassins-arc-trailer"
+  },
+  {
+   "titulo": "La Tierra tiene 400 años para prepararse en el tráiler de la temporada 2 de '3 Body Problem'",
+   "resumen": "Los seis episodios de la serie de ciencia ficción llegan a Netflix el 14 de enero de 2027. Joe Bauer, veterano de 'Game of Thrones', es el nuevo supervisor de VFX de producción, y participan estudios como Framestore, Cinesite, Image Engine y Rodeo FX.",
+   "fuente": "AWN",
+   "fecha": "2026-12-23",
+   "categoria": "Televisión",
+   "url": "https://www.awn.com/news/earth-has-400-years-get-ready-3-body-problem-season-2-trailer",
+   "apa": "Sarto, D. (2026, 23 de diciembre). Earth has 400 years to get ready in '3 Body Problem' season 2 trailer. AWN. https://www.awn.com/news/earth-has-400-years-get-ready-3-body-problem-season-2-trailer"
+  },
+  {
+   "titulo": "Carl Jones lleva el corto animado 'Intellectual Power' a Sundance",
+   "resumen": "El productor de 'The Boondocks' estrena el 22 de enero de 2027 una sátira de ciencia ficción y terror de nueve minutos, hecha en su estudio Martian Blueberry. El corto sirve además como adelanto de una serie en desarrollo, un ejemplo de cómo usar un cortometraje para presentar un proyecto mayor.",
+   "fuente": "AWN",
+   "fecha": "2026-12-23",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/carl-jones-takes-intellectual-power-animated-short-sundance",
+   "apa": "Sarto, D. (2026, 23 de diciembre). Carl Jones takes 'Intellectual Power' animated short to Sundance. AWN. https://www.awn.com/news/carl-jones-takes-intellectual-power-animated-short-sundance"
+  },
   {
    "titulo": "Pronóstico de los contendientes preseleccionados al Óscar a mejores efectos visuales",
    "resumen": "Repaso de las diez películas preseleccionadas y sus retos técnicos: de las ovejas CG de 'The Sheep Detectives', basadas en escaneos de unas 50 ovejas reales, al cíclope de 'The Odyssey', hecho con un títere en una cueva real y un set en miniatura. 'Wildwood' tiene cerca del doble de planos con efectos que los largometrajes anteriores de LAIKA.",
@@ -144,78 +216,6 @@
    "categoria": "Televisión",
    "url": "https://www.animationmagazine.net/2026/12/bobs-burgers-family-guy-american-dad-set-feb-premieres-on-fox/",
    "apa": "Milligan, M. (2026, 21 de diciembre). 'Bob's Burgers,' 'Family Guy' & 'American Dad!' set Feb. premieres on FOX. Animation Magazine. https://www.animationmagazine.net/2026/12/bobs-burgers-family-guy-american-dad-set-feb-premieres-on-fox/"
-  },
-  {
-   "titulo": "Emily Brundige lanza un proyecto multianimador de 'Strawberry Vampire' y planea un Kickstarter para la serie en 2027",
-   "resumen": "La creadora independiente invitó a 14 animadores a reinterpretar con su propio estilo la canción de Franny del episodio 2, en un proyecto patrocinado por FlipaClip. En 2027 buscará reunir al menos 95,000 dólares en Kickstarter para animar por completo el piloto y estrenarlo en Halloween; un buen modelo de producción independiente para estudiantes.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-20",
-   "categoria": "Animación",
-   "url": "https://www.animationmagazine.net/2026/12/emily-brundige-launches-multi-animator-strawberry-vampire-project-plans-new-show-kickstarter-for-2027/",
-   "apa": "Zahed, R. (2026, 20 de diciembre). Emily Brundige launches multi-animator 'Strawberry Vampire' project, plans new show Kickstarter for 2027. Animation Magazine. https://www.animationmagazine.net/2026/12/emily-brundige-launches-multi-animator-strawberry-vampire-project-plans-new-show-kickstarter-for-2027/"
-  },
-  {
-   "titulo": "La tercera temporada de 'Dan Da Dan' llegará en julio de 2027 y prepara una película independiente para 2028",
-   "resumen": "Science SARU anunció en Jump Festa (19 y 20 de diciembre) la tercera temporada, dirigida por Tetsuya Wakano, y 'Dan Da Dan: The Movie', que adaptará el arco de Zuma bajo la dirección de Fuga Yamashiro. En el mismo evento se anunciaron una nueva película de 'My Hero Academia' y la fecha de 'Haikyu!!: VS The Little Giant' (4 de junio de 2027 en Japón).",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-20",
-   "categoria": "Televisión",
-   "url": "https://www.animationmagazine.net/2026/12/third-season-of-dan-da-dan-slated-for-july-2027-stand-alone-movie-also-in-the-works-for-28/",
-   "apa": "Zahed, R. (2026, 20 de diciembre). Third season of 'Dan Da Dan' slated for July 2027, stand-alone movie also in the works for '28. Animation Magazine. https://www.animationmagazine.net/2026/12/third-season-of-dan-da-dan-slated-for-july-2027-stand-alone-movie-also-in-the-works-for-28/"
-  },
-  {
-   "titulo": "In memoriam: recordando a los amigos de la industria de la animación y los efectos visuales que perdimos en 2026",
-   "resumen": "Animation Magazine rinde homenaje a figuras de la animación y los VFX que fallecieron este año, entre ellas Roger Allers (codirector de 'El rey león'), Peter Cullen (la voz de Optimus Prime) y Marjane Satrapi (codirectora de 'Persépolis'). También recuerda la ceremonia anual Afternoon of Remembrance del 30 de enero.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-19",
-   "categoria": "Animación",
-   "url": "https://www.animationmagazine.net/2026/12/in-memoriam-remembering-the-animation-and-vfx-industry-friends-we-lost-in-2026/",
-   "apa": "Animation Magazine. (2026, 19 de diciembre). In memoriam: Remembering the animation and VFX industry friends we lost in 2026. Animation Magazine. https://www.animationmagazine.net/2026/12/in-memoriam-remembering-the-animation-and-vfx-industry-friends-we-lost-in-2026/"
-  },
-  {
-   "titulo": "Skydance y Xbox preparan una película de 'Halo' y una serie de 'Warcraft'",
-   "resumen": "Skydance y Xbox ampliaron su alianza para desarrollar la primera película de 'Halo' y una serie basada en 'Warcraft' de Blizzard, con Jonathan Nolan, Lisa Joy y Athena Wickham (Kilter Films, 'Fallout') como productores ejecutivos. Aún no hay reparto ni fechas; es otra muestra del auge de las adaptaciones de videojuegos.",
-   "fuente": "AWN",
-   "fecha": "2026-12-19",
-   "categoria": "Cine",
-   "url": "https://www.awn.com/news/skydance-and-xbox-set-halo-movie-warcraft-series",
-   "apa": "Sarto, D. (2026, 19 de diciembre). Skydance and Xbox set 'Halo' movie, 'Warcraft' series. AWN. https://www.awn.com/news/skydance-and-xbox-set-halo-movie-warcraft-series"
-  },
-  {
-   "titulo": "El anime japonés aportó 5,000 millones de dólares a Netflix en 2025",
-   "resumen": "Según Parrot Analytics, el anime generó unos 5,040 millones de dólares para Netflix en 2025, cerca del 11% de sus ingresos, y la plataforma se quedó con el 62% de los ingresos de streaming de anime entre los diez servicios estudiados. Los ingresos mundiales por anime en streaming crecieron 47.5% entre 2023 y 2025, impulsados sobre todo por Europa y Latinoamérica.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-18",
-   "categoria": "Animación",
-   "url": "https://www.animationmagazine.net/2026/12/japanese-anime-contributed-us5-billion-to-netflix-in-2025/",
-   "apa": "Animation Magazine. (2026, 18 de diciembre). Japanese anime contributed US$5 billion to Netflix in 2025. Animation Magazine. https://www.animationmagazine.net/2026/12/japanese-anime-contributed-us5-billion-to-netflix-in-2025/"
-  },
-  {
-   "titulo": "Los Premios Quirino lanzan Quirino Industria, el centro profesional y mercado de animación de Tenerife",
-   "resumen": "Los premios de la animación iberoamericana agrupan su foro de coproducción y negocios, el Quirino Lab y sus mentorías en Quirino Industria; el 10.º Foro será del 21 al 23 de abril de 2027 en Tenerife. La décima edición recibió un récord de 276 obras y las nominaciones se anunciarán el 10 de marzo en Madrid; una vía relevante para proyectos mexicanos.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-18",
-   "categoria": "Animación",
-   "url": "https://www.animationmagazine.net/2026/12/quirino-awards-launch-quirino-industria-tenerifes-professional-animation-hub-and-marketplace/",
-   "apa": "Animation Magazine. (2026, 18 de diciembre). Quirino Awards launch Quirino Industria, Tenerife's professional animation hub and marketplace. Animation Magazine. https://www.animationmagazine.net/2026/12/quirino-awards-launch-quirino-industria-tenerifes-professional-animation-hub-and-marketplace/"
-  },
-  {
-   "titulo": "Los efectos visuales de 'Project Hail Mary': planetas, títeres alienígenas y espacio infinito",
-   "resumen": "La película tiene 2,018 planos de VFX de Framestore, ILM, Sony Pictures Imageworks, BUG y Wylie Co.; el alienígena Rocky combinó un títere real operado por cinco titiriteros con animación CG para los movimientos grandes y el borrado de varillas. El Astrophage se creó filmando ferrofluido y lana ardiendo, un buen ejemplo de efectos prácticos al servicio del CG.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-18",
-   "categoria": "Cine",
-   "url": "https://www.animationmagazine.net/2026/12/the-vfx-of-project-hail-mary-planets-alien-puppets-and-infinite-space/",
-   "apa": "Hogg, T. (2026, 18 de diciembre). The VFX of 'Project Hail Mary': Planets, alien puppets and infinite space. Animation Magazine. https://www.animationmagazine.net/2026/12/the-vfx-of-project-hail-mary-planets-alien-puppets-and-infinite-space/"
-  },
-  {
-   "titulo": "Elliott Gonzo construye un planeta moribundo en un escenario LED para 'CHAOSGOD'",
-   "resumen": "El director rodó en unos días este cinemático de fantasía oscura de 100 segundos en un escenario LED con unas 30 personas: los paisajes se hicieron en Unreal Engine para la pantalla y se combinaron con rocas y fogata físicas. Cuenta también un problema real de producción virtual: un softbox grande interfirió con el tracking de cámara y la imagen del muro LED se retrasaba.",
-   "fuente": "AWN",
-   "fecha": "2026-12-18",
-   "categoria": "Animación",
-   "url": "https://www.awn.com/vfxworld/elliott-gonzo-builds-dying-planet-led-stage-chaosgod",
-   "apa": "Sarto, D. (2026, 18 de diciembre). Elliott Gonzo builds a dying planet on an LED stage for 'CHAOSGOD'. AWN. https://www.awn.com/vfxworld/elliott-gonzo-builds-dying-planet-led-stage-chaosgod"
   }
  ]
 }
