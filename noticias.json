@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "items": [
+  {
+   "titulo": "Queda una semana para inscribirse en Anifilm 2027, festival que califica al Óscar",
+   "resumen": "El festival checo de Liberec recibe gratis, hasta el 31 de diciembre, películas, obras de VR y videojuegos producidos o estrenados desde el 1 de enero de 2026. Tiene categorías de cortometraje y videojuego estudiantil; la edición 26 será del 4 al 9 de mayo de 2027.",
+   "fuente": "AWN",
+   "fecha": "2026-12-24",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/one-week-left-enter-oscar-qualifying-anifilm-2027",
+   "apa": "Sarto, D. (2026, 24 de diciembre). One week left to enter Oscar-qualifying Anifilm 2027. AWN. https://www.awn.com/news/one-week-left-enter-oscar-qualifying-anifilm-2027"
+  },
+  {
+   "titulo": "BOT VFX reverdece una ciudad seca para 'Neagley'",
+   "resumen": "El estudio publicó el desglose de los efectos de la serie derivada de 'Reacher': sustituyó los árboles secos de la ciudad por árboles CG de la misma especie, forma y ubicación. Entregó 348 planos con un equipo de 216 personas, incluida la limpieza de letreros y reflejos en escenas nocturnas.",
+   "fuente": "AWN",
+   "fecha": "2026-12-24",
+   "categoria": "Televisión",
+   "url": "https://www.awn.com/news/bot-vfx-turns-dry-city-green-neagley",
+   "apa": "Sarto, D. (2026, 24 de diciembre). BOT VFX turns a dry city green for 'Neagley'. AWN. https://www.awn.com/news/bot-vfx-turns-dry-city-green-neagley"
+  },
+  {
+   "titulo": "Reseñas de tecnología: KeenFace, Spielboard y Tone Caliper",
+   "resumen": "Todd Sheridan Perry prueba tres herramientas: KeenFace crea cabezas 3D con textura a partir de 1 a 15 fotos, Spielboard es un lienzo de nodos para generar imagen y video con IA dentro de Premiere, After Effects y DaVinci Resolve, y Tone Caliper sirve para corregir color en fotos y exportar LUTs. Señala ventajas, límites y precios de cada una.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-24",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/tech-reviews-keenface-spielboard-tone-caliper/",
+   "apa": "Perry, T. S. (2026, 24 de diciembre). Tech reviews: KeenFace, Spielboard & Tone Caliper. Animation Magazine. https://www.animationmagazine.net/2026/12/tech-reviews-keenface-spielboard-tone-caliper/"
+  },
+  {
+   "titulo": "La rareza de madrugada sigue viva: Christy Karacas y Alyson Levy hablan de sus nuevas colecciones de 'Off the Air' para Adult Swim",
+   "resumen": "La antología experimental estrena el 28 de diciembre dos episodios armados por creadores invitados: 'BANGRZ', de Karacas, con animación independiente y de archivo, y 'ENCOUNTERS', de Levy, con unas 20 piezas sobre encuentros. Ambos defienden el valor de la animación hecha a mano.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-24",
+   "categoria": "Televisión",
+   "url": "https://www.animationmagazine.net/2026/12/late-night-weirdness-lives-on-christy-karacas-alyson-levy-give-us-the-scoop-on-their-new-off-the-air-collections/",
+   "apa": "Zahed, R. (2026, 24 de diciembre). Late-night weirdness lives on: Christy Karacas & Alyson Levy give us the scoop on their new Adult Swim 'Off the Air' collections. Animation Magazine. https://www.animationmagazine.net/2026/12/late-night-weirdness-lives-on-christy-karacas-alyson-levy-give-us-the-scoop-on-their-new-off-the-air-collections/"
+  },
+  {
+   "titulo": "'Fall in Love, You False Angels', de MAPPA, llega a Netflix",
+   "resumen": "La adaptación del manga de comedia romántica de Coco Uzuki se estrena en abril de 2027, dirigida por Yasutomo Okamoto y con diseño de personajes de Mariko Oka. Cuenta la alianza secreta entre dos estudiantes que parecen perfectos y esconden su verdadera personalidad.",
+   "fuente": "AWN",
+   "fecha": "2026-12-24",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/mappas-fall-love-you-false-angels-coming-netflix",
+   "apa": "Sarto, D. (2026, 24 de diciembre). MAPPA's 'Fall in Love, You False Angels' coming to Netflix. AWN. https://www.awn.com/news/mappas-fall-love-you-false-angels-coming-netflix"
+  },
+  {
+   "titulo": "'Moana': cómo Wētā FX convirtió un títere de calcetín en una ola con vida propia",
+   "resumen": "Los supervisores Stephen Unterfranz y Anneka Fris explican los 441 planos de Te Fiti, Te Kā y la ola mágica en la versión de acción real. La ola, sin cara ni ojos, se animó con un rig tipo títere de calcetín; además cuentan cuándo usaron captura de movimiento y cuándo animación por keyframes.",
+   "fuente": "AWN",
+   "fecha": "2026-12-23",
+   "categoria": "Cine",
+   "url": "https://www.awn.com/vfxworld/moana-how-w-t-fx-turned-sock-puppet-sentient-wave",
+   "apa": "Sarto, D. (2026, 23 de diciembre). 'Moana': How Wētā FX turned a sock puppet into a sentient wave. AWN. https://www.awn.com/vfxworld/moana-how-w-t-fx-turned-sock-puppet-sentient-wave"
+  },
+  {
+   "titulo": "'Ray Gunn' entra a la lista de películas más vistas de Netflix en su primera semana",
+   "resumen": "La película original de Brad Bird, un noir de ciencia ficción en CG producido por Skydance Animation, debutó en el quinto lugar de la lista global en inglés con 4.9 millones de vistas en tres días. 'Steps', de Netflix Animation Studios, sigue en el octavo lugar en su quinta semana.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-23",
+   "categoria": "Cine",
+   "url": "https://www.animationmagazine.net/2026/12/ray-gunn-hits-netflix-top-movies-list-in-first-week/",
+   "apa": "Animation Magazine. (2026, 23 de diciembre). 'Ray Gunn' hits Netflix top movies list in first week. https://www.animationmagazine.net/2026/12/ray-gunn-hits-netflix-top-movies-list-in-first-week/"
+  },
   {
    "titulo": "Entrevistas a los preseleccionados al Óscar: el plano favorito de la directora Niki Lindroth von Bahr en 'The End' (exclusiva)",
    "resumen": "La cineasta sueca de stop-motion explica la escena en la que dos topos ciegos interrogan a una mosca nerviosa en un aeropuerto inspirado en el purgatorio de Dante. Destaca los gestos sutiles y el timing de la animación de Danail Kraev, y cómo el tictac de un reloj crea la atmósfera; una buena lección de actuación y sonido.",
@@ -153,69 +216,6 @@
    "categoria": "Cine",
    "url": "https://www.awn.com/news/w-t-fx-goes-behind-scenes-laikas-wildwood",
    "apa": "Sarto, D. (2026, 21 de diciembre). Wētā FX goes behind the scenes of LAIKA's 'Wildwood'. AWN. https://www.awn.com/news/w-t-fx-goes-behind-scenes-laikas-wildwood"
-  },
-  {
-   "titulo": "Cómo construyó Framestore el perro CG de Brad Pitt para 'Heart of the Beast'",
-   "resumen": "El desglose de VFX muestra que cuatro perros reales interpretan a Odin en cerca del 70% de la película y que casi 100 planos usan un doble totalmente digital. El equipo también creó ocho lobos y un oso grizzly en CG, y reconstruyó en 3D un cañón a partir de escaneos con dron y LiDAR.",
-   "fuente": "AWN",
-   "fecha": "2026-12-21",
-   "categoria": "Cine",
-   "url": "https://www.awn.com/news/how-framestore-built-brad-pitts-cg-dog-heart-beast",
-   "apa": "Sarto, D. (2026, 21 de diciembre). How Framestore built Brad Pitt's CG dog for 'Heart of the Beast'. AWN. https://www.awn.com/news/how-framestore-built-brad-pitts-cg-dog-heart-beast"
-  },
-  {
-   "titulo": "Yuji Tokuno, director en 'Jujutsu Kaisen' y 'One Piece', dice que dejará de hacer anime si los fans siguen creando adaptaciones con IA",
-   "resumen": "El veterano director y artista de storyboard pidió en X que no se use IA para animar partes de un manga que aún no han llegado al anime, y dijo que si los fans se conforman con eso, él dejará de hacer anime. Un buen punto de partida para debatir en clase sobre IA generativa y autoría.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-21",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/artificial-intelligence/director-yuji-tokuno-slams-genai-manga-adaptations-270905.html",
-   "apa": "Lang, J. (2026, 21 de diciembre). 'Jujutsu Kaisen,' 'One Piece' director Yuji Tokuno says he'll stop making anime if fans keep making AI adaptations. Cartoon Brew. https://www.cartoonbrew.com/artificial-intelligence/director-yuji-tokuno-slams-genai-manga-adaptations-270905.html"
-  },
-  {
-   "titulo": "Cinco ganadores de Animayo entran a la preselección de animación de los Óscar, un récord para el festival",
-   "resumen": "'18 Months', 'Because Today Is Saturday', 'Gauze', 'Pigeons' y 'The Undying Pain of Existence', premiados en Animayo Gran Canaria 2026, están entre los 15 cortos animados preseleccionados. El festival recibió más de 2,000 obras de 78 países y su próxima edición será del 5 al 8 de mayo de 2027.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-21",
-   "categoria": "Animación",
-   "url": "https://www.animationmagazine.net/2026/12/five-animayo-award-winners-make-oscars-animation-shortlist-a-festival-record/",
-   "apa": "Milligan, M. (2026, 21 de diciembre). Five Animayo award winners make Oscars animation shortlist — A festival record. Animation Magazine. https://www.animationmagazine.net/2026/12/five-animayo-award-winners-make-oscars-animation-shortlist-a-festival-record/"
-  },
-  {
-   "titulo": "Illumination lanza el tráiler final de 'Not Alone' y apuesta por su premisa de comedia romántica y ciencia ficción",
-   "resumen": "Tres extraterrestres ayudan al ingeniero Joe (Timothée Chalamet) a conquistar a la astrobotánica Fran (Selena Gomez), e incluso construyen un doble robótico para que vaya a la cita en su lugar. Es el primer largometraje original de Illumination desde 'Migration' (2023) y se estrena en cines el 16 de abril de 2027.",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-21",
-   "categoria": "Cine",
-   "url": "https://www.cartoonbrew.com/feature-film/illumination-final-not-alone-trailer-270910.html",
-   "apa": "Lang, J. (2026, 21 de diciembre). Illumination drops final 'Not Alone' trailer, leaning into its sci-fi rom-com premise. Cartoon Brew. https://www.cartoonbrew.com/feature-film/illumination-final-not-alone-trailer-270910.html"
-  },
-  {
-   "titulo": "Toho anuncia una nueva película de 'My Hero Academia', el tráiler de la cuarta temporada de 'Jujutsu Kaisen' y más en Jump Festa",
-   "resumen": "La quinta película de 'My Hero Academia' contará una historia original sobre los últimos días de Deku con One For All, con Kohei Horikoshi como productor ejecutivo en jefe. 'Jujutsu Kaisen' vuelve a la televisión japonesa en octubre de 2027, y también se anunciaron 'Phantom Busters' (2027) y 'Ultimate Exorcist Kiyoshi', animada por Madhouse (2028).",
-   "fuente": "Cartoon Brew",
-   "fecha": "2026-12-21",
-   "categoria": "Animación",
-   "url": "https://www.cartoonbrew.com/anime/toho-jump-festa-2027-my-hero-academia-jujutsu-kaisen-270898.html",
-   "apa": "Lang, J. (2026, 21 de diciembre). Toho announces new 'My Hero Academia' film, 'Jujutsu Kaisen' season four trailer, and more at Jump Festa. Cartoon Brew. https://www.cartoonbrew.com/anime/toho-jump-festa-2027-my-hero-academia-jujutsu-kaisen-270898.html"
-  },
-  {
-   "titulo": "Los productores y el director de 'Mog's Bad Thing' hablan de llevar más aventuras gatunas a la pantalla esta Navidad",
-   "resumen": "Lupus Films estrena en Channel 4 (Reino Unido) el segundo especial de una trilogía planeada, después de 'Mog's Christmas', dirigido por Robin Shaw. Un equipo de 59 artistas dedicó más de 40,500 horas a lo largo de 16 meses, un dato útil para dimensionar la producción de un especial de TV.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-21",
-   "categoria": "Televisión",
-   "url": "https://www.animationmagazine.net/2026/12/mogs-bad-thing-producers-on-bringing-more-tabby-tidings-to-screens-this-christmas/",
-   "apa": "Zahed, R. (2026, 21 de diciembre). 'Mog's Bad Thing' producers & director on bringing more tabby tidings to screens this Christmas. Animation Magazine. https://www.animationmagazine.net/2026/12/mogs-bad-thing-producers-on-bringing-more-tabby-tidings-to-screens-this-christmas/"
-  },
-  {
-   "titulo": "'Bob's Burgers', 'Family Guy' y 'American Dad!' fijan sus estrenos de febrero en FOX",
-   "resumen": "El bloque 'Animation Domination' regresa el 21 de febrero de 2027 con el inicio de la temporada 25 de 'Family Guy', la 17 de 'Bob's Burgers' y la 21 de 'American Dad!'. 'The Simpsons' cerrará su temporada 38 el 28 de febrero.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-21",
-   "categoria": "Televisión",
-   "url": "https://www.animationmagazine.net/2026/12/bobs-burgers-family-guy-american-dad-set-feb-premieres-on-fox/",
-   "apa": "Milligan, M. (2026, 21 de diciembre). 'Bob's Burgers,' 'Family Guy' & 'American Dad!' set Feb. premieres on FOX. Animation Magazine. https://www.animationmagazine.net/2026/12/bobs-burgers-family-guy-american-dad-set-feb-premieres-on-fox/"
   }
  ]
 }
