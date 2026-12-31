@@ -1,6 +1,69 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "items": [
+  {
+   "titulo": "Cómo se creó a Ghidorah en 'Godzilla Minus Zero'",
+   "resumen": "El equipo de Shirogumi, con Takashi Yamazaki como director y supervisor de VFX, animó a mano en Maya las alas, los músculos y los tres cuellos del monstruo, sin simulación muscular. Houdini se usó para destrucción, agua y humo; Blender para las nubes, Redshift para el render y Nuke para la composición.",
+   "fuente": "befores & afters",
+   "fecha": "2026-12-31",
+   "categoria": "Cine",
+   "url": "https://beforesandafters.com/2026/12/31/how-ghidroah-was-crafted-in-godzilla-minus-zero/",
+   "apa": "Failes, I. (2026, 31 de diciembre). How Ghidroah was crafted in 'Godzilla Minus Zero'. befores & afters. https://beforesandafters.com/2026/12/31/how-ghidroah-was-crafted-in-godzilla-minus-zero/"
+  },
+  {
+   "titulo": "Nick Park, creador de 'Wallace & Gromit', es nombrado caballero en los honores de Año Nuevo del Reino Unido",
+   "resumen": "El animador británico de stop-motion, ganador de cuatro premios Óscar y siete BAFTA, dijo que el reconocimiento fue totalmente inesperado. En junio también fueron nombrados caballeros Peter Lord y David Sproxton, cofundadores de Aardman.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-30",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/wallace-gromit-creator-nick-park-is-knighted-in-u-k-s-new-year-honors/",
+   "apa": "Zahed, R. (2026, 30 de diciembre). 'Wallace & Gromit' creator Nick Park is knighted in U.K.'s New Year honors. Animation Magazine. https://www.animationmagazine.net/2026/12/wallace-gromit-creator-nick-park-is-knighted-in-u-k-s-new-year-honors/"
+  },
+  {
+   "titulo": "Puertas a otros mundos: diseñadores de producción de algunos de los largometrajes más destacados del año hablan de su oficio y sus inspiraciones",
+   "resumen": "Los responsables visuales de 'Wildwood', 'Hexed', 'Forgotten Island', 'The Violinist', 'Iron Boy' y 'Ray Gunn' explican cómo construyeron sus mundos, desde sets en miniatura hasta fondos en acuarela. Muy útil para estudiar color, forma e investigación visual.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-30",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/gateways-to-other-worlds-some-of-the-years-top-feature-production-designers-discuss-their-craft-and-inspirations",
+   "apa": "Mallory, M. (2026, 30 de diciembre). Gateways to other worlds: Some of the year's top feature production designers discuss their craft and inspirations. Animation Magazine. https://www.animationmagazine.net/2026/12/gateways-to-other-worlds-some-of-the-years-top-feature-production-designers-discuss-their-craft-and-inspirations"
+  },
+  {
+   "titulo": "HBO Max vuelve a retirar series animadas, ahora en Latinoamérica",
+   "resumen": "Al menos 16 series de Cartoon Network y Adult Swim, como 'Jellystone!' y 'Tiny Toons Looniversity', tenían como fecha de salida el 30 de diciembre en México y otros países de la región, según JustWatch. No hay explicación oficial, y los rumores de un retiro más amplio siguen sin confirmarse.",
+   "fuente": "AWN",
+   "fecha": "2026-12-30",
+   "categoria": "Televisión",
+   "url": "https://www.awn.com/news/hbo-max-pulls-animated-shows-again-time-latin-america",
+   "apa": "Sarto, D. (2026, 30 de diciembre). HBO Max pulls animated shows again, this time in Latin America. AWN. https://www.awn.com/news/hbo-max-pulls-animated-shows-again-time-latin-america"
+  },
+  {
+   "titulo": "Wylie Co. desglosa sus 483 tomas de VFX para 'Project Hail Mary'",
+   "resumen": "El estudio de Los Ángeles y Montreal publicó un reel de su trabajo en la película de Phil Lord y Christopher Miller, que incluye mapas estelares en CG y composición digital. Además de las tomas finales, hizo 640 de postvisualización.",
+   "fuente": "AWN",
+   "fecha": "2026-12-30",
+   "categoria": "Cine",
+   "url": "https://www.awn.com/news/wylie-co-breaks-down-its-483-vfx-shots-project-hail-mary",
+   "apa": "Sarto, D. (2026, 30 de diciembre). Wylie Co. breaks down its 483 VFX shots for 'Project Hail Mary'. AWN. https://www.awn.com/news/wylie-co-breaks-down-its-483-vfx-shots-project-hail-mary"
+  },
+  {
+   "titulo": "Un brazo en CG hace el trabajo pesado en el reel de BOT VFX para la temporada 4 de 'Reacher'",
+   "resumen": "Para una escena en la que una mujer cuelga del brazo de Reacher, el estudio borró el arnés de seguridad y reemplazó el brazo de la doble por uno en CG que imita su agarre y su peso. Es un buen ejemplo de efectos invisibles en televisión.",
+   "fuente": "AWN",
+   "fecha": "2026-12-30",
+   "categoria": "Televisión",
+   "url": "https://awn.com/news/cg-arm-does-heavy-lifting-bot-vfxs-reacher-season-4-reel",
+   "apa": "Sarto, D. (2026, 30 de diciembre). A CG arm does the heavy lifting in BOT VFX's 'Reacher' season 4 reel. AWN. https://awn.com/news/cg-arm-does-heavy-lifting-bot-vfxs-reacher-season-4-reel"
+  },
+  {
+   "titulo": "'The Amazing Digital Circus: Sideshow', serie derivada, triunfa en YouTube",
+   "resumen": "La miniserie de Glitch Productions, escrita y dirigida por Sel con supervisión creativa de Gooseworx, suma unos 57 millones de vistas desde su estreno el 11 de diciembre. Es un caso interesante de animación independiente que crece desde YouTube.",
+   "fuente": "Animation Magazine",
+   "fecha": "2026-12-30",
+   "categoria": "Animación",
+   "url": "https://www.animationmagazine.net/2026/12/the-amazing-digital-circus-sideshow-spinoff-puts-on-a-good-show-on-youtube/",
+   "apa": "Zahed, R. (2026, 30 de diciembre). 'The Amazing Digital Circus: Sideshow' spinoff puts on a good show on YouTube. Animation Magazine. https://www.animationmagazine.net/2026/12/the-amazing-digital-circus-sideshow-spinoff-puts-on-a-good-show-on-youtube/"
+  },
   {
    "titulo": "Consideraciones de efectos visuales para el interior de una ballena",
    "resumen": "El supervisor Guillaume Rocheron explica cómo 'Whalefall' combinó un estómago y un calamar físicos de Wētā Workshop con órganos, músculos y bioluminiscencia en CG de ILM. Para seguir un set que cambiaba de forma en cada toma, usaron cámaras estéreo con luz infrarroja, invisible para la cámara de cine.",
@@ -9,6 +72,15 @@
    "categoria": "Cine",
    "url": "https://beforesandafters.com/2026/12/30/visual-effects-considerations-for-inside-a-whale/",
    "apa": "Failes, I. (2026, 30 de diciembre). Visual effects considerations for inside a whale. befores & afters. https://beforesandafters.com/2026/12/30/visual-effects-considerations-for-inside-a-whale/"
+  },
+  {
+   "titulo": "Clásicos del stop-motion, la animación a mano y el CG entran al Registro Nacional de Cine de EE. UU.",
+   "resumen": "La Biblioteca del Congreso sumó 25 películas, entre ellas 'Jason and the Argonauts' (1963), con stop-motion de Ray Harryhausen, 'Aladdin' (1992) y 'Finding Nemo' (2003). Las tres sirven para repasar la evolución de las técnicas de animación.",
+   "fuente": "AWN",
+   "fecha": "2026-12-29",
+   "categoria": "Animación",
+   "url": "https://www.awn.com/news/stop-motion-hand-drawn-and-cg-classics-enter-national-film-registry",
+   "apa": "Sarto, D. (2026, 29 de diciembre). Stop-motion, hand-drawn, and CG classics enter National Film Registry. AWN. https://www.awn.com/news/stop-motion-hand-drawn-and-cg-classics-enter-national-film-registry"
   },
   {
    "titulo": "Entrevistas a los preseleccionados al Óscar: el plano favorito de Hisko Hulsing en 'Danse Macabre' (exclusiva)",
@@ -144,78 +216,6 @@
    "categoria": "Animación",
    "url": "https://www.animationmagazine.net/2026/12/playtime-pixels-a-third-act-smooch-directors-andrew-stanton-and-kenna-harris-look-back-at-the-making-of-pixars-toy-story-5/",
    "apa": "Animation Magazine. (2026, 28 de diciembre). Playtime, pixels & a third-act smooch: Directors Andrew Stanton and Kenna Harris look back at the making of Pixar's 'Toy Story 5' [Contenido patrocinado]. https://www.animationmagazine.net/2026/12/playtime-pixels-a-third-act-smooch-directors-andrew-stanton-and-kenna-harris-look-back-at-the-making-of-pixars-toy-story-5/"
-  },
-  {
-   "titulo": "A la fuga: los efectos visuales de las persecuciones de 'Disclosure Day'",
-   "resumen": "El supervisor Matthew Butler cuenta cómo se planearon con storyboard y previs escenas de la película de Steven Spielberg, como el círculo que se forma en un campo de cultivo, creado en CG por Digital Domain. La secuencia del tren combinó vagones y un auto reales con entornos y extensiones digitales.",
-   "fuente": "befores & afters",
-   "fecha": "2026-12-28",
-   "categoria": "Cine",
-   "url": "https://beforesandafters.com/2026/12/28/on-the-run/",
-   "apa": "Failes, I. (2026, 28 de diciembre). On the run. befores & afters. https://beforesandafters.com/2026/12/28/on-the-run/"
-  },
-  {
-   "titulo": "El Festival Internacional de Cine de Rotterdam 2027 vuelve a ser una parada obligada para el cine español",
-   "resumen": "El festival será del 28 de enero al 7 de febrero, con 448 largometrajes y cortometrajes de unos 90 territorios y 203 estrenos mundiales. España participa con 27 proyectos, entre ellos 'Manantial', de Manuel Muñoz Rivas, en la competencia Tiger.",
-   "fuente": "Audiovisual451",
-   "fecha": "2026-12-28",
-   "categoria": "Cine",
-   "url": "https://www.audiovisual451.com/el-festival-internacional-de-cine-de-rotterdam-2027-vuelve-a-ser-una-parada-obligada-para-el-cine-espanol/",
-   "apa": "Redacción A451. (2026, 28 de diciembre). El Festival Internacional de Cine de Rotterdam 2027 vuelve a ser una parada obligada para el cine español. Audiovisual451. https://www.audiovisual451.com/el-festival-internacional-de-cine-de-rotterdam-2027-vuelve-a-ser-una-parada-obligada-para-el-cine-espanol/"
-  },
-  {
-   "titulo": "Taquilla de EE. UU.: 'Avengers: Doomsday' domina con 118 millones de dólares el fin de semana de Navidad y 'Jumanji: Open World' debuta con 56 millones",
-   "resumen": "Fue la segunda mejor Navidad registrada en la taquilla de Norteamérica, con 275 millones de dólares entre todas las películas. La animada 'The Angry Birds Movie 3' quedó entre las siete primeras, y el total anual superó los 10 mil millones por primera vez desde la pandemia.",
-   "fuente": "Variety Australia",
-   "fecha": "2026-12-27",
-   "categoria": "Cine",
-   "url": "https://au.variety.com/2026/film/news/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-44049/",
-   "apa": "Rubin, R. (2026, 27 de diciembre). US box office: 'Avengers: Doomsday' dominates with $118 million over Christmas weekend, 'Jumanji: Open World' launches to $56 million. Variety Australia. https://au.variety.com/2026/film/news/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-44049/"
-  },
-  {
-   "titulo": "'Harry Potter' divide a la crítica: la serie de HBO es tanto un reinicio que «vale la pena abrazar» como un «vacío emocional y artístico» que «nunca justifica su existencia»",
-   "resumen": "Los dos primeros episodios se estrenaron en Navidad y recibieron desde calificaciones perfectas hasta una D+. La serie dedicará una temporada a cada libro; el debate sirve para analizar qué aporta una nueva adaptación de una historia ya conocida.",
-   "fuente": "Variety Australia",
-   "fecha": "2026-12-27",
-   "categoria": "Televisión",
-   "url": "https://au.variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-44044/",
-   "apa": "Turkeltaub, P. (2026, 27 de diciembre). 'Harry Potter' divides critics: HBO's series is both a reboot 'worth embracing' and an 'emotionally, artistically empty void' that 'never once justifies its existence'. Variety Australia. https://au.variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-44044/"
-  },
-  {
-   "titulo": "'The Angry Birds Movie 3', de Paramount, apunta a 18.2 millones de dólares en sus primeros cinco días",
-   "resumen": "La película animada de Rovio, dirigida por John Rice, se perfila para el quinto lugar de la taquilla de Norteamérica. La crítica la recibió mal (24% en Rotten Tomatoes), pero el público le dio una A- en CinemaScore; el artículo también enlista los estrenos animados de enero, como 'Cloud Girl' y 'Light Pillar'.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-26",
-   "categoria": "Cine",
-   "url": "https://www.animationmagazine.net/2026/12/paramounts-the-angry-birds-movie-3-projected-to-fly-the-coop-with-an-18-2-five-day-opening-weekend/",
-   "apa": "Zahed, R. (2026, 26 de diciembre). Paramount's 'The Angry Birds Movie 3' projected to fly the coop with an $18.2 million five-day opening weekend. Animation Magazine. https://www.animationmagazine.net/2026/12/paramounts-the-angry-birds-movie-3-projected-to-fly-the-coop-with-an-18-2-five-day-opening-weekend/"
-  },
-  {
-   "titulo": "Gundam presenta nuevo tráiler de 'RG Xarx-Zero' con más personajes, trajes y fecha de lanzamiento; la Con2027 se vuelve global",
-   "resumen": "El anime para televisión se estrena en abril de 2027 con un universo original desarrollado por el director Kenji Kamiyama y el supervisor de ciencia ficción Toh EnJoe. Ocurre unos 100 años antes del videojuego 'Gundam Rogue Orbit', un ejemplo de historia transmedia.",
-   "fuente": "Animation Magazine",
-   "fecha": "2026-12-26",
-   "categoria": "Televisión",
-   "url": "https://www.animationmagazine.net/2026/12/gundam-reveals-new-rg-xarx-zero-trailer-with-more-characters-suits-con2027-goes-global/",
-   "apa": "Milligan, M. (2026, 26 de diciembre). Gundam reveals new 'RG Xarx-Zero' trailer with more characters, suits & launch window; Con2027 goes global. Animation Magazine. https://www.animationmagazine.net/2026/12/gundam-reveals-new-rg-xarx-zero-trailer-with-more-characters-suits-con2027-goes-global/"
-  },
-  {
-   "titulo": "El conejo de la suerte regresa: Disney+ lanza el tráiler de 'Disney's Oswald'",
-   "resumen": "Jon Favreau creó esta serie de tres episodios que mezcla acción real y animación: un terremoto libera a Oswald, oculto desde los años 20, y un grupo de chicos lo ayuda a entender el mundo moderno. Codirige Andrew R. Jones, ganador del Óscar por los efectos de 'Avatar'; se estrena el 17 de febrero de 2027.",
-   "fuente": "AWN",
-   "fecha": "2026-12-25",
-   "categoria": "Televisión",
-   "url": "https://www.awn.com/news/lucky-rabbit-back-disney-drops-disneys-oswald-trailer",
-   "apa": "Sarto, D. (2026, 25 de diciembre). The lucky rabbit is back as Disney+ drops 'Disney's Oswald' trailer. AWN. https://www.awn.com/news/lucky-rabbit-back-disney-drops-disneys-oswald-trailer"
-  },
-  {
-   "titulo": "Bolsa de trabajo de AWN, 25 de diciembre: 38 vacantes de animación y VFX en el mundo",
-   "resumen": "Reúne ofertas publicadas por estudios como Electronic Arts, Cinesite, Industrial Light & Magic, Framestore, Netflix y DreamWorks Animation, ordenadas por región. Incluye una sección de nivel inicial y prácticas; sirve para conocer qué perfiles y puestos pide la industria.",
-   "fuente": "AWN",
-   "fecha": "2026-12-25",
-   "categoria": "Animación",
-   "url": "https://www.awn.com/news/awn-studio-jobs-roundup-december-25-38-animation-and-vfx-openings-worldwide",
-   "apa": "Sarto, D. (2026, 25 de diciembre). AWN studio jobs roundup, December 25: 38 animation and VFX openings worldwide. AWN. https://www.awn.com/news/awn-studio-jobs-roundup-december-25-38-animation-and-vfx-openings-worldwide"
   }
  ]
 }
